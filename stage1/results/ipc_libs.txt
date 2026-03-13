@@ -1,0 +1,6 @@
+/System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC
+/System/Library/PrivateFrameworks/XPCSupport.framework/Versions/A/XPCSupport
+/usr/lib/swift/libswiftXPC.dylib
+/usr/lib/system/libdispatch.dylib
+/usr/lib/system/libmacho.dylib
+/usr/lib/system/libxpc.dylib

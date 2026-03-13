@@ -1,0 +1,25 @@
+# Hardware Access Candidate Symbols
+# Format: Framework::SymbolName
+# Total: 21
+
+ANECompiler::_ANECCreateCompilerInputCFString
+ANECompiler::_ANECCreateCompilerInputDictionary
+ANECompiler::_ANECCreateCompilerInputsCFString
+ANECompiler::_ANECCreateDeviceProperty
+ANECompiler::_ANECGetDeviceProperty
+ANECompiler::_ANECInputViewLayerDescInitialize
+ANECompiler::_ANECValidateInputViewLayer
+ANECompilerService::0000000100025868 D _kANEFModelInputSymbolIndexArrayKey
+ANECompilerService::0000000100025878 D _kANEFModelInputSymbolsArrayKey
+ANECompilerService::0000000100025898 D _kANEFModelInput16KAlignmentArrayKey
+ANEServices::_ANEServicesDeviceClose
+ANEServices::_ANEServicesDeviceOpen
+ANEServices::_ANEServicesDeviceUpdateParameters
+ANEServices::_ANEServicesHandleDeviceOpen
+ANEServices::_ANEServicesLocateAndOpenHintedDevice
+ANEServices::_ANEServicesProgramInputsReady
+AppleNeuralEngine::_ANEDeviceController
+AppleNeuralEngine::_ANEDeviceInfo
+AppleNeuralEngine::_ANEInputBuffersReady
+Espresso::_EspressoWrap__MILES__consts_as_inputs
+Espresso::_EspressoWrap__Net__rewire_layer_input

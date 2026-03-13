@@ -1,0 +1,4 @@
+/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNeuralNetwork.framework/Versions/A/MPSNeuralNetwork
+/System/Library/PrivateFrameworks/ANECompiler.framework/Versions/A/ANECompiler
+/System/Library/PrivateFrameworks/ANEServices.framework/Versions/A/ANEServices
+/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/Versions/A/AppleNeuralEngine

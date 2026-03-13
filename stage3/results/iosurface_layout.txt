@@ -1,0 +1,119 @@
+=== IOSurface Data Flow Analysis ===
+Date: 2026-03-13 18:39:37 +0000
+System page size: 16384 bytes
+
+--- Part 1: Direct Creation ---
+
+Surface (128 bytes = 64 fp16 elements):
+  Surface '128 B' (id=1032, seed=0):
+    Width:           128
+    Height:          1
+    BytesPerElement: 1
+    BytesPerRow:     128
+    AllocSize:       128
+    PixelFormat:     0x00000000 (0)
+    PlaneCount:      0
+    BaseAddress:     0x104570000 (alignment: 32768 bytes)
+  Layout match: width=YES height=YES bpe=YES bpr=YES pixFmt=YES
+
+Surface (8192 bytes = 4096 fp16 elements):
+  Surface '8192 B' (id=1032, seed=0):
+    Width:           8192
+    Height:          1
+    BytesPerElement: 1
+    BytesPerRow:     8192
+    AllocSize:       8192
+    PixelFormat:     0x00000000 (0)
+    PlaneCount:      0
+    BaseAddress:     0x104570000 (alignment: 32768 bytes)
+  Layout match: width=YES height=YES bpe=YES bpr=YES pixFmt=YES
+
+Surface (16384 bytes = 8192 fp16 elements):
+  Surface '16384 B' (id=1032, seed=0):
+    Width:           16384
+    Height:          1
+    BytesPerElement: 1
+    BytesPerRow:     16384
+    AllocSize:       16384
+    PixelFormat:     0x00000000 (0)
+    PlaneCount:      0
+    BaseAddress:     0x104570000 (alignment: 32768 bytes)
+  Layout match: width=YES height=YES bpe=YES bpr=YES pixFmt=YES
+
+Surface (65536 bytes = 32768 fp16 elements):
+  Surface '65536 B' (id=1032, seed=0):
+    Width:           65536
+    Height:          1
+    BytesPerElement: 1
+    BytesPerRow:     65536
+    AllocSize:       65536
+    PixelFormat:     0x00000000 (0)
+    PlaneCount:      0
+    BaseAddress:     0x104570000 (alignment: 32768 bytes)
+  Layout match: width=YES height=YES bpe=YES bpr=YES pixFmt=YES
+
+Part 1 result: maderix layout preserved = YES
+
+--- Part 2: Write/Read Verification ---
+Write 64 fp16 values (1.0 = 0x3C00) into surface...
+  Seed after write lock: 1
+Read back after lock/unlock cycle...
+  Read back: OK (all match)
+  Memory alignment: page-aligned = YES (addr=0x104570000, pageSize=16384)
+
+--- Part 3: ANEIOSurfaceObject ---
+  Loaded AppleNeuralEngine.framework
+  Resolved class: _ANEIOSurfaceObject
+  Instance methods:
+    - description  (@16@0:8)
+    - init  (@16@0:8)
+    - .cxx_destruct  (v16@0:8)
+    - initWithCoder:  (@24@0:8@16)
+    - dealloc  (v16@0:8)
+    - ioSurface  (^{__IOSurface=}16@0:8)
+    - startOffset  (@16@0:8)
+    - encodeWithCoder:  (v24@0:8@16)
+    - initWithIOSurface:startOffset:shouldRetain:  (@36@0:8^{__IOSurface=}16@24B32)
+  Class methods:
+    + new  (@16@0:8)
+    + supportsSecureCoding  (B16@0:8)
+    + objectWithIOSurface:  (@24@0:8^{__IOSurface=}16)
+    + createIOSurfaceWithWidth:pixel_size:height:  (^{__IOSurface=}28@0:8i16i20i24)
+    + createIOSurfaceWithWidth:pixel_size:height:bytesPerElement:  (^{__IOSurface=}32@0:8i16i20i24i28)
+    + objectWithIOSurface:startOffset:  (@32@0:8^{__IOSurface=}16@24)
+    + objectWithIOSurfaceNoRetain:startOffset:  (@32@0:8^{__IOSurface=}16@24)
+  Properties:
+    ioSurface  [T^{__IOSurface=},R,N,V_ioSurface]
+    startOffset  [T@"NSNumber",R,N,V_startOffset]
+  Wrapped object: _ANEIOSurfaceObject @ 0xc9ecd0000
+  Property values (via valueForKey:):
+    ioSurface = <exception: [<_ANEIOSurfaceObject 0xc9ecd0000> valueForUndefinedKey:]: this class is not key value coding-compliant for the key ioSurface.>
+    startOffset = 0
+  Recovered IOSurface from wrapper — properties:
+  Surface 'recovered' (id=1032, seed=0):
+    Width:           128
+    Height:          1
+    BytesPerElement: 1
+    BytesPerRow:     128
+    AllocSize:       128
+    PixelFormat:     0x00000000 (0)
+    PlaneCount:      0
+    BaseAddress:     0x104570000 (alignment: 32768 bytes)
+  Matches original layout: YES
+
+--- Part 4: CoreML Integration ---
+  Swizzle installed on +[_ANEIOSurfaceObject objectWithIOSurface:]
+  Compiling model: stage1/model/minimal_ane.mlpackage
+  Compiled to: /var/folders/hw/9m3g7fvn4_l3rp2y473km9sm0000gn/T/minimal_ane.mlmodelc
+  Model loaded (computeUnits=All)
+  Running inference...
+  Inference succeeded
+  Swizzle restored
+
+  IOSurfaces observed during CoreML inference: 0
+  (No surfaces intercepted — CoreML may not use _ANEIOSurfaceObject on this OS version, or the model ran on CPU/GPU)
+
+--- Summary ---
+maderix layout (width=bytes, height=1, bpe=1, pixFmt=0): NOT TESTED (no surfaces intercepted)
+System page size: 16384 bytes
+Surfaces observed during CoreML inference: 0

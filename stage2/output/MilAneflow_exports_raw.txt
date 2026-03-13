@@ -1,0 +1,35 @@
+/System/Library/PrivateFrameworks/MilAneflow.framework/MilAneflow [arm64e]:
+    -exports:
+        offset      symbol
+        0x0014E9E8  _MilAneflowVersionNumber
+        0x0014E9B8  _MilAneflowVersionString
+        0x00117D60  _make_milaneflow_context
+        0x00119A28  _milaneflow_bind_function_input
+        0x0011AA40  _milaneflow_bind_function_output
+        0x00117ED4  _milaneflow_copy_error_message
+        0x00117F44  _milaneflow_copy_location_message
+        0x00117EB8  _milaneflow_error_message_size
+        0x0011BA24  _milaneflow_execute_function
+        0x001199BC  _milaneflow_free_bind_result
+        0x00117E60  _milaneflow_free_context
+        0x00117F98  _milaneflow_free_execution_result
+        0x00118790  _milaneflow_free_function_handle
+        0x001193A8  _milaneflow_free_io_handle
+        0x00119050  _milaneflow_free_name_list
+        0x001186F0  _milaneflow_free_program_handle
+        0x00119918  _milaneflow_free_strided_bind_options
+        0x00118EA4  _milaneflow_function_input_name_list
+        0x00119548  _milaneflow_function_io_dim_size
+        0x00119414  _milaneflow_function_io_dtype
+        0x001194BC  _milaneflow_function_io_rank
+        0x00118C98  _milaneflow_function_name_list
+        0x00118F88  _milaneflow_function_output_name_list
+        0x00117F28  _milaneflow_location_message_size
+        0x00119670  _milaneflow_make_strided_bind_options
+        0x00118D44  _milaneflow_opset_name_list
+        0x001188AC  _milaneflow_try_function
+        0x00119074  _milaneflow_try_input_io_handle
+        0x0011920C  _milaneflow_try_output_io_handle
+        0x00118004  _milaneflow_try_program_from_file
+        0x001185A4  _milaneflow_try_program_from_string
+        0x00117D28  _register_aneflow_opsets

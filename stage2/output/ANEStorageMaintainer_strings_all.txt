@@ -1,0 +1,197 @@
+@(#)PROGRAM:ANEStorageMaintainer  PROJECT:AppleNeuralEngine-1
+%@: client(%d) : missing entitlement(%@)
+%@: directoryPath=%@ : err=%@
+%@: Removing compiled JIT models associated with =%@ :
+%@: modelFilePath=%@
+%@: open(%s, (O_RDONLY|O_NOFOLLOW)) failed. errno=%d : %s
+%@: stat(%s) failed. errno=%d : %s
+%@: fcntl(F_RDADVISE). errno=%d : %s
+size=%d
+ %{public, signpost.description:begin_time}llu 
+_ANED_MODEL_READ_ADVISE
+%@: mmap(%s) failed. sbuf.st_size=%lld : fd=%d errno=%d : %s
+%@: munmap(%s) failed. bytes=%p : len=%lu errno=%d : %s
+%@: nil modelData for %s
+%@: +updateAccessTimeForFilePath:%@ failed
+%@: weightFilePath=%@
+_ANED_WEIGHT_READ_ADVISE
+%@: setxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: getxattr(%@, %@, %p, %lu) missing attribute  : errno=%d
+%@: getxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: filePath=%@
+%@: +setAccessTime:forFilePath failed
+%@: Skipping update for filePath=%@
+Failed to remove %@ : error=%@
+%@: START - pathURL=%@
+%@: URL=%@ : error=%@
+_ANED_MODELCACHE_GC
+%@: ---> url=%@
+%@: Nil sourcePathname! : srcStoreURL=%@ : lErr=%@
+%@: --->> sourcePathname=%@
+%@: Missing sourcePathname=%@ : isDirectory=%d
+modelCacheRetainPath=%@
+modelRetainFileExists=%d
+retainModelCache=%d
+%@: Remove modelDirURL=%@ : %@
+%u, ok:%u, attemptedCount:%lu, removedCount:%lu
+%@: END - pathURL=%@ : attemptedCount=%lu : removedCount=%lu
+%{public, signpost.description:begin_time}llu 
+%@: attributesOfItemAtPath:error: failed. directoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. directoryPath=%@ : err=%@
+%@: attributesOfItemAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: removing %@
+%@: FAILED to remove %@
+Fail to open %s %{darwin.errno}d
+Fail to mark %s as purgeable (err %d) (%{darwin.errno}d) (flags 0x%llx)
+Mark %s as purgeable (flags 0x%llx)
+%@: START: pathURL=%@
+%@: garbageCollectDanglingModelsAtPath: failed
+%@: END: pathURL=%@
+_ANEStorageMaintainerProtocol
+ServiceDelegate
+NSXPCListenerDelegate
+NSObject
+_ANEStorageHelper
+_ANEStorageMaintainer
+allKeys
+T@"NSString",?,R,C
+modelBinaryName
+TQ,R
+serviceListener
+URLByDeletingLastPathComponent
+setAccessTime:forModelFilePath:
+_markPurgeablePath:error:
+uniqueFirstLevelSubdirectories:
+T#,R
+isProxy
+T@"NSString",R,C
+release
+URLByAppendingPathComponent:
+UTF8String
+stringByAppendingPathComponent:
+addEntriesFromDictionary:
+addObject:
+addSubdirectoryDetails:directoryPath:size:
+arrayWithObjects:count:
+attributesOfItemAtPath:error:
+autorelease
+boolValue
+bytes
+class
+compare:
+conformsToProtocol:
+copy
+countByEnumeratingWithState:objects:count:
+createModelCacheDictionary
+daemon
+dateWithTimeIntervalSince1970:
+dateWithTimeIntervalSinceNow:
+debugDescription
+defaultManager
+description
+dictionaryWithObjects:forKeys:count:
+enableApfsPurging
+enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+errorWithDomain:code:userInfo:
+fileExistsAtPath:isDirectory:
+fileSize
+firstObject
+garbageCollectDanglingModelsAtPath:
+getAccessTimeForFilePath:
+hash
+initWithBytesNoCopy:length:deallocator:
+initialize
+interfaceWithProtocol:
+invalidate
+isEqual:
+isEqualToString:
+isKindOfClass:
+isMemberOfClass:
+lastPathComponent
+length
+listener:shouldAcceptNewConnection:
+maintenance
+markPathAndDirectParentPurgeable:error:
+memoryMapModelAtPath:isPrecompiled:modelAttributes:
+memoryMapModelAtPath:modelAttributes:
+memoryMapWeightAtPath:
+mergeModelCacheStorageInformation:with:
+modelCacheRetainName
+modelSourceStoreName
+mutableCopy
+numberWithUnsignedInteger:
+numberWithUnsignedLongLong:
+objectForKeyedSubscript:
+path
+pathComponents
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+processIdentifier
+purgeDanglingModelsAt:withReply:
+removeDirectoryAtPath:
+removeFilePath:ifDate:olderThanSecond:
+removeItemAtPath:error:
+removeItemAtURL:error:
+removeShapesDirectoryAtPath:
+respondsToSelector:
+resume
+retain
+retainCount
+self
+setByAddingObjectsFromArray:
+setDelegate:
+setExportedInterface:
+setExportedObject:
+setObject:forKeyedSubscript:
+setWithArray:
+sizeOfDirectoryAtPath:recursionLevel:
+sizeOfModelCacheAtPath:purgeSubdirectories:
+storageMaintainerAccessEntitlement
+stringByDeletingLastPathComponent
+stringWithContentsOfURL:encoding:error:
+subpathsOfDirectoryAtPath:error:
+superclass
+timeIntervalSince1970
+unsignedIntegerValue
+unsignedLongLongValue
+updateAccessTimeForFilePath:
+valueForEntitlement:
+zone
+v32@0:8@16@?24
+v32@0:8@"NSURL"16@?<v@?B>24
+B24@0:8@16
+#16@0:8
+@16@0:8
+@24@0:8:16
+@32@0:8:16@24
+@40@0:8:16@24@32
+B16@0:8
+B24@0:8#16
+B24@0:8:16
+Vv16@0:8
+Q16@0:8
+^{_NSZone=}16@0:8
+B24@0:8@"Protocol"16
+@"NSString"16@0:8
+B32@0:8@16@24
+B32@0:8@"NSXPCListener"16@"NSXPCConnection"24
+v16@0:8
+@32@0:8@16^@24
+@36@0:8@16B24^@28
+@24@0:8@16
+v40@0:8@16@24@32
+@32@0:8@16Q24
+v40@0:8@16@24Q32
+@28@0:8@16B24
+@32@0:8@16@24
+B32@0:8@16^@24
+v8@?0
+com.apple.aned.storageAsyncIO
+v24@?0^v8Q16
+kANEAccessSeconds
+B24@?0@"NSURL"8@"NSError"16
+Success!
+TOTAL
+DETAILS

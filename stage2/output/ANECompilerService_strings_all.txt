@@ -1,0 +1,586 @@
+@(#)PROGRAM:ANECompilerService  PROJECT:AppleNeuralEngine-1
+kANEFModelType
+kANEFModelCoreML
+kANEFModelANECIR
+kANEFModelPreCompiled
+kANEFModelMIL
+kANEFModelMLIR
+kANEFModelLLIRBundle
+kANEFNetPlistFilenameKey
+kANEFCompilerOptionsFilenameKey
+kANEFModelLoadPerformanceStats
+kANEFEnablePowerSavingKey
+kANEFEnableLateLatchKey
+kANEFEspressoFileResourcesKey
+kANEFSkipPreparePhaseKey
+kANEFconstantSurfaceID
+constantSurfaceAlignment
+kANEFIntermediateBufferHandleKey
+kANEFModelIsEncryptedKey
+kANEFMemoryPoolIDKey
+kANEFModelIdentityStrKey
+kANEFAOTCacheUrlIdentifierKey
+kANEFKeepModelMemoryWiredKey
+ANEFModelDescription
+ANEFModelProcedures
+ANEFModelProcedureID
+ANEFModelInputSymbolIndexArray
+ANEFModelOutputSymbolIndexArray
+kANEFModelInputSymbolsArrayKey
+kANEFModelOutputSymbolsArrayKey
+kANEFModelProcedureNameToIDMapKey
+kANEFModelProcedureNameToStatsSizeMapKey
+ANEFModelInput16KAlignmentArray
+ANEFModelOutput16KAlignmentArray
+kANEFPerformanceStatsMask
+kANEFDisableIOFencesUseSharedEventsKey
+kANEFEnableFWToFWSignal
+com.apple.appleneuralengine._ANEModel.AllSegments
+kANEModelKeyEspressoTranslationOptions
+kANEFModelHasCacheURLIdentifierKey
+kANEFModelCacheIdentifierUsingSourceURLKey
+kANEFRetainModelsWithoutSourceURLKey
+kANEFCompilationInitiatedByE5MLKey
+kANEFBaseModelIdentifierKey
+kANEFModelInstanceParameters
+v8@?0
+com.apple.aned.modelCacheAsyncIO
+v24@?0@"NSString"8@"NSString"16
+shapes
+com.apple.private.ANEStorageMaintainer
+v16@?0@"NSError"8
+v12@?0B8
+B24@?0@"NSURL"8@"NSError"16
+Success!
+_ANECVAIRCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+modelCompilation
+csIdentity
+modelURL
+privacy_score
+modelType
+compilationArgs
+modelIRTranslationTime
+modelCompileTime
+modelCompiled
+com.apple.aned.storageAsyncIO
+v24@?0^v8Q16
+kANEAccessSeconds
+TOTAL
+DETAILS
+_ANEMILCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+_ANEEspressoIRTranslator : error %s
+ModelFailsEspressoCompilation
+com.apple._ANETasks.defaultQueue
+v16@?0@"NSObject<OS_xpc_object>"8
+_ANEMLIRCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+NetworkSourceFileName
+NetworkSourcePath
+NetworkJITShapesName
+NetworkJITShapesPath
+_ANECompiler : ANECCompile() FAILED
+InputNetworks
+%@.tmp
+OutputFilePath
+OutputFileName
+%@%@%@
+h13g
+BSSLimit
+OptionsFilePath
+v20@?0i8^{__CFDictionary=}12
+ErrorList
+ANECCompile(%@) FAILED: err=%@
+ModelFailsToCompileANECIR
+compileModelJIT: FAILED: lAttr=%@ : lErr=%@
+TargetArchitecture
+mpsConstants
+model.llir.bundle
+mpsConstantDataRef
+mpsConstantDataAlignment
+_ANECoreMLModelCompiler : error %@
+.net
+model.espresso.net
+%@%@
+.bin:
+%@/%@/%@/%@/
+Directory used for optionsFilePath (%@)
+No compiler options at optionsFilePath (%@)
+com.apple.aned
+main
+com.apple.aneuserd
+TMPDIR
+MODELCACHEDIR
+SBEXTENSION
+com.apple.aned.read-only
+com.apple.aneuserd.read-only
+com.apple.ANECompilerService
+com.apple.compilerService.csQueue
+URLForBundleID:
+T#,R
+containsString:
+T@"NSObject<OS_xpc_object>",R,N,V_executionCriteria
+handler
+T@"NSString",R,C
+isProxy
+T@"NSURL",R,N,V_cacheDir
+modelBinaryName
+TQ,R
+notRecentlyUsedSecondsThreshold
+URLByAppendingPathComponent:
+release
+URLByDeletingLastPathComponent
+serviceListener
+URLForModel:bundleID:aotCacheUrlIdentifier:
+setAccessTime:forModelFilePath:
+URLForModel:bundleID:forAllSegments:aotCacheUrlIdentifier:
+uniqueFirstLevelSubdirectories:
+URLForModel:bundleID:useSourceURL:aotCacheUrlIdentifier:
+.cxx_destruct
+allKeys
+T@"NSObject<OS_dispatch_queue>",R,N,V_queue
+createErrorWithUnderlyingError:
+T@"NSString",?,R,C
+isInternalBuild
+T@"NSString",R,C,N,V_name
+T@?,R,N,V_handler
+TQ,R,N,V_periodSeconds
+numberWithBool:
+URLByAppendingPathComponent:isDirectory:
+releaseSandboxExtension:handle:
+URLForModel:bundleID:
+URLForModel:bundleID:forAllSegments:
+stringByAppendingPathComponent:
+URLForModel:bundleID:useSourceURL:
+unregisterTask:
+URLForModel:bundleID:useSourceURL:forAllSegments:aotCacheUrlIdentifier:
+URLForModelHash:bundleID:
+UTF8String
+_cacheDir
+_executionCriteria
+_handler
+_markPurgeablePath:error:
+_name
+_periodSeconds
+_queue
+addEntriesFromDictionary:
+addObject:
+addSubdirectoryDetails:directoryPath:size:
+addValue:forScalarKey:
+aneSubType
+aneSubTypeProductVariant
+aneSubTypeVariant
+ane_addWriteModeForPath:
+ane_addWriteModeIfMissing:originalMode:
+arrayWithObjects:count:
+attributesOfItemAtPath:error:
+autorelease
+boolValue
+bytes
+cacheDir
+cacheURLIdentifierForModel:useSourceURL:withReply:
+cachedModelAllSegmentsPathFor:csIdentity:
+cachedModelPathFor:csIdentity:
+cachedModelPathFor:csIdentity:useSourceURL:
+cachedModelPathMatchingHash:csIdentity:
+cachedModelRetainNameFor:
+cachedModelRetainNameFor:csIdentity:
+cachedSourceModelStoreNameFor:
+cachedSourceModelStoreNameFor:csIdentity:
+canAccessPathAt:methodName:error:
+class
+cloneIfWritable:isEncryptedModel:cloneDirectory:
+common
+compare:
+compileModel:options:ok:error:
+compileModelAt:csIdentity:key:optionsFilename:tempDirectory:outputURL:saveSourceModelPath:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+compileModelAt:csIdentity:plistFilename:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+compileModelAt:csIdentity:sandboxExtension:options:tempDirectory:cloneDirectory:outputURL:aotModelBinaryPath:withReply:
+compileModelAt:modelName:csIdentity:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:mpsConstants:ok:error:
+compileModelAt:modelName:csIdentity:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+compileModelJIT:ok:error:
+compiler
+compilerServiceAccessEntitlement
+conformsToProtocol:
+consumeSandboxExtension:forModel:error:
+consumeSandboxExtension:forPath:error:
+copy
+countByEnumeratingWithState:objects:count:
+createDirectoryAtPath:withIntermediateDirectories:attributes:error:
+createErrorForPlan:status:
+createErrorWithString:
+createFileAtPath:contents:attributes:
+createInMemoryConstants:
+createJITNetworkFromModelAtPath:modelFilename:aotModelAtPath:aotModelFilename:
+createModelCacheDictionary
+createModelCacheRetain:
+createNetworkFromModelAtPath:modelFilename:
+currentConnection
+daemon
+dataWithBytesNoCopy:length:freeWhenDone:
+date
+dateWithTimeIntervalSince1970:
+dateWithTimeIntervalSinceNow:
+debugDescription
+defaultANECIRFileName
+defaultCompilerOptionsFilename
+defaultLLIRBundleName
+defaultMILFileName
+defaultMLIRFileName
+defaultManager
+description
+destroyEspresso:ctx:
+dictionaryWithObjects:forKeys:count:
+enableApfsPurging
+enumeratorAtPath:
+enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+errorDomainCompiler
+errorDomainEspresso
+errorWithDomain:code:userInfo:
+executionCriteria
+fileAccessErrorForMethod:
+fileAttributes
+fileExistsAtPath:
+fileExistsAtPath:isDirectory:
+filePathForModel:bundleID:
+fileSize
+fileSystemRepresentation
+fileURLWithPath:
+firstObject
+garbageCollectDanglingModels
+garbageCollectDanglingModelsAtPath:
+getAccessTimeForFilePath:
+getCacheURLIdentifier
+getDiskSpaceForBundleID:
+getDiskSpaceItemizedByBundleIDAndPurge:
+getModelBinaryPathFromURLIdentifier:bundleID:
+hasDirectoryPath
+hasPrefix:
+hash
+hexStringForString:
+identifierSource
+init
+initWithBytesNoCopy:length:deallocator:
+initWithName:period:handler:
+initWithServiceName:
+initWithURL:
+initWithURL:createDirectory:
+initialize
+intValue
+interfaceWithProtocol:
+internalLibraryPath
+invalidate
+ioSurface
+isEqual:
+isEqualToString:
+isKindOfClass:
+isMemberOfClass:
+isSystemModelPath:
+issueSandboxExtensionForModel:error:
+issueSandboxExtensionForPath:error:
+lastPathComponent
+length
+listener:shouldAcceptNewConnection:
+markPathAndDirectParentPurgeable:error:
+memoryMapModelAtPath:isPrecompiled:modelAttributes:
+memoryMapModelAtPath:modelAttributes:
+memoryMapWeightAtPath:
+mergeModelCacheStorageInformation:with:
+modelCacheRetainName
+modelDataVaultDirectory
+modelSourceStoreName
+modelURL
+moveItemAtPath:toPath:error:
+mpsConstants
+mutableCopy
+name
+nextObject
+noSandboxExtension
+numberWithDouble:
+numberWithInteger:
+numberWithUnsignedInteger:
+numberWithUnsignedLongLong:
+objectAtIndex:
+objectForKey:
+objectForKeyedSubscript:
+path
+pathComponents
+pathExtension
+pathsForModelURL:
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+periodSeconds
+processIdentifier
+processModelShareAccessEntitlement
+purgeDanglingModelsAt:withReply:
+queue
+registerTask:
+removeAllModelsForBundleID:
+removeDirectoryAtPath:
+removeFilePath:ifDate:olderThanSecond:
+removeFilesFromDirectory:notAccessedInSeconds:
+removeIfStaleBinary:forModelPath:
+removeItemAtPath:error:
+removeItemAtURL:error:
+removeShapesDirectoryAtPath:
+removeStaleModels
+removeStaleModelsAtPath:
+reportTelemetryToPPS:playload:
+respondsToSelector:
+resume
+retain
+retainCount
+sandboxExtensionPathForModelURL:
+saveSourceModelPath:outputModelDirectory:
+scanAllPartitionsForModel:csIdentity:expunge:
+scheduleMaintenanceWithName:directoryPaths:
+self
+setAttributes:ofItemAtPath:error:
+setByAddingObjectsFromArray:
+setDelegate:
+setExportedInterface:
+setExportedObject:
+setObject:forKey:
+setObject:forKeyedSubscript:
+setRemoteObjectInterface:
+setWithArray:
+shouldEnforceSizeLimits
+sizeOfDirectoryAtPath:recursionLevel:
+sizeOfModelCacheAtPath:purgeSubdirectories:
+sourceURL
+startDanglingModelGC
+stringByDeletingLastPathComponent
+stringByReplacingOccurrencesOfString:withString:
+stringWithContentsOfURL:encoding:error:
+stringWithFormat:
+stringWithUTF8String:
+string_id
+subpathsOfDirectoryAtPath:error:
+superclass
+synchronousRemoteObjectProxyWithErrorHandler:
+systemLibraryPath
+systemModelsCacheDirectory
+taskWithName:period:handler:
+timeIntervalSince1970
+timeIntervalSinceDate:
+translateModelAt:key:outputPath:isEncryptedModel:translationOptions:error:
+trimmedModelPath:trimmedPath:
+unsignedIntegerValue
+unsignedLongLongValue
+unsignedShortValue
+updateAccessTimeForFilePath:
+userModelDataVaultDirectory
+valueForEntitlement:
+writeToFile:atomically:encoding:error:
+zone
+%@: FAILED creating cacheDir=%@ : err=%@
+%@: nil currentConnection
+%@: client(%d) : has entitlement(%@)
+%@: modelPathStr:%@ model.identifierSource:%u
+%@: useSourceURL:%u hexStr:%@ keyHexStr:%@
+%@: FAILED storing sourceModelPath=%@ to %@ : err=%@
+%@: FAILED creating %@
+%@: attributesOfItemAtPath:%@ returned nil : err=%@
+%@: attributesOfItemAtPath:%@ returned nil : err=%@ : Forcing removal!
+%@: FAILED to remove %@ : err=%@
+%@: Could not create connection to %@
+%@: Could not create connection to %@ : error=%@
+%@: status=%@
+%@: URL=%@ : error=%@
+model.string_id:%llu %u
+_ANED_PURGE_COMPILED_MODEL
+%@: Nil sourcePathname! : srcStoreURL=%@ : lErr=%@
+%@: [ sourcePathname=%@ %lu : modelPathname=%@ %lu ]
+%@: pathCsIdentity %@
+pathCsIdentity %@ is not matching csIdentity input%@ for model: %@
+%@: Remove modelDirURL=%@ : %@
+%@: Found modelDirURL=%@ : total so far (%lu)
+model.string_id:%llu %u ok:%u
+%@: modelDirURL=%@ : NOT removing [ sourcePathname=%@ %lu : modelPathname=%@ %lu ]
+%{public, signpost.description:begin_time}llu 
+%@ inputModelPath=%@ sourceModelPath=%@
+%@: %@
+%@: directoryPath=%@ : err=%@
+%@: Removing compiled JIT models associated with =%@ :
+%@: modelFilePath=%@
+%@: open(%s, (O_RDONLY|O_NOFOLLOW)) failed. errno=%d : %s
+%@: stat(%s) failed. errno=%d : %s
+%@: fcntl(F_RDADVISE). errno=%d : %s
+size=%d
+ %{public, signpost.description:begin_time}llu 
+_ANED_MODEL_READ_ADVISE
+%@: mmap(%s) failed. sbuf.st_size=%lld : fd=%d errno=%d : %s
+%@: munmap(%s) failed. bytes=%p : len=%lu errno=%d : %s
+%@: nil modelData for %s
+%@: +updateAccessTimeForFilePath:%@ failed
+%@: weightFilePath=%@
+_ANED_WEIGHT_READ_ADVISE
+%@: setxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: getxattr(%@, %@, %p, %lu) missing attribute  : errno=%d
+%@: getxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: filePath=%@
+%@: +setAccessTime:forFilePath failed
+%@: Skipping update for filePath=%@
+Failed to remove %@ : error=%@
+%@: START - pathURL=%@
+_ANED_MODELCACHE_GC
+%@: ---> url=%@
+%@: --->> sourcePathname=%@
+%@: Missing sourcePathname=%@ : isDirectory=%d
+modelCacheRetainPath=%@
+modelRetainFileExists=%d
+retainModelCache=%d
+%u, ok:%u, attemptedCount:%lu, removedCount:%lu
+%@: END - pathURL=%@ : attemptedCount=%lu : removedCount=%lu
+%@: attributesOfItemAtPath:error: failed. directoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. directoryPath=%@ : err=%@
+%@: attributesOfItemAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: removing %@
+%@: FAILED to remove %@
+Fail to open %s %{darwin.errno}d
+Fail to mark %s as purgeable (err %d) (%{darwin.errno}d) (flags 0x%llx)
+Mark %s as purgeable (flags 0x%llx)
+%@: fail to chmod (%@) with originalMode=0x%x errno=%{darwin:errno}d
+%@: fail to stat (%@) with errno=%{darwin:errno}d
+%@: sandbox_extension_issue_file() returned NULL. path=%@
+%@: Inaccessible file (%@) : error=%@
+%@: pathStr=%@ sandboxExtension=%@
+%@: model=%@ modelPathStr=%@
+%@: model=%@ sandboxExtension=%@
+%@: Sandbox extension(%@) consume failed (errno=%d) : %s
+%@: Sandbox extension(%@) consumed
+%@: Sandbox extension is nil/not valid
+%@: Failed to set int option for %@ and value: %d
+%@: Creating espresso plan for encrypted model
+%@: Missing access time for %@
+Registered CTS task %@
+Done running activity %@, extended=%d
+Running activity %@, extended=%d
+Checking-in activity %@
+%@: START : compileModelJIT compilerRequest.aotModelBinaryPath=%s : inputModelPath(JIT)=%s modelFilename(JIT)=%s
+%u ok:%u
+_ANEF_JIT_ANEC_COMPILE
+%@: targetArchitecture=%@
+%@: set BSSLimit for targetArchitecture=%@ to 8G
+%@: compiling encrypted model
+%@: inputModelPath=%@ : optionsFilePath=%@ : compilerOptions=%@
+%u ret:%d
+%@: FAILED removing %@ : lErr=%@
+%@: FAILED moving %@ to %@ : lErr=%@
+%@: FAILED make %@ as purgeable : errorForPurgeable=%@
+%@: attributesOfItemAtPath:%@ returned nil : lErr=%@
+%@: setAttributes:%@ ofItemAtPath:%@ failed : lErr=%@
+%@: Attempt to store %@ to %@
+%@: FAILED storing %@ to %@
+%@: lAttr=%@
+%@: compileModel is JITModel
+Calling ANE compiler
+Calling ANECCompileOnline... modelFilename=%@ compilerInput:%@ compilerOptions:%@
+Calling ANE compiler done ret(%d)
+%@: Attempt to create %@
+Failed to get surface for key: %@ from mps constants dict
+Failed to get alignment for key: %@ from mps constants dict
+Failed to get convert alignment to number for key: %@
+Done adding in-memory constant to compiler dictionary
+%@: optionsFilePath=%@
+%@: %@ : FAILED : [_ANEEspressoIRTranslator -translateModelAt:%@ key=%@ outputPath:%@]
+%@, : [_ANEEspressoIRTranslator -translateModelAt:%@ key=%@ outputPath:%@] FAILED: %@
+%@: client(%d) : missing entitlement(%@)
+%s: _set_user_dir_suffix("%s") FAILED. errno=%d
+%s: Unexpected UID: (%d) talking to ANECompilerService
+EnterSandbox isRootDaemon is %d
+failed to resolve tempdir directory: %{darwin.errno}d
+Failed to enter sandbox: %s
+model.string_id:%llu
+_ANEC_MODEL_COMPILE
+isLLIRBundle:%u
+%@: Can not specify both "%@" and "%@"
+%@: isEncryptedModel=%d
+%u model.string_id:%llu
+%@: ANECIRModel : bundleId=%@ model.modelURL=%@ model.sourceURL=%@ modelURL=%@ key=%@ output=%@
+%@: CoreMLModel: bundleId=%@ model.modelURL=%@ model.sourceURL=%@ modelURL=%@ key=%@ output=%@
+%@: MILModel : bundleId=%@ model.modelURL=%@ model.sourceURL=%@ modelURL=%@ key=%@ output=%@
+%@: MLIRModel : bundleId=%@ model.modelURL=%@ model.sourceURL=%@ modelURL=%@ key=%@ output=%@
+No model type set
+%@: SUCCESS: model=%@ : output=%@ : lAttr=%@ : lErr=(nil)
+%@: ERROR: model=%@ : output=%@ : lAttr=%@ : lErr=%@
+releaseSandboxExtension:(%@) handle:(%lld) failed (%d)
+_ANEStorageMaintainerProtocol
+_ANEModelCacheManager
+_ANEMaintenanceProtocol
+_ANECVAIRCompiler
+_ANEStorageHelper
+_ANEMILCompiler
+_ANESandboxingHelper
+_ANEEspressoIRTranslator
+_ANEInMemoryModelCacheManager
+_ANETask
+_ANETaskManager
+_ANEMLIRCompiler
+_ANECompiler
+_ANECoreMLModelCompiler
+_ANECompilerServiceProtocol
+ServiceDelegate
+NSXPCListenerDelegate
+NSObject
+_ANECompilerService
+v32@0:8@16@?24
+v32@0:8@"NSURL"16@?<v@?B>24
+v16@0:8
+@16@0:8
+B24@0:8@16
+@24@0:8@16
+B32@0:8@16@24
+v32@0:8@16@24
+v32@0:8@"NSString"16@"NSArray"24
+@28@0:8@16B24
+@32@0:8@16@24
+@36@0:8@16@24B32
+@40@0:8@16@24@32
+@44@0:8@16@24B32@36
+@48@0:8@16@24B32B36@40
+B36@0:8@16B24@?28
+@20@0:8B16
+B16@0:8
+B36@0:8@16@24B32
+@"NSURL"
+@100@0:8@16@24@32@40@48@56@64B72@76^B84^@92
+@32@0:8@16^@24
+@36@0:8@16B24^@28
+v40@0:8@16@24@32
+@32@0:8@16Q24
+v40@0:8@16@24Q32
+B32@0:8@16^@24
+B28@0:8@16S24
+B40@0:8@16@24^@32
+q40@0:8@16@24^@32
+B32@0:8@16q24
+@28@0:8^v16i24
+B60@0:8@16@24@32B40@44^@52
+v32@0:8^v16^v24
+B32@0:8@16d24
+Q16@0:8
+@40@0:8@16Q24@?32
+@?16@0:8
+@"NSString"
+@"NSObject<OS_dispatch_queue>"
+@"NSObject<OS_xpc_object>"
+v24@0:8@16
+@108@0:8@16@24@32@40@48@56@64B72@76@84^B92^@100
+@48@0:8@16@24@32@40
+@40@0:8^{?=@@@@@@@BBB@}16^B24^@32
+@48@0:8^{?=@@@@@@@BBB@}16@24^B32^@40
+@108@0:8@16@24@32@40@48@56@64@72B80@84^B92^@100
+v88@0:8@16@24@32@40@48@56@64@72@?80
+v88@0:8@"_ANEModel"16@"NSString"24@"NSString"32@"NSDictionary"40@"NSString"48@"NSString"56@"NSURL"64@"NSString"72@?<v@?B@"NSDictionary"@"NSError">80
+#16@0:8
+@24@0:8:16
+@32@0:8:16@24
+@40@0:8:16@24@32
+B24@0:8#16
+B24@0:8:16
+Vv16@0:8
+^{_NSZone=}16@0:8
+B24@0:8@"Protocol"16
+@"NSString"16@0:8
+B32@0:8@"NSXPCListener"16@"NSXPCConnection"24

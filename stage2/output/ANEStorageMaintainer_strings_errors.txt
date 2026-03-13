@@ -1,0 +1,29 @@
+%@: open(%s, (O_RDONLY|O_NOFOLLOW)) failed. errno=%d : %s
+%@: stat(%s) failed. errno=%d : %s
+%@: mmap(%s) failed. sbuf.st_size=%lld : fd=%d errno=%d : %s
+%@: munmap(%s) failed. bytes=%p : len=%lu errno=%d : %s
+%@: +updateAccessTimeForFilePath:%@ failed
+%@: setxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: getxattr(%@, %@, %p, %lu) failed  : errno=%d
+%@: +setAccessTime:forFilePath failed
+Failed to remove %@ : error=%@
+%@: URL=%@ : error=%@
+%@: attributesOfItemAtPath:error: failed. directoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. directoryPath=%@ : err=%@
+%@: attributesOfItemAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: subpathsOfDirectoryAtPath:error: failed. modelDirectoryPath=%@ : err=%@
+%@: FAILED to remove %@
+Fail to open %s %{darwin.errno}d
+Fail to mark %s as purgeable (err %d) (%{darwin.errno}d) (flags 0x%llx)
+%@: garbageCollectDanglingModelsAtPath: failed
+_markPurgeablePath:error:
+attributesOfItemAtPath:error:
+enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+errorWithDomain:code:userInfo:
+invalidate
+markPathAndDirectParentPurgeable:error:
+removeItemAtPath:error:
+removeItemAtURL:error:
+stringWithContentsOfURL:encoding:error:
+subpathsOfDirectoryAtPath:error:
+B24@?0@"NSURL"8@"NSError"16

@@ -1,0 +1,94 @@
+=== ANEServices C API Probe Results ===
+Timestamp : 2026-03-14 03:28:33
+Framework : /System/Library/PrivateFrameworks/ANEServices.framework/ANEServices
+PID       : 45353
+
+
+--- Symbol Resolution ---
+dlopen OK: /System/Library/PrivateFrameworks/ANEServices.framework/ANEServices
+
+  ANEServicesDeviceOpen                                    0x0001b60c69bc  FOUND
+  ANEServicesDeviceClose                                   0x0001b60c0750  FOUND
+  ANEServicesDeviceUpdateParameters                        0x0001b60c06a0  FOUND
+  ANEServicesHandleDeviceOpen                              0x0001b60c5a90  FOUND
+  ANEServicesInitializePlatformServices                    0x0001b60c8990  FOUND
+  ANEServicesLocateAndOpenHintedDevice                     0x0001b60c60d4  FOUND
+  ANEServicesProgramCreate                                 0x0001b60c3e8c  FOUND
+  ANEServicesProgramCreateNewInstance                      0x0001b60c4930  FOUND
+  ANEServicesProgramDestroy                                0x0001b60c25b8  FOUND
+  ANEServicesProgramPrepare                                0x0001b60c09fc  FOUND
+  ANEServicesProgramInputsReady                            0x0001b60c1b18  FOUND
+  ANEServicesProgramProcessRequestDirect                   0x0001b60c2ae4  FOUND
+  ANEServicesProgramMemoryMapRequest                       0x0001b60c3604  FOUND
+  ANEServicesProgramMemoryUnmapRequest                     0x0001b60c3a8c  FOUND
+  ANEServicesProgramCancelAllRequests                      0x0001b60c324c  FOUND
+  ANEServicesProgramCompleteAllRequests                    0x0001b60c3244  FOUND
+  ANEServicesProgramStop                                   0x0001b60c2134  FOUND
+  ANEServicesProgramChainingPrepare                        0x0001b60c1188  FOUND
+  ANEServicesProgramChainingSetActiveProcedure             0x0001b60c1e48  FOUND
+  ANEServicesProgramOutputSetEnqueue                       0x0001b60c1824  FOUND
+  ANEServicesSessionHintRequest                            0x0001b60c5650  FOUND
+  ANEServicesCheckPrivilegedVMAccess                       0x0001b60c63d0  FOUND
+  ZinComputeProgramMakeInitInfo                            0x0001b60a84a8  FOUND
+  ZinComputeProgramDestroyInitInfo                         0x0001b60a85fc  FOUND
+  ZinComputeProgramGetANEThreadFlavor                      0x0001b60a89cc  FOUND
+  ZinComputeProgramGetANEThreadFlavorCount                 0x0001b60a8a60  FOUND
+  ZinComputeProgramGetInitSection                          0x0001b60a83a8  FOUND
+  ZinComputeProgramGetMutableKernelSectionForProcedure     0x0001b60a8148  FOUND
+  ZinComputeProgramGetOperationByThreadID                  0x0001b60a8b80  FOUND
+  ZinComputeProgramProcedureGetAneOperations               0x0001b60a8fe0  FOUND
+  ZinComputeProgramAlign                                   0x0001b60a8b64  FOUND
+  ZinComputeProgramCollectOperationScheduleInfo            0x0001b60a8c6c  FOUND
+  ZinComputeProgramCompareCompilerVersion                  0x0001b60a8668  FOUND
+  ZinComputeProgramCompareLinkerVersion                    0x0001b60a87fc  FOUND
+  ZinComputeProgramFindFvmlib                              0x0001b60a82d4  FOUND
+  ZinComputeProgramFindFvmlibSpan                          0x0001b60a8300  FOUND
+  ZinComputeProgramFindSectionByIndex                      0x0001b60a805c  FOUND
+  ZinComputeProgramFindSectionByIndexSpan                  0x0001b60a80b8  FOUND
+  ZinComputeProgramGetProcedureANEThreadFlavorCount        0x0001b60a8ae4  FOUND
+  ZinComputeProgramGetProcedureNameFromGPUThread           0x0001b60a7d74  FOUND
+  ZinComputeProgramGetProcedureNameFromThread              0x0001b60a7d7c  FOUND
+  ZinComputeProgramGetProcedureTDCount                     0x0001b60a893c  FOUND
+  ZinComputeProgramIsMutableKernelSection                  0x0001b60a811c  FOUND
+  ZinIsOutsideBounds                                       0x0001b60b4ad4  FOUND
+  ZinIsStringOutsideBounds                                 0x0001b60b4b18  FOUND
+
+Symbols resolved: 45 / 45
+
+--- Phase 1: Device Open ---
+  (Each pattern runs in a forked child for crash isolation)
+
+  ANEServicesDeviceOpen(&dev, flags)        [pattern A]: CRASHED (SIGSEGV/SIGBUS or signal kill) - wrong signature
+  ANEServicesDeviceOpen(&dev, cfg, flags)   [pattern B]: CRASHED (SIGSEGV/SIGBUS or signal kill) - wrong signature
+  ANEServicesDeviceOpen(&dev)               [pattern C]: return=2  device_handle=0x0000000000000000  NULL
+  ANEServicesLocateAndOpenHintedDevice(&dev, hint, flags) [L1]: CRASHED (SIGSEGV/SIGBUS or signal kill) - wrong signature
+
+--- Phase 2: Program Create ---
+  NOTE: Using dummy device handle (0xdeadbeef0000) - expect error return
+  Goal: confirm ABI accepts call without symbol/instruction fault
+
+  ANEServicesProgramCreate(device, &prog, flags) [pattern A]: return=2  device_handle=0x0000000000000000  NULL
+  ANEServicesProgramCreate(device, &prog)        [pattern B]: CRASHED (SIGSEGV/SIGBUS or signal kill) - wrong signature
+
+--- Phase 3: ZinComputeProgram Exploration ---
+  (All calls use NULL/0 args - testing crash-safety with NULL program ptr)
+
+  ZinComputeProgramMakeInitInfo(NULL,0,0): CRASHED (SIGSEGV/SIGBUS) - NULL args not safe
+  ZinComputeProgramGetANEThreadFlavorCount(NULL):
+    flavor_count=3
+  ZinComputeProgramCompareCompilerVersion(NULL,0):
+    return=3
+  ZinComputeProgramCompareLinkerVersion(NULL,0):
+    return=3
+  ZinIsOutsideBounds(NULL,0,NULL,0):
+    return=0 (0=in-bounds?)
+
+--- Phase 4: Cleanup ---
+  dlclose(ANEServices): OK
+  NOTE: ANEServicesDeviceClose not called (no valid handle in parent)
+
+--- Summary ---
+  Functions resolved : 45 / 45
+  Framework loaded   : YES (then closed)
+  Device open        : SUCCESS (at least one pattern returned 0)
+  Program create     : CALLED (returned, possibly error)

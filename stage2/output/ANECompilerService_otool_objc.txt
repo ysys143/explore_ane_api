@@ -1,0 +1,1684 @@
+/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANECompilerService.xpc/Contents/MacOS/ANECompilerService:
+Contents of (__DATA_CONST,__objc_classlist) section
+00000001000213c0 0x100025340 _OBJC_CLASS_$__ANEModelCacheManager
+    isa        0x100025368 _OBJC_METACLASS_$__ANEModelCacheManager
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000240b0
+        flags          0x184 RO_HAS_CXX_STRUCTORS
+        instanceStart  8
+        instanceSize   16
+        reserved       0x0
+        ivarLayout     0x10001b6fb
+        layout map     0x01 
+        name           0x10001b6cd _ANEModelCacheManager
+        baseMethods    0x100016888
+            entsize 12 (relative)
+            count   29
+            name    0xe2e8 (0x100024b78 extends past end of file)
+            types   0x4fd0 (0x10001b864 extends past end of file)
+            imp     0xfffea9e0 (0x100001278 extends past end of file)
+            name    0xe5e4 (0x100024e80 extends past end of file)
+            types   0x501f (0x10001b8bf extends past end of file)
+            imp     0xfffea9f8 (0x10000129c extends past end of file)
+            name    0xe8d8 (0x100025180 extends past end of file)
+            types   0x4fcb (0x10001b877 extends past end of file)
+            imp     0xfffeabb8 (0x100001468 extends past end of file)
+            name    0xe2ec (0x100024ba0 extends past end of file)
+            types   0x5015 (0x10001b8cd extends past end of file)
+            imp     0xfffeac24 (0x1000014e0 extends past end of file)
+            name    0xe2f0 (0x100024bb0 extends past end of file)
+            types   0x5017 (0x10001b8db extends past end of file)
+            imp     0xfffeac24 (0x1000014ec extends past end of file)
+            name    0xe8bc (0x100025188 extends past end of file)
+            types   0x501c (0x10001b8ec extends past end of file)
+            imp     0xfffeac24 (0x1000014f8 extends past end of file)
+            name    0xe8b8 (0x100025190 extends past end of file)
+            types   0x4fff (0x10001b8db extends past end of file)
+            imp     0xfffeac24 (0x100001504 extends past end of file)
+            name    0xe8b4 (0x100025198 extends past end of file)
+            types   0x5015 (0x10001b8fd extends past end of file)
+            imp     0xfffeac20 (0x10000150c extends past end of file)
+            name    0xe2c8 (0x100024bb8 extends past end of file)
+            types   0x501d (0x10001b911 extends past end of file)
+            imp     0xfffeac20 (0x100001518 extends past end of file)
+            name    0xe2ac (0x100024ba8 extends past end of file)
+            types   0x4ffd (0x10001b8fd extends past end of file)
+            imp     0xfffeb2a4 (0x100001ba8 extends past end of file)
+            name    0xe340 (0x100024c48 extends past end of file)
+            types   0x501c (0x10001b928 extends past end of file)
+            imp     0xfffeb2a8 (0x100001bb8 extends past end of file)
+            name    0xe88c (0x1000251a0 extends past end of file)
+            types   0x4fb5 (0x10001b8cd extends past end of file)
+            imp     0xfffeb550 (0x100001e6c extends past end of file)
+            name    0xe330 (0x100024c50 extends past end of file)
+            types   0x4fb7 (0x10001b8db extends past end of file)
+            imp     0xfffeb618 (0x100001f40 extends past end of file)
+            name    0xe87c (0x1000251a8 extends past end of file)
+            types   0x4f9d (0x10001b8cd extends past end of file)
+            imp     0xfffeb708 (0x10000203c extends past end of file)
+            name    0xe878 (0x1000251b0 extends past end of file)
+            types   0x4f91 (0x10001b8cd extends past end of file)
+            imp     0xfffeb704 (0x100002044 extends past end of file)
+            name    0xe874 (0x1000251b8 extends past end of file)
+            types   0x4f85 (0x10001b8cd extends past end of file)
+            imp     0xfffeb7b4 (0x100002100 extends past end of file)
+            name    0xe870 (0x1000251c0 extends past end of file)
+            types   0x4f79 (0x10001b8cd extends past end of file)
+            imp     0xfffeba80 (0x1000023d8 extends past end of file)
+            name    0xe23c (0x100024b98 extends past end of file)
+            types   0x4f17 (0x10001b877 extends past end of file)
+            imp     0xfffec08c (0x1000029f0 extends past end of file)
+            name    0xe860 (0x1000251c8 extends past end of file)
+            types   0x4f00 (0x10001b86c extends past end of file)
+            imp     0xfffec104 (0x100002a74 extends past end of file)
+            name    0xe85c (0x1000251d0 extends past end of file)
+            types   0x4f55 (0x10001b8cd extends past end of file)
+            imp     0xfffec168 (0x100002ae4 extends past end of file)
+            name    0xe858 (0x1000251d8 extends past end of file)
+            types   0x4fb6 (0x10001b93a extends past end of file)
+            imp     0xfffec290 (0x100002c18 extends past end of file)
+            name    0xe854 (0x1000251e0 extends past end of file)
+            types   0x4ee7 (0x10001b877 extends past end of file)
+            imp     0xfffec310 (0x100002ca4 extends past end of file)
+            name    0xe850 (0x1000251e8 extends past end of file)
+            types   0x4fa9 (0x10001b945 extends past end of file)
+            imp     0xfffec390 (0x100002d30 extends past end of file)
+            name    0xe84c (0x1000251f0 extends past end of file)
+            types   0x4f9d (0x10001b945 extends past end of file)
+            imp     0xfffec38c (0x100002d38 extends past end of file)
+            name    0xe708 (0x1000250b8 extends past end of file)
+            types   0x4ea8 (0x10001b85c extends past end of file)
+            imp     0xfffec3d0 (0x100002d88 extends past end of file)
+            name    0xe83c (0x1000251f8 extends past end of file)
+            types   0x4ed0 (0x10001b890 extends past end of file)
+            imp     0xfffec704 (0x1000030c8 extends past end of file)
+            name    0xe838 (0x100025200 extends past end of file)
+            types   0x4f81 (0x10001b94d extends past end of file)
+            imp     0xfffec8c4 (0x100003294 extends past end of file)
+            name    0xe26c (0x100024c40 extends past end of file)
+            types   0x4e8c (0x10001b864 extends past end of file)
+            imp     0xfffed628 (0x100004004 extends past end of file)
+            name    0xe828 (0x100025208 extends past end of file)
+            types   0x4e78 (0x10001b85c extends past end of file)
+            imp     0xfffed624 (0x10000400c extends past end of file)
+        baseProtocols  0x100024010
+            count    1
+            list[0]  0x100025968
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b6e3 _ANEMaintenanceProtocol
+                protocols 0x100000000 __mh_execute_header
+                instanceMethods 0x100016b90
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe660 (0x1000251f8 extends past end of file)
+                    types   0x4cf4 (0x10001b890 extends past end of file)
+                    imp     0x0
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100000000 __mh_execute_header
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100024070
+            entsize   32
+            count     1
+            offset    0x100025320 8
+            name      0x0 __objc_empty_cache
+            type      0x10001b95e @"NSURL"
+            alignment 3
+            size      8
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100024098
+            entsize    16
+            count      1
+            name       0x100018b78 cacheDir
+            attributes 0x100018642 T@"NSURL",R,N,V_cacheDir
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024028
+        flags          0x185 RO_META RO_HAS_CXX_STRUCTORS
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b6cd _ANEModelCacheManager
+        baseMethods    0x1000165a0
+            entsize 12 (relative)
+            count   8
+            name    0xec68 (0x100025210 extends past end of file)
+            types   0x52b0 (0x10001b85c extends past end of file)
+            imp     0xfffeac08 (0x1000011b8 extends past end of file)
+            name    0xec64 (0x100025218 extends past end of file)
+            types   0x52ac (0x10001b864 extends past end of file)
+            imp     0xfffeacd8 (0x100001294 extends past end of file)
+            name    0xe900 (0x100024ec0 extends past end of file)
+            types   0x52a8 (0x10001b86c extends past end of file)
+            imp     0xfffeaea8 (0x100001470 extends past end of file)
+            name    0xe694 (0x100024c60 extends past end of file)
+            types   0x52a7 (0x10001b877 extends past end of file)
+            imp     0xfffebc04 (0x1000021d8 extends past end of file)
+            name    0xea60 (0x100025038 extends past end of file)
+            types   0x52a6 (0x10001b882 extends past end of file)
+            imp     0xfffebc80 (0x100002260 extends past end of file)
+            name    0xe674 (0x100024c58 extends past end of file)
+            types   0x528f (0x10001b877 extends past end of file)
+            imp     0xfffebec4 (0x1000024b0 extends past end of file)
+            name    0xe740 (0x100024d30 extends past end of file)
+            types   0x5278 (0x10001b86c extends past end of file)
+            imp     0xfffebf40 (0x100002538 extends past end of file)
+            name    0xec24 (0x100025220 extends past end of file)
+            types   0x5282 (0x10001b882 extends past end of file)
+            imp     0xfffebfe4 (0x1000025e8 extends past end of file)
+        baseProtocols  0x100024010
+            count    1
+            list[0]  0x100025968
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b6e3 _ANEMaintenanceProtocol
+                protocols 0x100000000 __mh_execute_header
+                instanceMethods 0x100016b90
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe660 (0x1000251f8 extends past end of file)
+                    types   0x4cf4 (0x10001b890 extends past end of file)
+                    imp     0x0
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100000000 __mh_execute_header
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213c8 0x1000253b8 _OBJC_CLASS_$__ANECVAIRCompiler
+    isa        0x100025390 _OBJC_METACLASS_$__ANECVAIRCompiler
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024140
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b6fd _ANECVAIRCompiler
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000240f8
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b6fd _ANECVAIRCompiler
+        baseMethods    0x100016440
+            entsize 12 (relative)
+            count   1
+            name    0xe850 (0x100024c98 extends past end of file)
+            types   0x551b (0x10001b967 extends past end of file)
+            imp     0xfffedbd4 (0x100004024 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213d0 0x1000253e0 _OBJC_CLASS_$__ANEStorageHelper
+    isa        0x100025408 _OBJC_METACLASS_$__ANEStorageHelper
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000241d0
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b70f _ANEStorageHelper
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024188
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b70f _ANEStorageHelper
+        baseMethods    0x100016670
+            entsize 12 (relative)
+            count   20
+            name    0xeb98 (0x100025210 extends past end of file)
+            types   0x51e0 (0x10001b85c extends past end of file)
+            imp     0xfffee160 (0x1000047e0 extends past end of file)
+            name    0xe964 (0x100024fe8 extends past end of file)
+            types   0x51e4 (0x10001b86c extends past end of file)
+            imp     0xfffee214 (0x1000048a0 extends past end of file)
+            name    0xeb98 (0x100025228 extends past end of file)
+            types   0x51d8 (0x10001b86c extends past end of file)
+            imp     0xfffee360 (0x1000049f8 extends past end of file)
+            name    0xeb94 (0x100025230 extends past end of file)
+            types   0x52f3 (0x10001b993 extends past end of file)
+            imp     0xfffee570 (0x100004c14 extends past end of file)
+            name    0xe848 (0x100024ef0 extends past end of file)
+            types   0x52f6 (0x10001b9a2 extends past end of file)
+            imp     0xfffee570 (0x100004c20 extends past end of file)
+            name    0xeb84 (0x100025238 extends past end of file)
+            types   0x51bf (0x10001b877 extends past end of file)
+            imp     0xfffeefb4 (0x100005670 extends past end of file)
+            name    0xe990 (0x100025050 extends past end of file)
+            types   0x51be (0x10001b882 extends past end of file)
+            imp     0xfffef930 (0x100005ff8 extends past end of file)
+            name    0xe764 (0x100024e30 extends past end of file)
+            types   0x51a7 (0x10001b877 extends past end of file)
+            imp     0xfffefae0 (0x1000061b4 extends past end of file)
+            name    0xea88 (0x100025160 extends past end of file)
+            types   0x5190 (0x10001b86c extends past end of file)
+            imp     0xfffefd3c (0x10000641c extends past end of file)
+            name    0xe90c (0x100024ff0 extends past end of file)
+            types   0x52cc (0x10001b9b4 extends past end of file)
+            imp     0xfffefe94 (0x100006580 extends past end of file)
+            name    0xe738 (0x100024e28 extends past end of file)
+            types   0x5178 (0x10001b86c extends past end of file)
+            imp     0xfffeffa0 (0x100006698 extends past end of file)
+            name    0xea44 (0x100025140 extends past end of file)
+            types   0x5177 (0x10001b877 extends past end of file)
+            imp     0xffff0dbc (0x1000074c0 extends past end of file)
+            name    0xe998 (0x1000250a0 extends past end of file)
+            types   0x52b9 (0x10001b9c5 extends past end of file)
+            imp     0xffff0f4c (0x10000765c extends past end of file)
+            name    0xe4d4 (0x100024be8 extends past end of file)
+            types   0x52bb (0x10001b9d3 extends past end of file)
+            imp     0xffff1540 (0x100007c5c extends past end of file)
+            name    0xe608 (0x100024d28 extends past end of file)
+            types   0x5140 (0x10001b864 extends past end of file)
+            imp     0xffff1628 (0x100007d50 extends past end of file)
+            name    0xe97c (0x1000250a8 extends past end of file)
+            types   0x518f (0x10001b8bf extends past end of file)
+            imp     0xffff16dc (0x100007e10 extends past end of file)
+            name    0xeb08 (0x100025240 extends past end of file)
+            types   0x5191 (0x10001b8cd extends past end of file)
+            imp     0xffff1d3c (0x10000847c extends past end of file)
+            name    0xe48c (0x100024bd0 extends past end of file)
+            types   0x529c (0x10001b9e4 extends past end of file)
+            imp     0xffff20c4 (0x100008810 extends past end of file)
+            name    0xe798 (0x100024ee8 extends past end of file)
+            types   0x5290 (0x10001b9e4 extends past end of file)
+            imp     0xffff2388 (0x100008ae0 extends past end of file)
+            name    0xe654 (0x100024db0 extends past end of file)
+            types   0x51e5 (0x10001b945 extends past end of file)
+            imp     0xffff2414 (0x100008b78 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213d8 0x100025458 _OBJC_CLASS_$__ANEMILCompiler
+    isa        0x100025430 _OBJC_METACLASS_$__ANEMILCompiler
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000242a0
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b725 _ANEMILCompiler
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024258
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b725 _ANEMILCompiler
+        baseMethods    0x100016570
+            entsize 12 (relative)
+            count   1
+            name    0xe730 (0x100024ca8 extends past end of file)
+            types   0x53eb (0x10001b967 extends past end of file)
+            imp     0xffff2978 (0x100008ef8 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213e0 0x1000254a8 _OBJC_CLASS_$__ANESandboxingHelper
+    isa        0x100025480 _OBJC_METACLASS_$__ANESandboxingHelper
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024330
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b735 _ANESandboxingHelper
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000242e8
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b735 _ANESandboxingHelper
+        baseMethods    0x100016608
+            entsize 12 (relative)
+            count   8
+            name    0xec00 (0x100025210 extends past end of file)
+            types   0x5248 (0x10001b85c extends past end of file)
+            imp     0xffff3020 (0x100009638 extends past end of file)
+            name    0xe64c (0x100024c68 extends past end of file)
+            types   0x53e1 (0x10001ba01 extends past end of file)
+            imp     0xffff305c (0x100009680 extends past end of file)
+            name    0xea08 (0x100025030 extends past end of file)
+            types   0x524b (0x10001b877 extends past end of file)
+            imp     0xffff3108 (0x100009738 extends past end of file)
+            name    0xe894 (0x100024ec8 extends past end of file)
+            types   0x535b (0x10001b993 extends past end of file)
+            imp     0xffff3200 (0x10000983c extends past end of file)
+            name    0xec08 (0x100025248 extends past end of file)
+            types   0x534f (0x10001b993 extends past end of file)
+            imp     0xffff354c (0x100009b94 extends past end of file)
+            name    0xe67c (0x100024cc8 extends past end of file)
+            types   0x53c3 (0x10001ba13 extends past end of file)
+            imp     0xffff379c (0x100009df0 extends past end of file)
+            name    0xe678 (0x100024cd0 extends past end of file)
+            types   0x53b7 (0x10001ba13 extends past end of file)
+            imp     0xffff3858 (0x100009eb8 extends past end of file)
+            name    0xe97c (0x100024fe0 extends past end of file)
+            types   0x53bd (0x10001ba25 extends past end of file)
+            imp     0xffff3b24 (0x10000a190 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213e8 0x1000254f8 _OBJC_CLASS_$__ANEEspressoIRTranslator
+    isa        0x1000254d0 _OBJC_METACLASS_$__ANEEspressoIRTranslator
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000243c0
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b74a _ANEEspressoIRTranslator
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024378
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b74a _ANEEspressoIRTranslator
+        baseMethods    0x100016508
+            entsize 12 (relative)
+            count   3
+            name    0xe7e8 (0x100024cf8 extends past end of file)
+            types   0x551f (0x10001ba33 extends past end of file)
+            imp     0xffff3cc4 (0x10000a1dc extends past end of file)
+            name    0xec14 (0x100025130 extends past end of file)
+            types   0x5522 (0x10001ba42 extends past end of file)
+            imp     0xffff3e4c (0x10000a370 extends past end of file)
+            name    0xe878 (0x100024da0 extends past end of file)
+            types   0x5531 (0x10001ba5d extends past end of file)
+            imp     0xffff4280 (0x10000a7b0 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213f0 0x100025520 _OBJC_CLASS_$__ANEInMemoryModelCacheManager
+    isa        0x100025548 _OBJC_METACLASS_$__ANEInMemoryModelCacheManager
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024490
+        flags          0x184 RO_HAS_CXX_STRUCTORS
+        instanceStart  8
+        instanceSize   16
+        reserved       0x0
+        ivarLayout     0x10001b6fb
+        layout map     0x01 
+        name           0x10001b763 _ANEInMemoryModelCacheManager
+        baseMethods    0x1000167d8
+            entsize 12 (relative)
+            count   14
+            name    0xe398 (0x100024b78 extends past end of file)
+            types   0x5080 (0x10001b864 extends past end of file)
+            imp     0xffff4004 (0x10000a7ec extends past end of file)
+            name    0xe694 (0x100024e80 extends past end of file)
+            types   0x50cf (0x10001b8bf extends past end of file)
+            imp     0xffff401c (0x10000a810 extends past end of file)
+            name    0xe988 (0x100025180 extends past end of file)
+            types   0x507b (0x10001b877 extends past end of file)
+            imp     0xffff41dc (0x10000a9dc extends past end of file)
+            name    0xe394 (0x100024b98 extends past end of file)
+            types   0x506f (0x10001b877 extends past end of file)
+            imp     0xffff41d8 (0x10000a9e4 extends past end of file)
+            name    0xe3b0 (0x100024bc0 extends past end of file)
+            types   0x50b9 (0x10001b8cd extends past end of file)
+            imp     0xffff4250 (0x10000aa68 extends past end of file)
+            name    0xea34 (0x100025250 extends past end of file)
+            types   0x50ad (0x10001b8cd extends past end of file)
+            imp     0xffff42fc (0x10000ab20 extends past end of file)
+            name    0xe9a0 (0x1000251c8 extends past end of file)
+            types   0x5040 (0x10001b86c extends past end of file)
+            imp     0xffff43ec (0x10000ac1c extends past end of file)
+            name    0xe9a4 (0x1000251d8 extends past end of file)
+            types   0x5102 (0x10001b93a extends past end of file)
+            imp     0xffff4450 (0x10000ac8c extends past end of file)
+            name    0xe9a0 (0x1000251e0 extends past end of file)
+            types   0x5033 (0x10001b877 extends past end of file)
+            imp     0xffff44d0 (0x10000ad18 extends past end of file)
+            name    0xe99c (0x1000251e8 extends past end of file)
+            types   0x50f5 (0x10001b945 extends past end of file)
+            imp     0xffff4550 (0x10000ada4 extends past end of file)
+            name    0xe7b8 (0x100025010 extends past end of file)
+            types   0x50e9 (0x10001b945 extends past end of file)
+            imp     0xffff4824 (0x10000b084 extends past end of file)
+            name    0xe994 (0x1000251f8 extends past end of file)
+            types   0x5028 (0x10001b890 extends past end of file)
+            imp     0xffff4888 (0x10000b0f4 extends past end of file)
+            name    0xe3d0 (0x100024c40 extends past end of file)
+            types   0x4ff0 (0x10001b864 extends past end of file)
+            imp     0xffff49d0 (0x10000b248 extends past end of file)
+            name    0xe98c (0x100025208 extends past end of file)
+            types   0x4fdc (0x10001b85c extends past end of file)
+            imp     0xffff49cc (0x10000b250 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100024450
+            entsize   32
+            count     1
+            offset    0x100025324 8
+            name      0x0 _OBJC_CLASS_$_NSObject
+            type      0x0 __objc_empty_cache
+            alignment 3
+            size      8
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100024478
+            entsize    16
+            count      1
+            name       0x100018b78 cacheDir
+            attributes 0x100018642 T@"NSURL",R,N,V_cacheDir
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024408
+        flags          0x185 RO_META RO_HAS_CXX_STRUCTORS
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b763 _ANEInMemoryModelCacheManager
+        baseMethods    0x100016538
+            entsize 12 (relative)
+            count   4
+            name    0xecd8 (0x100025218 extends past end of file)
+            types   0x5320 (0x10001b864 extends past end of file)
+            imp     0xffff42c0 (0x10000a808 extends past end of file)
+            name    0xeaac (0x100024ff8 extends past end of file)
+            types   0x551d (0x10001ba6d extends past end of file)
+            imp     0xffff4858 (0x10000adac extends past end of file)
+            name    0xe9f8 (0x100024f50 extends past end of file)
+            types   0x551f (0x10001ba7b extends past end of file)
+            imp     0xffff4aa4 (0x10000b004 extends past end of file)
+            name    0xeab4 (0x100025018 extends past end of file)
+            types   0x5304 (0x10001b86c extends past end of file)
+            imp     0xffff4aa4 (0x10000b010 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+00000001000213f8 0x100025570 _OBJC_CLASS_$__ANETask
+    isa        0x100025598 _OBJC_METACLASS_$__ANETask
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024620
+        flags          0x184 RO_HAS_CXX_STRUCTORS
+        instanceStart  8
+        instanceSize   48
+        reserved       0x0
+        ivarLayout     0x10001b78a
+        layout map     0x14 
+        name           0x10001b781 _ANETask
+        baseMethods    0x1000169f0
+            entsize 12 (relative)
+            count   8
+            name    0xe180 (0x100024b78 extends past end of file)
+            types   0x4e68 (0x10001b864 extends past end of file)
+            imp     0xffff4864 (0x10000b264 extends past end of file)
+            name    0xe46c (0x100024e70 extends past end of file)
+            types   0x507b (0x10001ba83 extends past end of file)
+            imp     0xffff4874 (0x10000b280 extends past end of file)
+            name    0xe848 (0x100025258 extends past end of file)
+            types   0x5067 (0x10001ba7b extends past end of file)
+            imp     0xffff4b6c (0x10000b584 extends past end of file)
+            name    0xe51c (0x100024f38 extends past end of file)
+            types   0x4e44 (0x10001b864 extends past end of file)
+            imp     0xffff4b68 (0x10000b58c extends past end of file)
+            name    0xe418 (0x100024e40 extends past end of file)
+            types   0x5069 (0x10001ba95 extends past end of file)
+            imp     0xffff4b64 (0x10000b594 extends past end of file)
+            name    0xe59c (0x100024fd0 extends past end of file)
+            types   0x4e2c (0x10001b864 extends past end of file)
+            imp     0xffff4b60 (0x10000b59c extends past end of file)
+            name    0xe3a0 (0x100024de0 extends past end of file)
+            types   0x4e20 (0x10001b864 extends past end of file)
+            imp     0xffff4b5c (0x10000b5a4 extends past end of file)
+            name    0xe7bc (0x100025208 extends past end of file)
+            types   0x4e0c (0x10001b85c extends past end of file)
+            imp     0xffff4b58 (0x10000b5ac extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100024520
+            entsize   32
+            count     5
+            offset    0x100025328 8
+            name      0x100018a32 _periodSeconds
+            type      0x10001ba9e Q
+            alignment 3
+            size      8
+            offset    0x10002532c 16
+            name      0x100018a2c _name
+            type      0x10001baa0 @"NSString"
+            alignment 3
+            size      8
+            offset    0x100025330 24
+            name      0x100018a09 _handler
+            type      0x10001baac @?
+            alignment 3
+            size      8
+            offset    0x100025334 32
+            name      0x100018a41 _queue
+            type      0x10001baaf @"NSObject<OS_dispatch_queue>"
+            alignment 3
+            size      8
+            offset    0x100025338 40
+            name      0x1000189f6 _executionCriteria
+            type      0x10001bace @"NSObject<OS_xpc_object>"
+            alignment 3
+            size      8
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x1000245c8
+            entsize    16
+            count      5
+            name       0x100019ac0 queue
+            attributes 0x1000187da T@"NSObject<OS_dispatch_queue>",R,N,V_queue
+            name       0x100019442 executionCriteria
+            attributes 0x1000185ed T@"NSObject<OS_xpc_object>",R,N,V_executionCriteria
+            name       0x100019a5c periodSeconds
+            attributes 0x10001887d TQ,R,N,V_periodSeconds
+            name       0x10001991f name
+            attributes 0x100018849 T@"NSString",R,C,N,V_name
+            name       0x100018621 handler
+            attributes 0x100018867 T@?,R,N,V_handler
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000244d8
+        flags          0x185 RO_META RO_HAS_CXX_STRUCTORS
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b781 _ANETask
+        baseMethods    0x100016768
+            entsize 12 (relative)
+            count   2
+            name    0xeaa8 (0x100025218 extends past end of file)
+            types   0x50f0 (0x10001b864 extends past end of file)
+            imp     0xffff4ae4 (0x10000b25c extends past end of file)
+            name    0xe99c (0x100025118 extends past end of file)
+            types   0x5303 (0x10001ba83 extends past end of file)
+            imp     0xffff4d78 (0x10000b4fc extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021400 0x1000255e8 _OBJC_CLASS_$__ANETaskManager
+    isa        0x1000255c0 _OBJC_METACLASS_$__ANETaskManager
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000246b0
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b78c _ANETaskManager
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024668
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b78c _ANETaskManager
+        baseMethods    0x100016788
+            entsize 12 (relative)
+            count   2
+            name    0xe848 (0x100024fd8 extends past end of file)
+            types   0x5355 (0x10001bae9 extends past end of file)
+            imp     0xffff4e70 (0x10000b608 extends past end of file)
+            name    0xeac4 (0x100025260 extends past end of file)
+            types   0x5349 (0x10001bae9 extends past end of file)
+            imp     0xffff5510 (0x10000bcb4 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021408 0x100025638 _OBJC_CLASS_$__ANEMLIRCompiler
+    isa        0x100025610 _OBJC_METACLASS_$__ANEMLIRCompiler
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024740
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b79c _ANEMLIRCompiler
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000246f8
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b79c _ANEMLIRCompiler
+        baseMethods    0x100016588
+            entsize 12 (relative)
+            count   1
+            name    0xe710 (0x100024ca0 extends past end of file)
+            types   0x5560 (0x10001baf4 extends past end of file)
+            imp     0xffff576c (0x10000bd04 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021410 0x100025660 _OBJC_CLASS_$__ANECompiler
+    isa        0x100025688 _OBJC_METACLASS_$__ANECompiler
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000247d0
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ad _ANECompiler
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024788
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ad _ANECompiler
+        baseMethods    0x100016458
+            entsize 12 (relative)
+            count   7
+            name    0xedb0 (0x100025210 extends past end of file)
+            types   0x53f8 (0x10001b85c extends past end of file)
+            imp     0xffff5ffc (0x10000c464 extends past end of file)
+            name    0xe8cc (0x100024d38 extends past end of file)
+            types   0x545d (0x10001b8cd extends past end of file)
+            imp     0xffff6038 (0x10000c4ac extends past end of file)
+            name    0xe8a8 (0x100024d20 extends past end of file)
+            types   0x56a8 (0x10001bb24 extends past end of file)
+            imp     0xffff6128 (0x10000c5a8 extends past end of file)
+            name    0xe884 (0x100024d08 extends past end of file)
+            types   0x53ef (0x10001b877 extends past end of file)
+            imp     0xffff6288 (0x10000c714 extends past end of file)
+            name    0xe820 (0x100024cb0 extends past end of file)
+            types   0x56a4 (0x10001bb38 extends past end of file)
+            imp     0xffff6500 (0x10000c998 extends past end of file)
+            name    0xe7ec (0x100024c88 extends past end of file)
+            types   0x56ba (0x10001bb5a extends past end of file)
+            imp     0xffff7cd8 (0x10000e17c extends past end of file)
+            name    0xe870 (0x100024d18 extends past end of file)
+            types   0x53cb (0x10001b877 extends past end of file)
+            imp     0xffff942c (0x10000f8dc extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021418 0x1000256d8 _OBJC_CLASS_$__ANECoreMLModelCompiler
+    isa        0x1000256b0 _OBJC_METACLASS_$__ANECoreMLModelCompiler
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024860
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ba _ANECoreMLModelCompiler
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024818
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ba _ANECoreMLModelCompiler
+        baseMethods    0x1000164d0
+            entsize 12 (relative)
+            count   4
+            name    0xed38 (0x100025210 extends past end of file)
+            types   0x5380 (0x10001b85c extends past end of file)
+            imp     0xffff98d4 (0x10000fdb4 extends past end of file)
+            name    0xe81c (0x100024d00 extends past end of file)
+            types   0x538f (0x10001b877 extends past end of file)
+            imp     0xffff9910 (0x10000fdfc extends past end of file)
+            name    0xeac0 (0x100024fb0 extends past end of file)
+            types   0x5383 (0x10001b877 extends past end of file)
+            imp     0xffff9a68 (0x10000ff60 extends past end of file)
+            name    0xe794 (0x100024c90 extends past end of file)
+            types   0x567f (0x10001bb7f extends past end of file)
+            imp     0xffff9c9c (0x1000101a0 extends past end of file)
+        baseProtocols  0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021420 0x100025728 _OBJC_CLASS_$_ServiceDelegate
+    isa        0x100025700 _OBJC_METACLASS_$_ServiceDelegate
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024a60
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ee ServiceDelegate
+        baseMethods    0x1000167a8
+            entsize 12 (relative)
+            count   1
+            name    0xeab8 (0x100025268 extends past end of file)
+            types   0x50ce (0x10001b882 extends past end of file)
+            imp     0xffffa538 (0x100010cf0 extends past end of file)
+        baseProtocols  0x1000249b8
+            count    1
+            list[0]  0x100025a98
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b7fe NSXPCListenerDelegate
+                protocols 0x100024998
+                    count    1
+                    list[0]  0x100025a38
+                        isa       0x100000000 __mh_execute_header
+                        name      0x10001b814 NSObject
+                        protocols 0x100000000 __mh_execute_header
+                        instanceMethods 0x100016a58
+                            entsize 12 (relative)
+                            count   19
+                            name    0xe820 (0x100025280 extends past end of file)
+                            types   0x4e08 (0x10001b86c extends past end of file)
+                            imp     0x0
+                            name    0xe81c (0x100025288 extends past end of file)
+                            types   0x51f8 (0x10001bc68 extends past end of file)
+                            imp     0x0
+                            name    0xe818 (0x100025290 extends past end of file)
+                            types   0x4de8 (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe814 (0x100025298 extends past end of file)
+                            types   0x51e8 (0x10001bc70 extends past end of file)
+                            imp     0x0
+                            name    0xe810 (0x1000252a0 extends past end of file)
+                            types   0x51e7 (0x10001bc7b extends past end of file)
+                            imp     0x0
+                            name    0xe80c (0x1000252a8 extends past end of file)
+                            types   0x51e9 (0x10001bc89 extends past end of file)
+                            imp     0x0
+                            name    0xe808 (0x1000252b0 extends past end of file)
+                            types   0x4e99 (0x10001b945 extends past end of file)
+                            imp     0x0
+                            name    0xe804 (0x1000252b8 extends past end of file)
+                            types   0x51e2 (0x10001bc9a extends past end of file)
+                            imp     0x0
+                            name    0xe800 (0x1000252c0 extends past end of file)
+                            types   0x51d6 (0x10001bc9a extends past end of file)
+                            imp     0x0
+                            name    0xe7fc (0x1000252c8 extends past end of file)
+                            types   0x4d9c (0x10001b86c extends past end of file)
+                            imp     0x0
+                            name    0xe7f8 (0x1000252d0 extends past end of file)
+                            types   0x51c9 (0x10001bca5 extends past end of file)
+                            imp     0x0
+                            name    0xe7f4 (0x1000252d8 extends past end of file)
+                            types   0x4d7c (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe7f0 (0x1000252e0 extends past end of file)
+                            types   0x51bc (0x10001bcb0 extends past end of file)
+                            imp     0x0
+                            name    0xe7ec (0x1000252e8 extends past end of file)
+                            types   0x4d64 (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe7e8 (0x1000252f0 extends past end of file)
+                            types   0x4f6f (0x10001ba7b extends past end of file)
+                            imp     0x0
+                            name    0xe7e4 (0x1000252f8 extends past end of file)
+                            types   0x51a1 (0x10001bcb9 extends past end of file)
+                            imp     0x0
+                            name    0xe7e0 (0x100025300 extends past end of file)
+                            types   0x4f57 (0x10001ba7b extends past end of file)
+                            imp     0x0
+                            name    0xe7dc (0x100025308 extends past end of file)
+                            types   0x5138 (0x10001bc68 extends past end of file)
+                            imp     0x0
+                            name    0xe7d8 (0x100025310 extends past end of file)
+                            types   0x4d28 (0x10001b864 extends past end of file)
+                            imp     0x0
+                        classMethods 0x100000000 __mh_execute_header
+                        optionalInstanceMethods 0x100016b48
+                            entsize 12 (relative)
+                            count   1
+                            name    0xe7c8 (0x100025318 extends past end of file)
+                            types   0x4d10 (0x10001b864 extends past end of file)
+                            imp     0x0
+                        optionalClassMethods 0x100000000 __mh_execute_header
+                        instanceProperties 0x1000248b0
+                            entsize    16
+                            count      4
+                            name       0x100019603 hash
+                            attributes 0x10001866b TQ,R
+                            name       0x100019f10 superclass
+                            attributes 0x1000185d8 T#,R
+                            name       0x100019350 description
+                            attributes 0x100018629 T@"NSString",R,C
+                            name       0x1000192be debugDescription
+                            attributes 0x100018826 T@"NSString",?,R,C
+                instanceMethods 0x100000000 __mh_execute_header
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100016b60
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe700 (0x100025268 extends past end of file)
+                    types   0x4d16 (0x10001b882 extends past end of file)
+                    imp     0x0
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100024a18
+            entsize    16
+            count      4
+            name       0x100019603 hash
+            attributes 0x10001866b TQ,R
+            name       0x100019f10 superclass
+            attributes 0x1000185d8 T#,R
+            name       0x100019350 description
+            attributes 0x100018629 T@"NSString",R,C
+            name       0x1000192be debugDescription
+            attributes 0x100018826 T@"NSString",?,R,C
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x1000249d0
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b7ee ServiceDelegate
+        baseMethods    0x100000000 __mh_execute_header
+        baseProtocols  0x1000249b8
+            count    1
+            list[0]  0x100025a98
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b7fe NSXPCListenerDelegate
+                protocols 0x100024998
+                    count    1
+                    list[0]  0x100025a38
+                        isa       0x100000000 __mh_execute_header
+                        name      0x10001b814 NSObject
+                        protocols 0x100000000 __mh_execute_header
+                        instanceMethods 0x100016a58
+                            entsize 12 (relative)
+                            count   19
+                            name    0xe820 (0x100025280 extends past end of file)
+                            types   0x4e08 (0x10001b86c extends past end of file)
+                            imp     0x0
+                            name    0xe81c (0x100025288 extends past end of file)
+                            types   0x51f8 (0x10001bc68 extends past end of file)
+                            imp     0x0
+                            name    0xe818 (0x100025290 extends past end of file)
+                            types   0x4de8 (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe814 (0x100025298 extends past end of file)
+                            types   0x51e8 (0x10001bc70 extends past end of file)
+                            imp     0x0
+                            name    0xe810 (0x1000252a0 extends past end of file)
+                            types   0x51e7 (0x10001bc7b extends past end of file)
+                            imp     0x0
+                            name    0xe80c (0x1000252a8 extends past end of file)
+                            types   0x51e9 (0x10001bc89 extends past end of file)
+                            imp     0x0
+                            name    0xe808 (0x1000252b0 extends past end of file)
+                            types   0x4e99 (0x10001b945 extends past end of file)
+                            imp     0x0
+                            name    0xe804 (0x1000252b8 extends past end of file)
+                            types   0x51e2 (0x10001bc9a extends past end of file)
+                            imp     0x0
+                            name    0xe800 (0x1000252c0 extends past end of file)
+                            types   0x51d6 (0x10001bc9a extends past end of file)
+                            imp     0x0
+                            name    0xe7fc (0x1000252c8 extends past end of file)
+                            types   0x4d9c (0x10001b86c extends past end of file)
+                            imp     0x0
+                            name    0xe7f8 (0x1000252d0 extends past end of file)
+                            types   0x51c9 (0x10001bca5 extends past end of file)
+                            imp     0x0
+                            name    0xe7f4 (0x1000252d8 extends past end of file)
+                            types   0x4d7c (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe7f0 (0x1000252e0 extends past end of file)
+                            types   0x51bc (0x10001bcb0 extends past end of file)
+                            imp     0x0
+                            name    0xe7ec (0x1000252e8 extends past end of file)
+                            types   0x4d64 (0x10001b864 extends past end of file)
+                            imp     0x0
+                            name    0xe7e8 (0x1000252f0 extends past end of file)
+                            types   0x4f6f (0x10001ba7b extends past end of file)
+                            imp     0x0
+                            name    0xe7e4 (0x1000252f8 extends past end of file)
+                            types   0x51a1 (0x10001bcb9 extends past end of file)
+                            imp     0x0
+                            name    0xe7e0 (0x100025300 extends past end of file)
+                            types   0x4f57 (0x10001ba7b extends past end of file)
+                            imp     0x0
+                            name    0xe7dc (0x100025308 extends past end of file)
+                            types   0x5138 (0x10001bc68 extends past end of file)
+                            imp     0x0
+                            name    0xe7d8 (0x100025310 extends past end of file)
+                            types   0x4d28 (0x10001b864 extends past end of file)
+                            imp     0x0
+                        classMethods 0x100000000 __mh_execute_header
+                        optionalInstanceMethods 0x100016b48
+                            entsize 12 (relative)
+                            count   1
+                            name    0xe7c8 (0x100025318 extends past end of file)
+                            types   0x4d10 (0x10001b864 extends past end of file)
+                            imp     0x0
+                        optionalClassMethods 0x100000000 __mh_execute_header
+                        instanceProperties 0x1000248b0
+                            entsize    16
+                            count      4
+                            name       0x100019603 hash
+                            attributes 0x10001866b TQ,R
+                            name       0x100019f10 superclass
+                            attributes 0x1000185d8 T#,R
+                            name       0x100019350 description
+                            attributes 0x100018629 T@"NSString",R,C
+                            name       0x1000192be debugDescription
+                            attributes 0x100018826 T@"NSString",?,R,C
+                instanceMethods 0x100000000 __mh_execute_header
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100016b60
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe700 (0x100025268 extends past end of file)
+                    types   0x4d16 (0x10001b882 extends past end of file)
+                    imp     0x0
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+0000000100021428 0x100025778 _OBJC_CLASS_$__ANECompilerService
+    isa        0x100025750 _OBJC_METACLASS_$__ANECompilerService
+    superclass 0x0 _OBJC_CLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024b30
+        flags          0x80
+        instanceStart  8
+        instanceSize   8
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b81d _ANECompilerService
+        baseMethods    0x1000167c0
+            entsize 12 (relative)
+            count   1
+            name    0xeaa8 (0x100025270 extends past end of file)
+            types   0x53e3 (0x10001bbaf extends past end of file)
+            imp     0xffffab08 (0x1000112d8 extends past end of file)
+        baseProtocols  0x100024ad0
+            count    1
+            list[0]  0x1000259d8
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b7d2 _ANECompilerServiceProtocol
+                protocols 0x100000000 __mh_execute_header
+                instanceMethods 0x100016b78
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe6f0 (0x100025270 extends past end of file)
+                    types   0x502b (0x10001bbaf extends past end of file)
+                    imp     0x0
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100000000 __mh_execute_header
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Meta Class
+    isa        0x0 _OBJC_METACLASS_$_NSObject
+    superclass 0x0 _OBJC_METACLASS_$_NSObject
+    cache      0x0 __objc_empty_cache
+    vtable     0x100000000 __mh_execute_header
+    data       0x100024ae8
+        flags          0x81 RO_META
+        instanceStart  40
+        instanceSize   40
+        reserved       0x0
+        ivarLayout     0x100000000 __mh_execute_header
+        name           0x10001b81d _ANECompilerService
+        baseMethods    0x1000164b8
+            entsize 12 (relative)
+            count   1
+            name    0xed50 (0x100025210 extends past end of file)
+            types   0x5398 (0x10001b85c extends past end of file)
+            imp     0xffffada4 (0x10001126c extends past end of file)
+        baseProtocols  0x100024ad0
+            count    1
+            list[0]  0x1000259d8
+                isa       0x100000000 __mh_execute_header
+                name      0x10001b7d2 _ANECompilerServiceProtocol
+                protocols 0x100000000 __mh_execute_header
+                instanceMethods 0x100016b78
+                    entsize 12 (relative)
+                    count   1
+                    name    0xe6f0 (0x100025270 extends past end of file)
+                    types   0x502b (0x10001bbaf extends past end of file)
+                    imp     0x0
+                classMethods 0x100000000 __mh_execute_header
+                optionalInstanceMethods 0x100000000 __mh_execute_header
+                optionalClassMethods 0x100000000 __mh_execute_header
+                instanceProperties 0x100000000 __mh_execute_header
+        ivars          0x100000000 __mh_execute_header
+        weakIvarLayout 0x100000000 __mh_execute_header
+        baseProperties 0x100000000 __mh_execute_header
+Contents of (__DATA_CONST,__objc_superrefs) section
+0000000100021478 0x100025340 _OBJC_CLASS_$__ANEModelCacheManager
+0000000100021480 0x100025520 _OBJC_CLASS_$__ANEInMemoryModelCacheManager
+0000000100021488 0x100025570 _OBJC_CLASS_$__ANETask
+Contents of (__DATA_CONST,__objc_catlist) section
+0000000100021430 0x100024218
+    name      0x10001b721 ANE
+    cls       0x0 _OBJC_CLASS_$_NSFileManager
+    instanceMethods 0x100000000 __mh_execute_header
+    classMethods 0x100016420
+        entsize 12 (relative)
+        count   2
+        name    0xe7f0 (0x100024c18 extends past end of file)
+        types   0x55c7 (0x10001b9f3 extends past end of file)
+        imp     0xffff277c (0x100008bac extends past end of file)
+        name    0xee44 (0x100025278 extends past end of file)
+        types   0x5434 (0x10001b86c extends past end of file)
+        imp     0xffff28bc (0x100008cf8 extends past end of file)
+    protocols 0x100000000 __mh_execute_header
+    instanceProperties 0x100000000 __mh_execute_header
+Contents of (__DATA_CONST,__objc_protolist) section
+0000000100021438 0x100025908
+    isa       0x100000000 __mh_execute_header
+    name      0x10001b6ae _ANEStorageMaintainerProtocol
+    protocols 0x100000000 __mh_execute_header
+    instanceMethods 0x100016ba8
+        entsize 12 (relative)
+        count   1
+        name    0xe418 (0x100024fc8 extends past end of file)
+        types   0x4c7d (0x10001b831 extends past end of file)
+        imp     0x0
+    classMethods 0x100000000 __mh_execute_header
+    optionalInstanceMethods 0x100000000 __mh_execute_header
+    optionalClassMethods 0x100000000 __mh_execute_header
+    instanceProperties 0x100000000 __mh_execute_header
+0000000100021440 0x100025968
+    isa       0x100000000 __mh_execute_header
+    name      0x10001b6e3 _ANEMaintenanceProtocol
+    protocols 0x100000000 __mh_execute_header
+    instanceMethods 0x100016b90
+        entsize 12 (relative)
+        count   1
+        name    0xe660 (0x1000251f8 extends past end of file)
+        types   0x4cf4 (0x10001b890 extends past end of file)
+        imp     0x0
+    classMethods 0x100000000 __mh_execute_header
+    optionalInstanceMethods 0x100000000 __mh_execute_header
+    optionalClassMethods 0x100000000 __mh_execute_header
+    instanceProperties 0x100000000 __mh_execute_header
+0000000100021448 0x1000259d8
+    isa       0x100000000 __mh_execute_header
+    name      0x10001b7d2 _ANECompilerServiceProtocol
+    protocols 0x100000000 __mh_execute_header
+    instanceMethods 0x100016b78
+        entsize 12 (relative)
+        count   1
+        name    0xe6f0 (0x100025270 extends past end of file)
+        types   0x502b (0x10001bbaf extends past end of file)
+        imp     0x0
+    classMethods 0x100000000 __mh_execute_header
+    optionalInstanceMethods 0x100000000 __mh_execute_header
+    optionalClassMethods 0x100000000 __mh_execute_header
+    instanceProperties 0x100000000 __mh_execute_header
+0000000100021450 0x100025a38
+    isa       0x100000000 __mh_execute_header
+    name      0x10001b814 NSObject
+    protocols 0x100000000 __mh_execute_header
+    instanceMethods 0x100016a58
+        entsize 12 (relative)
+        count   19
+        name    0xe820 (0x100025280 extends past end of file)
+        types   0x4e08 (0x10001b86c extends past end of file)
+        imp     0x0
+        name    0xe81c (0x100025288 extends past end of file)
+        types   0x51f8 (0x10001bc68 extends past end of file)
+        imp     0x0
+        name    0xe818 (0x100025290 extends past end of file)
+        types   0x4de8 (0x10001b864 extends past end of file)
+        imp     0x0
+        name    0xe814 (0x100025298 extends past end of file)
+        types   0x51e8 (0x10001bc70 extends past end of file)
+        imp     0x0
+        name    0xe810 (0x1000252a0 extends past end of file)
+        types   0x51e7 (0x10001bc7b extends past end of file)
+        imp     0x0
+        name    0xe80c (0x1000252a8 extends past end of file)
+        types   0x51e9 (0x10001bc89 extends past end of file)
+        imp     0x0
+        name    0xe808 (0x1000252b0 extends past end of file)
+        types   0x4e99 (0x10001b945 extends past end of file)
+        imp     0x0
+        name    0xe804 (0x1000252b8 extends past end of file)
+        types   0x51e2 (0x10001bc9a extends past end of file)
+        imp     0x0
+        name    0xe800 (0x1000252c0 extends past end of file)
+        types   0x51d6 (0x10001bc9a extends past end of file)
+        imp     0x0
+        name    0xe7fc (0x1000252c8 extends past end of file)
+        types   0x4d9c (0x10001b86c extends past end of file)
+        imp     0x0
+        name    0xe7f8 (0x1000252d0 extends past end of file)
+        types   0x51c9 (0x10001bca5 extends past end of file)
+        imp     0x0
+        name    0xe7f4 (0x1000252d8 extends past end of file)
+        types   0x4d7c (0x10001b864 extends past end of file)
+        imp     0x0
+        name    0xe7f0 (0x1000252e0 extends past end of file)
+        types   0x51bc (0x10001bcb0 extends past end of file)
+        imp     0x0
+        name    0xe7ec (0x1000252e8 extends past end of file)
+        types   0x4d64 (0x10001b864 extends past end of file)
+        imp     0x0
+        name    0xe7e8 (0x1000252f0 extends past end of file)
+        types   0x4f6f (0x10001ba7b extends past end of file)
+        imp     0x0
+        name    0xe7e4 (0x1000252f8 extends past end of file)
+        types   0x51a1 (0x10001bcb9 extends past end of file)
+        imp     0x0
+        name    0xe7e0 (0x100025300 extends past end of file)
+        types   0x4f57 (0x10001ba7b extends past end of file)
+        imp     0x0
+        name    0xe7dc (0x100025308 extends past end of file)
+        types   0x5138 (0x10001bc68 extends past end of file)
+        imp     0x0
+        name    0xe7d8 (0x100025310 extends past end of file)
+        types   0x4d28 (0x10001b864 extends past end of file)
+        imp     0x0
+    classMethods 0x100000000 __mh_execute_header
+    optionalInstanceMethods 0x100016b48
+        entsize 12 (relative)
+        count   1
+        name    0xe7c8 (0x100025318 extends past end of file)
+        types   0x4d10 (0x10001b864 extends past end of file)
+        imp     0x0
+    optionalClassMethods 0x100000000 __mh_execute_header
+    instanceProperties 0x1000248b0
+        entsize    16
+        count      4
+        name       0x100019603 hash
+        attributes 0x10001866b TQ,R
+        name       0x100019f10 superclass
+        attributes 0x1000185d8 T#,R
+        name       0x100019350 description
+        attributes 0x100018629 T@"NSString",R,C
+        name       0x1000192be debugDescription
+        attributes 0x100018826 T@"NSString",?,R,C
+0000000100021458 0x100025a98
+    isa       0x100000000 __mh_execute_header
+    name      0x10001b7fe NSXPCListenerDelegate
+    protocols 0x100024998
+        count    1
+        list[0]  0x100025a38
+            isa       0x100000000 __mh_execute_header
+            name      0x10001b814 NSObject
+            protocols 0x100000000 __mh_execute_header
+            instanceMethods 0x100016a58
+                entsize 12 (relative)
+                count   19
+                name    0xe820 (0x100025280 extends past end of file)
+                types   0x4e08 (0x10001b86c extends past end of file)
+                imp     0x0
+                name    0xe81c (0x100025288 extends past end of file)
+                types   0x51f8 (0x10001bc68 extends past end of file)
+                imp     0x0
+                name    0xe818 (0x100025290 extends past end of file)
+                types   0x4de8 (0x10001b864 extends past end of file)
+                imp     0x0
+                name    0xe814 (0x100025298 extends past end of file)
+                types   0x51e8 (0x10001bc70 extends past end of file)
+                imp     0x0
+                name    0xe810 (0x1000252a0 extends past end of file)
+                types   0x51e7 (0x10001bc7b extends past end of file)
+                imp     0x0
+                name    0xe80c (0x1000252a8 extends past end of file)
+                types   0x51e9 (0x10001bc89 extends past end of file)
+                imp     0x0
+                name    0xe808 (0x1000252b0 extends past end of file)
+                types   0x4e99 (0x10001b945 extends past end of file)
+                imp     0x0
+                name    0xe804 (0x1000252b8 extends past end of file)
+                types   0x51e2 (0x10001bc9a extends past end of file)
+                imp     0x0
+                name    0xe800 (0x1000252c0 extends past end of file)
+                types   0x51d6 (0x10001bc9a extends past end of file)
+                imp     0x0
+                name    0xe7fc (0x1000252c8 extends past end of file)
+                types   0x4d9c (0x10001b86c extends past end of file)
+                imp     0x0
+                name    0xe7f8 (0x1000252d0 extends past end of file)
+                types   0x51c9 (0x10001bca5 extends past end of file)
+                imp     0x0
+                name    0xe7f4 (0x1000252d8 extends past end of file)
+                types   0x4d7c (0x10001b864 extends past end of file)
+                imp     0x0
+                name    0xe7f0 (0x1000252e0 extends past end of file)
+                types   0x51bc (0x10001bcb0 extends past end of file)
+                imp     0x0
+                name    0xe7ec (0x1000252e8 extends past end of file)
+                types   0x4d64 (0x10001b864 extends past end of file)
+                imp     0x0
+                name    0xe7e8 (0x1000252f0 extends past end of file)
+                types   0x4f6f (0x10001ba7b extends past end of file)
+                imp     0x0
+                name    0xe7e4 (0x1000252f8 extends past end of file)
+                types   0x51a1 (0x10001bcb9 extends past end of file)
+                imp     0x0
+                name    0xe7e0 (0x100025300 extends past end of file)
+                types   0x4f57 (0x10001ba7b extends past end of file)
+                imp     0x0
+                name    0xe7dc (0x100025308 extends past end of file)
+                types   0x5138 (0x10001bc68 extends past end of file)
+                imp     0x0
+                name    0xe7d8 (0x100025310 extends past end of file)
+                types   0x4d28 (0x10001b864 extends past end of file)
+                imp     0x0
+            classMethods 0x100000000 __mh_execute_header
+            optionalInstanceMethods 0x100016b48
+                entsize 12 (relative)
+                count   1
+                name    0xe7c8 (0x100025318 extends past end of file)
+                types   0x4d10 (0x10001b864 extends past end of file)
+                imp     0x0
+            optionalClassMethods 0x100000000 __mh_execute_header
+            instanceProperties 0x1000248b0
+                entsize    16
+                count      4
+                name       0x100019603 hash
+                attributes 0x10001866b TQ,R
+                name       0x100019f10 superclass
+                attributes 0x1000185d8 T#,R
+                name       0x100019350 description
+                attributes 0x100018629 T@"NSString",R,C
+                name       0x1000192be debugDescription
+                attributes 0x100018826 T@"NSString",?,R,C
+    instanceMethods 0x100000000 __mh_execute_header
+    classMethods 0x100000000 __mh_execute_header
+    optionalInstanceMethods 0x100016b60
+        entsize 12 (relative)
+        count   1
+        name    0xe700 (0x100025268 extends past end of file)
+        types   0x4d16 (0x10001b882 extends past end of file)
+        imp     0x0
+    optionalClassMethods 0x100000000 __mh_execute_header
+    instanceProperties 0x100000000 __mh_execute_header
+Contents of (__DATA,__objc_selrefs) section
+    0x10001962d init
+    0x100018690 URLByAppendingPathComponent:
+    0x1000188a4 URLByAppendingPathComponent:isDirectory:
+    0x1000186b5 URLByDeletingLastPathComponent
+    0x1000185c8 URLForBundleID:
+    0x1000188ed URLForModel:bundleID:
+    0x100018730 URLForModel:bundleID:forAllSegments:aotCacheUrlIdentifier:
+    0x10001894c URLForModel:bundleID:useSourceURL:
+    0x10001897f URLForModel:bundleID:useSourceURL:forAllSegments:aotCacheUrlIdentifier:
+    0x1000189c7 URLForModelHash:bundleID:
+    0x1000189e1 UTF8String
+    0x100018a12 _markPurgeablePath:error:
+    0x100018a48 addEntriesFromDictionary:
+    0x100018a62 addObject:
+    0x100018a6d addSubdirectoryDetails:directoryPath:size:
+    0x100018a98 addValue:forScalarKey:
+    0x1000187d2 allKeys
+    0x100018aaf aneSubType
+    0x100018aba aneSubTypeProductVariant
+    0x100018ad3 aneSubTypeVariant
+    0x100018afe ane_addWriteModeIfMissing:originalMode:
+    0x100018b26 arrayWithObjects:count:
+    0x100018b3e attributesOfItemAtPath:error:
+    0x100018b68 boolValue
+    0x100018b72 bytes
+    0x100018b78 cacheDir
+    0x100018b81 cacheURLIdentifierForModel:useSourceURL:withReply:
+    0x100018bfd cachedModelPathFor:csIdentity:useSourceURL:
+    0x100018c51 cachedModelRetainNameFor:
+    0x100018c90 cachedSourceModelStoreNameFor:
+    0x100018cd9 canAccessPathAt:methodName:error:
+    0x100018d01 cloneIfWritable:isEncryptedModel:cloneDirectory:
+    0x100018d32 common
+    0x100018d39 compare:
+    0x100018d42 compileModel:options:ok:error:
+    0x100018d61 compileModelAt:csIdentity:key:optionsFilename:tempDirectory:outputURL:saveSourceModelPath:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+    0x100018df1 compileModelAt:csIdentity:plistFilename:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+    0x100018eef compileModelAt:modelName:csIdentity:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:mpsConstants:ok:error:
+    0x100018f7e compileModelAt:modelName:csIdentity:optionsFilename:outputURL:saveSourceURL:aotModelBinaryPath:isEncryptedModel:options:ok:error:
+    0x100019000 compileModelJIT:ok:error:
+    0x10001901a compiler
+    0x100019023 compilerServiceAccessEntitlement
+    0x100019058 consumeSandboxExtension:forModel:error:
+    0x100019080 consumeSandboxExtension:forPath:error:
+    0x1000185dd containsString:
+    0x1000190a7 copy
+    0x1000190ac countByEnumeratingWithState:objects:count:
+    0x1000190d7 createDirectoryAtPath:withIntermediateDirectories:attributes:error:
+    0x10001911b createErrorForPlan:status:
+    0x100019136 createErrorWithString:
+    0x100018806 createErrorWithUnderlyingError:
+    0x10001914d createFileAtPath:contents:attributes:
+    0x100019173 createInMemoryConstants:
+    0x10001918c createJITNetworkFromModelAtPath:modelFilename:aotModelAtPath:aotModelFilename:
+    0x1000191db createModelCacheDictionary
+    0x1000191f6 createModelCacheRetain:
+    0x10001920e createNetworkFromModelAtPath:modelFilename:
+    0x10001923a currentConnection
+    0x10001924c daemon
+    0x100019253 dataWithBytesNoCopy:length:freeWhenDone:
+    0x10001927c date
+    0x100019281 dateWithTimeIntervalSince1970:
+    0x1000192a0 dateWithTimeIntervalSinceNow:
+    0x1000192cf defaultANECIRFileName
+    0x1000192e5 defaultCompilerOptionsFilename
+    0x100019304 defaultLLIRBundleName
+    0x10001931a defaultMILFileName
+    0x10001932d defaultMLIRFileName
+    0x100019341 defaultManager
+    0x10001935c destroyEspresso:ctx:
+    0x100019371 dictionaryWithObjects:forKeys:count:
+    0x100019396 enableApfsPurging
+    0x1000193a8 enumeratorAtPath:
+    0x1000193ba enumeratorAtURL:includingPropertiesForKeys:options:errorHandler:
+    0x1000193fb errorDomainCompiler
+    0x10001940f errorDomainEspresso
+    0x100019423 errorWithDomain:code:userInfo:
+    0x100019442 executionCriteria
+    0x100019454 fileAccessErrorForMethod:
+    0x10001946e fileAttributes
+    0x10001947d fileExistsAtPath:
+    0x10001948f fileExistsAtPath:isDirectory:
+    0x1000194c8 fileSize
+    0x1000194d1 fileSystemRepresentation
+    0x1000194ea fileURLWithPath:
+    0x1000194fb firstObject
+    0x100019524 garbageCollectDanglingModelsAtPath:
+    0x100019548 getAccessTimeForFilePath:
+    0x100019562 getCacheURLIdentifier
+    0x100018621 handler
+    0x1000195e7 hasDirectoryPath
+    0x1000195f8 hasPrefix:
+    0x100019608 hexStringForString:
+    0x10001961c identifierSource
+    0x100019632 initWithBytesNoCopy:length:deallocator:
+    0x10001965a initWithName:period:handler:
+    0x100019677 initWithServiceName:
+    0x100019699 initWithURL:createDirectory:
+    0x1000196c1 intValue
+    0x1000196ca interfaceWithProtocol:
+    0x1000196e1 internalLibraryPath
+    0x1000196f5 invalidate
+    0x100019700 ioSurface
+    0x100019713 isEqualToString:
+    0x100018839 isInternalBuild
+    0x100019744 isSystemModelPath:
+    0x10001977c issueSandboxExtensionForPath:error:
+    0x100018863 key
+    0x1000197a0 lastPathComponent
+    0x1000197b2 length
+    0x1000197dd markPathAndDirectParentPurgeable:error:
+    0x100019805 memoryMapModelAtPath:isPrecompiled:modelAttributes:
+    0x10001865b modelBinaryName
+    0x10001989e modelCacheRetainName
+    0x1000198b3 modelDataVaultDirectory
+    0x1000198cb modelSourceStoreName
+    0x1000198e0 modelURL
+    0x1000198e9 moveItemAtPath:toPath:error:
+    0x100019906 mpsConstants
+    0x100019913 mutableCopy
+    0x10001991f name
+    0x100019924 nextObject
+    0x10001992f noSandboxExtension
+    0x100018670 notRecentlyUsedSecondsThreshold
+    0x100018894 numberWithBool:
+    0x100019942 numberWithDouble:
+    0x100019954 numberWithInteger:
+    0x100019967 numberWithUnsignedInteger:
+    0x100019982 numberWithUnsignedLongLong:
+    0x10001999e objectAtIndex:
+    0x1000199ad objectForKey:
+    0x1000199bb objectForKeyedSubscript:
+    0x1000199d4 path
+    0x1000199d9 pathComponents
+    0x1000199e8 pathExtension
+    0x1000199f6 pathsForModelURL:
+    0x100019a6a processIdentifier
+    0x100019a7c processModelShareAccessEntitlement
+    0x100019a9f purgeDanglingModelsAt:withReply:
+    0x100019ac0 queue
+    0x100019ac6 registerTask:
+    0x1000188cd releaseSandboxExtension:handle:
+    0x100019af0 removeDirectoryAtPath:
+    0x100019b07 removeFilePath:ifDate:olderThanSecond:
+    0x100019b2e removeFilesFromDirectory:notAccessedInSeconds:
+    0x100019b7f removeItemAtPath:error:
+    0x100019b97 removeItemAtURL:error:
+    0x100019bcb removeStaleModels
+    0x100019bdd removeStaleModelsAtPath:
+    0x100019bf6 reportTelemetryToPPS:playload:
+    0x100019c29 resume
+    0x100019c43 sandboxExtensionPathForModelURL:
+    0x100019c64 saveSourceModelPath:outputModelDirectory:
+    0x1000186d4 serviceListener
+    0x100018903 set
+    0x100018710 setAccessTime:forModelFilePath:
+    0x100019ced setAttributes:ofItemAtPath:error:
+    0x100019d0f setByAddingObjectsFromArray:
+    0x100019d2c setDelegate:
+    0x100019d39 setExportedInterface:
+    0x100019d4f setExportedObject:
+    0x100019d62 setObject:forKey:
+    0x100019d74 setObject:forKeyedSubscript:
+    0x100019d91 setRemoteObjectInterface:
+    0x100019dab setWithArray:
+    0x100019dd1 sizeOfDirectoryAtPath:recursionLevel:
+    0x100019df7 sizeOfModelCacheAtPath:purgeSubdirectories:
+    0x100019e23 sourceURL
+    0x100019e2d startDanglingModelGC
+    0x10001892c stringByAppendingPathComponent:
+    0x100019e42 stringByDeletingLastPathComponent
+    0x100019e64 stringByReplacingOccurrencesOfString:withString:
+    0x100019e95 stringWithContentsOfURL:encoding:error:
+    0x100019ebd stringWithFormat:
+    0x100019ecf stringWithUTF8String:
+    0x100019ee5 string_id
+    0x100019eef subpathsOfDirectoryAtPath:error:
+    0x100019f1b synchronousRemoteObjectProxyWithErrorHandler:
+    0x100019f49 systemLibraryPath
+    0x100019f5b systemModelsCacheDirectory
+    0x100019f76 taskWithName:period:handler:
+    0x100019f93 timeIntervalSince1970
+    0x100019fa9 timeIntervalSinceDate:
+    0x100019fc0 translateModelAt:key:outputPath:isEncryptedModel:translationOptions:error:
+    0x10001a00b trimmedModelPath:trimmedPath:
+    0x10001876b uniqueFirstLevelSubdirectories:
+    0x10001a029 unsignedIntegerValue
+    0x10001a03e unsignedLongLongValue
+    0x10001a054 unsignedShortValue
+    0x10001a067 updateAccessTimeForFilePath:
+    0x10001a084 userModelDataVaultDirectory
+    0x10001a0a0 valueForEntitlement:
+    0x10001a0b5 writeToFile:atomically:encoding:error:
+    0x10001968c initWithURL:
+    0x1000186e4 URLForModel:bundleID:aotCacheUrlIdentifier:
+    0x100018907 URLForModel:bundleID:forAllSegments:
+    0x10001878b URLForModel:bundleID:useSourceURL:aotCacheUrlIdentifier:
+    0x1000195b9 getModelBinaryPathFromURLIdentifier:bundleID:
+    0x100018bde cachedModelPathFor:csIdentity:
+    0x100018bb4 cachedModelAllSegmentsPathFor:csIdentity:
+    0x100018caf cachedSourceModelStoreNameFor:csIdentity:
+    0x100018c6b cachedModelRetainNameFor:csIdentity:
+    0x100019ad4 removeAllModelsForBundleID:
+    0x1000194ad filePathForModel:bundleID:
+    0x100019591 getDiskSpaceItemizedByBundleIDAndPurge:
+    0x100019578 getDiskSpaceForBundleID:
+    0x100019db9 shouldEnforceSizeLimits
+    0x100019507 garbageCollectDanglingModels
+    0x100019cbc scheduleMaintenanceWithName:directoryPaths:
+    0x100019c8e scanAllPartitionsForModel:csIdentity:expunge:
+    0x1000187c4 .cxx_destruct
+    0x1000196b6 initialize
+    0x100018879 new
+    0x100019b5d removeIfStaleBinary:forModelPath:
+    0x100019bae removeShapesDirectoryAtPath:
+    0x100019839 memoryMapModelAtPath:modelAttributes:
+    0x10001985f memoryMapWeightAtPath:
+    0x100019876 mergeModelCacheStorageInformation:with:
+    0x100019757 issueSandboxExtensionForModel:error:
+    0x100018c29 cachedModelPathMatchingHash:csIdentity:
+    0x100019a5c periodSeconds
+    0x10001896f unregisterTask:
+    0x1000197b9 listener:shouldAcceptNewConnection:
+    0x100018e77 compileModelAt:csIdentity:sandboxExtension:options:tempDirectory:cloneDirectory:outputURL:aotModelBinaryPath:withReply:
+    0x100018ae5 ane_addWriteModeForPath:
+    0x10001970a isEqual:
+    0x100018cfb class
+    0x100019ce8 self
+    0x100019a08 performSelector:
+    0x100019a19 performSelector:withObject:
+    0x100019a35 performSelector:withObject:withObject:
+    0x10001863a isProxy
+    0x100019724 isKindOfClass:
+    0x100019733 isMemberOfClass:
+    0x100019044 conformsToProtocol:
+    0x100019c15 respondsToSelector:
+    0x100019c30 retain
+    0x1000186ad release
+    0x100018b5c autorelease
+    0x100019c37 retainCount
+    0x10001a0dc zone
+    0x100019603 hash
+    0x100019f10 superclass
+    0x100019350 description
+    0x1000192be debugDescription
+Contents of (__DATA_CONST,__objc_imageinfo) section
+    version 0
+    flags   0x50

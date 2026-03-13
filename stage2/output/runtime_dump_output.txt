@@ -1,0 +1,2332 @@
+// ==========================================
+// ObjC Runtime Dump
+// ==========================================
+
+
+@interface EspressoANEIOSurface : NSObject
+// Instance methods (21)
+- (I16@0:8) pixelFormat
+- (v16@0:8) cleanup
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) .cxx_construct
+- (B24@0:8^{__CVBuffer=}16) checkIfMatches:
+- (Q16@0:8) nFrames
+- (@24@0:8Q16) ane_io_surfaceForMultiBufferFrame:
+- (B24@0:8^{__IOSurface=}16) checkIfMatchesIOSurface:
+- (^{__IOSurface=}24@0:8@16) createIOSurfaceWithExtraProperties:
+- (v24@0:8@16) doNonLazyAllocation:
+- ({shared_ptr<Espresso::blob<unsigned char, 1>>=^v^{__shared_weak_count}}16@0:8) external_storage_blob_for_aliasing_mem
+- (@32@0:8@16@24) initWithIOSurfaceProperties:andPixelFormats:
+- (^{__IOSurface=}24@0:8Q16) ioSurfaceForMultiBufferFrame:
+- (^{__IOSurface=}24@0:8Q16) ioSurfaceForMultiBufferFrameNoLazyForTesting:
+- (v24@0:8Q16) lazilyAutoCreateSurfaceForFrame:
+- (@32@0:8@16Q24) metalBufferWithDevice:multiBufferFrame:
+- (v24@0:8Q16) resizeForMultipleAsyncBuffers:
+- (v24@0:8Q16) restoreInternalStorage:
+- (v16@0:8) restoreInternalStorageForAllMultiBufferFrames
+- (v32@0:8Q16^{__IOSurface=}24) setExternalStorage:ioSurface:
+- (v32@0:8{shared_ptr<Espresso::blob<unsigned char, 1>>=^v^{__shared_weak_count}}16) setExternal_storage_blob_for_aliasing_mem:
+// Properties (2)
+@property external_storage_blob_for_aliasing_mem; // T{shared_ptr<Espresso::blob<unsigned char, 1>>=^v^{__shared_weak_count}},N,V_external_storage_blob_for_aliasing_mem
+@property pixelFormat; // TI,R,N,V_pixelFormat
+@end
+
+@interface _ANECompilerAnalytics : NSObject
+// Instance methods (19)
+- (@16@0:8) description
+- (@16@0:8) init
+- (@16@0:8) serialize
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) analyticsBuffer
+- (@24@0:8@16) initWithBuffer:
+- (Q24@0:8Q16) getDataValueAt:
+- (@16@0:8) bufferSizeInBytes
+- (^{_AnalyticsData=II[0c]}24@0:8Q16) dataInfoAt:
+- (B24@0:8Q16) getBOOLDataValueAt:
+- (^{_AnalyticsGroupInfo=IQIQ}24@0:8Q16) groupInfoAt:
+- (^{_AnalyticsLayerInfo=[64c][64c]f}24@0:8Q16) layerInfoAt:
+- (^Q28@0:8Q16I24) offsetTableAt:count:
+- (B16@0:8) populateAnalytics
+- (@16@0:8) procedureAnalytics
+- (^{_AnalyticsProcedureInfo=IIIIIQIQ}24@0:8Q16) procedureInfoAt:
+- (v24@0:8@16) setProcedureAnalytics:
+- (@20@0:8I16) stringForAnalyticsType:
+- (^{_AnalyticsTaskInfo=IQ}24@0:8Q16) taskInfoAt:
+// Class methods (2)
++ (@16@0:8) new
++ (@24@0:8@16) objectWithBuffer:
+// Properties (3)
+@property analyticsBuffer; // T@"NSData",R,N,V_analyticsBuffer
+@property bufferSizeInBytes; // T@"NSNumber",R,N,V_bufferSizeInBytes
+@property procedureAnalytics; // T@"NSArray",&,N,V_procedureAnalytics
+@end
+
+@interface EspressoFDOverfeatNetwork : NSObject
+// Instance methods (56)
+- (f16@0:8) maxScale
+- (@16@0:8) weights
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (v16@0:8) reset
+- (i16@0:8) mode
+- (@16@0:8) .cxx_construct
+- (v20@0:8i16) setMode:
+- (v24@0:8@16) setWeights:
+- (v20@0:8i16) setScalingMode:
+- (i16@0:8) scalingMode
+- ({shared_ptr<Espresso::fast_pyramid_resizer>=^{fast_pyramid_resizer}^{__shared_weak_count}}20@0:8i16) resizerAtIndex:
+- (v20@0:8i16) setScaleConfig:
+- (i16@0:8) forceMaxNScales
+- (v32@0:8{shared_ptr<Espresso::fast_pyramid_resizer>=^{fast_pyramid_resizer}^{__shared_weak_count}}16) processPyramid:
+- (v32@0:8{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16) setContext_cpu:
+- (v28@0:8f16B20I24) autoResizeForAspectRatio:useLowPriorityMode:gpuPriority:
+- (v60@0:8@16@24i32i36i40f44B48B52I56) autoSetupNetBaseName:weights:scaleConfig:setupMode:computePath:autoAspectRatio:forceReset:useLowPriorityMode:gpuPriority:
+- (@16@0:8) basename
+- ({shared_ptr<Espresso::blob<float, 3>>=^v^{__shared_weak_count}}20@0:8i16) boxBlobForScale:
+- ({shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16@0:8) context_cpu
+- ({shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16@0:8) context_metal
+- (i16@0:8) cpin
+- ({shared_ptr<Espresso::net>=^{net}^{__shared_weak_count}}20@0:8i16) cpu_net:
+- (i16@0:8) default_retile_outputs
+- (@16@0:8) errorForLayers
+- (v28@0:8i16r^v20) forward_cpu_network_at_index:pyr:
+- (v32@0:8r^v16@24) generatePyramid:tex:
+- (i16@0:8) getNumScales
+- (d20@0:8i16) getScale:
+- ({shared_ptr<Espresso::net>=^{net}^{__shared_weak_count}}20@0:8i16) gpu_net:
+- (B20@0:8i16) needRetiling:
+- ({shared_ptr<Espresso::blob<float, 3>>=^v^{__shared_weak_count}}20@0:8i16) probBlobForScale:
+- (v32@0:8r^v16@24) processBlob:tex:
+- (v36@0:8r^v16@24B32) processBlobNoRotation:tex:doBGRA2RGBA:
+- (v40@0:8{shared_ptr<Espresso::fast_pyramid_resizer>=^{fast_pyramid_resizer}^{__shared_weak_count}}16@32) processPyramid:gpu_resizer:
+- (v36@0:8r^{vImage_Buffer=^vQQQ}16@24B32) processVimageNoRotation:tex:doBGRA2RGBA:
+- (i16@0:8) resizerCount
+- (v36@0:8i16r^v20r^v28) retile_and_forward_espresso_gpu_network_at_index:net:pyr:
+- (v36@0:8i16r^v20r^v28) retile_and_forward_espresso_network_at_index:net:pyr:
+- (v60@0:8^v16@24@32{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}40i56) retryLoadingCaffeNet:name:weights:context:cp:
+- (i16@0:8) scaleConfig
+- (v24@0:8@16) setBasename:
+- (v24@0:8@16) setContextCpu:
+- (v24@0:8@16) setContextMetal:
+- (v32@0:8{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16) setContext_metal:
+- (v20@0:8i16) setCpin:
+- (v20@0:8i16) setForceMaxNScales:
+- (v20@0:8f16) setMaxScale:
+- (v20@0:8B16) setUseGPUScaler:
+- (v16@0:8) setup_retile
+- (v36@0:8{shared_ptr<Espresso::blob<float, 4>>=^v^{__shared_weak_count}}16f32) storeDataForPruning:prob:
+- ({net_strides_configuration=i{vector<int, std::allocator<int>>=^i^i{?=^i}}{vector<int, std::allocator<int>>=^i^i{?=^i}}{vector<int, std::allocator<int>>=^i^i{?=^i}}}16@0:8) strideConfiguration
+- (B16@0:8) useGPUScaler
+- (v16@0:8) wipeLayersMemory
+// Properties (11)
+@property basename; // T@"NSString",&,N,V_basename
+@property weights; // T@"NSString",&,N,V_weights
+@property scaleConfig; // Ti,N,V_scaleConfig
+@property mode; // Ti,N,V_mode
+@property cpin; // Ti,N,V_cpin
+@property context_metal; // T{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}},N,V_context_metal
+@property context_cpu; // T{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}},N,V_context_cpu
+@property useGPUScaler; // TB,N,V_useGPUScaler
+@property scalingMode; // Ti,N,V_scalingMode
+@property maxScale; // Tf,N,V_maxScale
+@property forceMaxNScales; // Ti,N,V_forceMaxNScales
+@end
+
+@interface EspressoBrickTensor : NSObject
+// Instance methods (4)
+- (@16@0:8) shape
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setShape:
+// Properties (1)
+@property shape; // T@"EspressoBrickTensorShape",&,V_shape
+@end
+
+@interface EspressoBrickTensorMetal : EspressoBrickTensor
+// Instance methods (3)
+- (@16@0:8) texture
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setTexture:
+// Properties (1)
+@property texture; // T@"<MTLTexture>",&,V_texture
+@end
+
+@interface EspressoBrickTensorCPU : EspressoBrickTensor
+// Instance methods (2)
+- (^f16@0:8) rawPointer
+- (v24@0:8^f16) setRawPointer:
+// Properties (1)
+@property rawPointer; // T^f,V_rawPointer
+@end
+
+@interface EspressoBrickTensorShape : NSObject
+// Instance methods (12)
+- (i16@0:8) rank
+- (v20@0:8i16) setRank:
+- (i16@0:8) width
+- (v20@0:8i16) setBatch:
+- (v20@0:8i16) setHeight:
+- (i16@0:8) batch
+- (v20@0:8i16) setSequence:
+- (i16@0:8) height
+- (i16@0:8) sequence
+- (v20@0:8i16) setWidth:
+- (v20@0:8i16) setChannels:
+- (i16@0:8) channels
+// Properties (6)
+@property width; // Ti,V_width
+@property height; // Ti,V_height
+@property channels; // Ti,V_channels
+@property batch; // Ti,V_batch
+@property sequence; // Ti,V_sequence
+@property rank; // Ti,V_rank
+@end
+
+@interface EspressoBrickRegistry : NSObject
+// Class methods (1)
++ (v24@0:8#16) registerBrickClass:
+@end
+
+@interface EspressoMetalKernelsCache : NSObject
+// Instance methods (14)
+- (@24@0:8@16) initWithDevice:
+- (@16@0:8) kernelPrefix
+- (v24@0:8@16) setKernelPrefix:
+- (B16@0:8) shouldUseTexArray
+- (v16@0:8) lazySetup
+- (@24@0:8r*16) kernelForFunction:
+- (@40@0:8r*16r*24@32) kernelForFunction:cacheString:withConstants:
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) addLibraryAtPath:
+- (B16@0:8) wasSetup
+- (v24@0:8@16) loadLibraryNamed:
+- (@16@0:8) m_kernelCache
+- (@16@0:8) .cxx_construct
+- (v24@0:8@16) setM_kernelCache:
+// Properties (2)
+@property m_kernelCache; // T@"NSDictionary",&,V_m_kernelCache
+@property kernelPrefix; // T@"NSString",&,N,V_kernelPrefix
+@end
+
+@interface Espresso_mxnetTools_ImageBinaryRecordReader : NSObject
+// Instance methods (17)
+- (Q16@0:8) currentOffset
+- (@16@0:8) labels
+- (@16@0:8) imageData
+- (v16@0:8) .cxx_destruct
+- ({_mxnetTools_imageID_t_=[2Q]}16@0:8) imageID
+- (v24@0:8Q16) setCurrentOffset:
+- (v40@0:8{_mxnetTools_imageHeader_t_=If{_mxnetTools_imageID_t_=[2Q]}}16) setImageHeader:
+- ({_mxnetTools_imageHeader_t_=If{_mxnetTools_imageID_t_=[2Q]}}16@0:8) imageHeader
+- (@32@0:8@16^@24) initWithRecFile:error:
+- (@16@0:8) labelsPrivate
+- (B24@0:8^@16) nextRecordAndError:
+- (@16@0:8) recFileHandle
+- ({_mxnetTools_recordHeader_t_=II}16@0:8) recordHeader
+- (B32@0:8^{_mxnetTools_imageID_t_=[2Q]}16^@24) seekRecordWithID:error:
+- (v24@0:8@16) setLabelsPrivate:
+- (v24@0:8@16) setRecFileHandle:
+- (v24@0:8{_mxnetTools_recordHeader_t_=II}16) setRecordHeader:
+// Properties (5)
+@property recFileHandle; // T@"NSFileHandle",&,V_recFileHandle
+@property recordHeader; // T{_mxnetTools_recordHeader_t_=II},V_recordHeader
+@property imageHeader; // T{_mxnetTools_imageHeader_t_=If{_mxnetTools_imageID_t_=[2Q]}},V_imageHeader
+@property currentOffset; // TQ,V_currentOffset
+@property labelsPrivate; // T@"NSMutableArray",&,V_labelsPrivate
+@end
+
+@interface _ANEAnalyticsProcedure : NSObject
+// Instance methods (6)
+- (@16@0:8) identifier
+- (@16@0:8) serialize
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) groupInfo
+- (@40@0:8@16@24@32) initWithGroups:procedureMetrics:indentifier:
+- (@16@0:8) procedureMetrics
+// Class methods (1)
++ (@40@0:8@16@24@32) objectWithGroups:procedureMetrics:indentifier:
+// Properties (3)
+@property groupInfo; // T@"NSArray",R,N,V_groupInfo
+@property procedureMetrics; // T@"NSDictionary",R,N,V_procedureMetrics
+@property identifier; // T@"NSString",R,N,V_identifier
+@end
+
+@interface _ANEAnalyticsGroup : NSObject
+// Instance methods (6)
+- (@16@0:8) groupID
+- (@16@0:8) taskInfo
+- (@16@0:8) serialize
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) layerInfo
+- (@40@0:8@16@24@32) initWithID:layers:tasks:
+// Class methods (1)
++ (@40@0:8@16@24@32) objectWithID:layers:tasks:
+// Properties (3)
+@property groupID; // T@"NSNumber",R,N,V_groupID
+@property layerInfo; // T@"NSArray",R,N,V_layerInfo
+@property taskInfo; // T@"NSArray",R,N,V_taskInfo
+@end
+
+@interface _ANEAnalyticsLayer : NSObject
+// Instance methods (5)
+- (@16@0:8) serialize
+- (@16@0:8) layerName
+- (@16@0:8) weight
+- (v16@0:8) .cxx_destruct
+- (@32@0:8@16@24) initWithName:weight:
+// Class methods (1)
++ (@32@0:8@16@24) objectWithName:weight:
+// Properties (2)
+@property layerName; // T@"NSString",R,N,V_layerName
+@property weight; // T@"NSNumber",R,N,V_weight
+@end
+
+@interface _ANEAnalyticsTask : NSObject
+// Instance methods (4)
+- (@16@0:8) metrics
+- (@16@0:8) serialize
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithMetrics:
+// Class methods (1)
++ (@24@0:8@16) objectWithMetrics:
+// Properties (1)
+@property metrics; // T@"NSDictionary",R,N,V_metrics
+@end
+
+@interface EspressoSharedKernelCacheEntry : NSObject
+// Instance methods (3)
+- (@16@0:8) cached
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setCached:
+// Properties (1)
+@property cached; // T@"EspressoMetalKernelsCache",W,V_cached
+@end
+
+@interface EspressoMetalSingleton : NSObject
+// Instance methods (2)
+- (i16@0:8) is_memory_tight
+- (v20@0:8i16) setIs_memory_tight:
+// Class methods (1)
++ (@16@0:8) shared
+// Properties (1)
+@property is_memory_tight; // Ti,V_is_memory_tight
+@end
+
+@interface EspressoInnerProductWeightsForMPS : NSObject
+// Instance methods (14)
+- (I16@0:8) dataType
+- (B16@0:8) load
+- (v16@0:8) purge
+- (^v16@0:8) weights
+- (@16@0:8) descriptor
+- (B16@0:8) ready
+- (^16@0:8) rangesForUInt8Kernel
+- (@16@0:8) label
+- (@148@0:8{inner_product_uniforms=IIiiiffiiiBiiiffIIIIIIIIIiiiiiiii}16) initWithParams:
+- (v16@0:8) .cxx_destruct
+- (^f16@0:8) lookupTableForUInt8Kernel
+- (^f16@0:8) biasTerms
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (@16@0:8) .cxx_construct
+// Properties (4)
+@property hash; // TQ,R
+@property superclass; // T#,R
+@property description; // T@"NSString",R,C
+@property debugDescription; // T@"NSString",?,R,C
+// Protocols (1)
+// <protocol> MPSCNNConvolutionDataSource
+@end
+
+@interface EspressoTrainingInnerProductWeightsForMPS : EspressoInnerProductWeightsForMPS
+// Instance methods (9)
+- (^v16@0:8) weights
+- (@16@0:8) biasesBuffer
+- (@152@0:8{inner_product_uniforms=IIiiiffiiiBiiiffIIIIIIIIIiiiiiiii}16B148) initWithParams:forMode:
+- (B16@0:8) ready
+- (v24@0:8@16) setWeightsBuffer:
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setBiasesBuffer:
+- (^f16@0:8) biasTerms
+- (@16@0:8) weightsBuffer
+// Properties (2)
+@property weightsBuffer; // T@"<MTLBuffer>",&,V_weightsBuffer
+@property biasesBuffer; // T@"<MTLBuffer>",&,V_biasesBuffer
+@end
+
+@interface EspressoConvolutionWeightsForMPS : NSObject
+// Instance methods (14)
+- (I16@0:8) dataType
+- (B16@0:8) load
+- (v16@0:8) purge
+- (^v16@0:8) weights
+- (@16@0:8) descriptor
+- (B16@0:8) ready
+- (^16@0:8) rangesForUInt8Kernel
+- (@16@0:8) label
+- (@184@0:8{convolution_uniforms=iiiiiiiiifiiiiiiff{padding_params_t=ssfssssss}ssssSSiiiiiSSSSSsiiiiisiB}16) initWithParams:
+- (v16@0:8) .cxx_destruct
+- (^f16@0:8) lookupTableForUInt8Kernel
+- (^f16@0:8) biasTerms
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (@16@0:8) .cxx_construct
+// Properties (4)
+@property hash; // TQ,R
+@property superclass; // T#,R
+@property description; // T@"NSString",R,C
+@property debugDescription; // T@"NSString",?,R,C
+// Protocols (1)
+// <protocol> MPSCNNConvolutionDataSource
+@end
+
+@interface EspressoTrainingConvolutionWeightsForMPS : EspressoConvolutionWeightsForMPS
+// Instance methods (10)
+- (^v16@0:8) weights
+- (@16@0:8) biasesBuffer
+- (@188@0:8{convolution_uniforms=iiiiiiiiifiiiiiiff{padding_params_t=ssfssssss}ssssSSiiiiiSSSSSsiiiiisiB}16B184) initWithParams:forMode:
+- (B16@0:8) ready
+- (v24@0:8@16) setWeightsBuffer:
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setBiasesBuffer:
+- (^f16@0:8) biasTerms
+- (@16@0:8) weightsBuffer
+- (I16@0:8) weightsLayout
+// Properties (2)
+@property weightsBuffer; // T@"<MTLBuffer>",&,V_weightsBuffer
+@property biasesBuffer; // T@"<MTLBuffer>",&,V_biasesBuffer
+@end
+
+@interface EspressoDCNEspressoOverfeatDetector : NSObject
+// Instance methods (18)
+- (v16@0:8) commonInit
+- (@24@0:8@16) initWithOptions:
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) getDescription
+- (v16@0:8) dealloc
+- (d16@0:8) confidenceThreshold
+- (@24@0:8@16) initWithNetwork:
+- (v24@0:8d16) setConfidenceThreshold:
+- (d40@0:8@16@24^@32) compareObject:withObject:error:
+- (v60@0:8{shared_ptr<Espresso::blob<float, 3>>=^v^{__shared_weak_count}}16{shared_ptr<Espresso::blob<float, 3>>=^v^{__shared_weak_count}}32f48f52f56) computeBBoxUsingProb:box:andScalefactor:padX:padY:
+- (@16@0:8) enet
+- (v16@0:8) fillFaceList
+- (@24@0:8f16f20) getFacesFromNetworkResultOriginalWidth:originalHeight:
+- (v16@0:8) mergeFaceList
+- (d16@0:8) minBoundingBoxThreshold
+- (v24@0:8@16) setEnet:
+- (v24@0:8d16) setMinBoundingBoxThreshold:
+// Properties (3)
+@property enet; // T@"EspressoFDOverfeatNetwork",&,N,V_enet
+@property confidenceThreshold; // Td,N,V_confidenceThreshold
+@property minBoundingBoxThreshold; // Td,N,V_minBoundingBoxThreshold
+@end
+
+@interface EspressoOJBC : NSObject
+@end
+
+@interface EspressoFaceLandmarkDetector : NSObject
+// Instance methods (12)
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (@16@0:8) .cxx_construct
+- ({CGRect={CGPoint=dd}{CGSize=dd}}16@0:8) newface
+- (v48@0:8@16{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}24i40i44) commonInit:context:platform:computePath:
+- ({vector<FaceLandmarkDetectorPoint, std::allocator<FaceLandmarkDetectorPoint>>=^{FaceLandmarkDetectorPoint}^{FaceLandmarkDetectorPoint}{?=^{FaceLandmarkDetectorPoint}}}88@0:8{vImage_Buffer=^vQQQ}16{CGRect={CGPoint=dd}{CGSize=dd}}48B80B84) detect:face:sublandmark:doFaceRectFix:
+- ({vector<FaceLandmarkDetectorPoint, std::allocator<FaceLandmarkDetectorPoint>>=^{FaceLandmarkDetectorPoint}^{FaceLandmarkDetectorPoint}{?=^{FaceLandmarkDetectorPoint}}}84@0:8{vImage_Buffer=^vQQQ}16{CGRect={CGPoint=dd}{CGSize=dd}}48B80) detectInImageRect:face:sublandmark:
+- ({vector<FaceLandmarkDetectorPoint, std::allocator<FaceLandmarkDetectorPoint>>=^{FaceLandmarkDetectorPoint}^{FaceLandmarkDetectorPoint}{?=^{FaceLandmarkDetectorPoint}}}56@0:8{vImage_Buffer=^vQQQ}16^v48) extractSubLandmarksFromCrop192:centers192:
+- (@48@0:8@16{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}24i40i44) initWithNetworkAtPath:context:platform:computePath:
+- (@40@0:8@16@24i32i36) initWithNetworkAtPath:contextObjC:platform:computePath:
+- (v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16) setNewface:
+// Properties (1)
+@property newface; // T{CGRect={CGPoint=dd}{CGSize=dd}},V_newface
+@end
+
+@interface EspressoProfilingANEcompilerAnalytics : NSObject
+// Instance methods (3)
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) compiler_analytics_file_names
+- (v24@0:8@16) setCompiler_analytics_file_names:
+// Properties (1)
+@property compiler_analytics_file_names; // T@"NSArray",&,V_compiler_analytics_file_names
+@end
+
+@interface EspressoProfilingNetworkANEInfo : NSObject
+// Instance methods (4)
+- (Q16@0:8) total_ane_time_ns
+- (Q16@0:8) ane_time_per_eval_ns
+- (v24@0:8Q16) setAne_time_per_eval_ns:
+- (v24@0:8Q16) setTotal_ane_time_ns:
+// Properties (2)
+@property total_ane_time_ns; // TQ,V_total_ane_time_ns
+@property ane_time_per_eval_ns; // TQ,V_ane_time_per_eval_ns
+@end
+
+@interface EspressoProfilingNetworkInfo : NSObject
+// Instance methods (9)
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) layers
+- (v24@0:8@16) setLayers:
+- (@16@0:8) ane_performance_info
+- (@16@0:8) network_at_path
+- (@16@0:8) ane_compiler_analytics
+- (v24@0:8@16) setAne_compiler_analytics:
+- (v24@0:8@16) setAne_performance_info:
+- (v24@0:8@16) setNetwork_at_path:
+// Properties (4)
+@property layers; // T@"NSMutableArray",&,V_layers
+@property network_at_path; // T@"NSString",&,V_network_at_path
+@property ane_performance_info; // T@"EspressoProfilingNetworkANEInfo",&,V_ane_performance_info
+@property ane_compiler_analytics; // T@"EspressoProfilingANEcompilerAnalytics",&,V_ane_compiler_analytics
+@end
+
+@interface EspressoProfilingLayerInfo : NSObject
+// Instance methods (15)
+- (@16@0:8) name
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setName:
+- (@16@0:8) debug_name
+- (@16@0:8) main_engine_support
+- (@16@0:8) per_platform_support
+- (i16@0:8) selected_runtime_engine
+- (d16@0:8) average_runtime
+- (@16@0:8) runtimes
+- (v24@0:8d16) setAverage_runtime:
+- (v24@0:8@16) setDebug_name:
+- (v24@0:8@16) setMain_engine_support:
+- (v24@0:8@16) setPer_platform_support:
+- (v24@0:8@16) setRuntimes:
+- (v20@0:8i16) setSelected_runtime_engine:
+// Properties (7)
+@property name; // T@"NSString",&,V_name
+@property debug_name; // T@"NSString",&,V_debug_name
+@property selected_runtime_engine; // Ti,V_selected_runtime_engine
+@property main_engine_support; // T@"EspressoProfilingLayerSupportInfo",&,V_main_engine_support
+@property per_platform_support; // T@"NSDictionary",&,V_per_platform_support
+@property runtimes; // T@"NSArray",&,V_runtimes
+@property average_runtime; // Td,V_average_runtime
+@end
+
+@interface EspressoProfilingLayerSupportInfo : NSObject
+// Instance methods (15)
+- (v24@0:8@16) setType:
+- (B16@0:8) exists
+- (@16@0:8) type
+- (B16@0:8) supported
+- (v20@0:8B16) setExists:
+- (v16@0:8) .cxx_destruct
+- (v20@0:8B16) setSupported:
+- (@16@0:8) error_private
+- (@16@0:8) error_public
+- (B16@0:8) has_perf_warning
+- (B16@0:8) internal_layer
+- (v24@0:8@16) setError_private:
+- (v24@0:8@16) setError_public:
+- (v20@0:8B16) setHas_perf_warning:
+- (v20@0:8B16) setInternal_layer:
+// Properties (7)
+@property error_public; // T@"NSArray",&,V_error_public
+@property error_private; // T@"NSArray",&,V_error_private
+@property supported; // TB,V_supported
+@property exists; // TB,V_exists
+@property has_perf_warning; // TB,V_has_perf_warning
+@property internal_layer; // TB,V_internal_layer
+@property type; // T@"NSString",&,V_type
+@end
+
+@interface EspressoProfilingLayerRuntime : NSObject
+// Instance methods (4)
+- (d16@0:8) start_t
+- (d16@0:8) end_t
+- (v24@0:8d16) setEnd_t:
+- (v24@0:8d16) setStart_t:
+// Properties (2)
+@property start_t; // Td,V_start_t
+@property end_t; // Td,V_end_t
+@end
+
+@interface EspressoContext : NSObject
+// Instance methods (9)
+- (@32@0:8{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16) initWithContext:
+- (@20@0:8i16) initWithPlatform:
+- (i16@0:8) platform
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) .cxx_construct
+- ({shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}}16@0:8) ctx
+- (@32@0:8@16@24) initWithDevice:andWisdomParams:
+- (v28@0:8B16f20I24) set_priority:low_priority_max_ms_per_command_buffer:gpu_priority:
+- (@24@0:8@16) initWithNetworkContext:
+// Properties (2)
+@property ctx; // T{shared_ptr<Espresso::abstract_context>=^{abstract_context}^{__shared_weak_count}},R,V_ctx
+@property platform; // Ti,R
+@end
+
+@interface EspressoNetwork : NSObject
+// Instance methods (8)
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) .cxx_construct
+- (@16@0:8) ctx
+- (@44@0:8r*16r*24@32i40) initWithJSFile:binSerializerId:context:computePath:
+- (@36@0:8r*16@24i32) initWithJSFile:context:computePath:
+- (Q16@0:8) layers_size
+- (v16@0:8) wipe_layers_blobs
+- ({shared_ptr<Espresso::net>=^{net}^{__shared_weak_count}}16@0:8) net
+// Properties (3)
+@property net; // T{shared_ptr<Espresso::net>=^{net}^{__shared_weak_count}},R,V_net
+@property layers_size; // TQ,R
+@property ctx; // T@"EspressoContext",R
+@end
+
+@interface EspressoFaceDetectedObject : NSObject
+// Instance methods (9)
+- ({CGPoint=dd}16@0:8) center
+- (f16@0:8) confidence
+- (v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16) setBounds:
+- (v32@0:8{CGPoint=dd}16) setCenter:
+- (v20@0:8f16) setConfidence:
+- (q16@0:8) objectType
+- ({CGRect={CGPoint=dd}{CGSize=dd}}16@0:8) bounds
+- (v24@0:8q16) setObjectType:
+- (@32@0:8f16f20f24f28) initWithOptionsXloc:yloc:size:confidence:
+// Properties (8)
+@property confidence; // Tf,Vconfidence
+@property objectType; // Tq,VobjectType
+@property bounds; // T{CGRect={CGPoint=dd}{CGSize=dd}},Vbounds
+@property center; // T{CGPoint=dd},Vcenter
+@property hash; // TQ,R
+@property superclass; // T#,R
+@property description; // T@"NSString",R,C
+@property debugDescription; // T@"NSString",?,R,C
+// Protocols (1)
+// <protocol> ExternalDetectedObject
+@end
+
+@interface EspressoImage2Image : NSObject
+// Instance methods (40)
+- (i24@0:8@16) load:
+- (i16@0:8) reload
+- (@24@0:8@16) initWithQueue:
+- (i16@0:8) width
+- (@16@0:8) init
+- (i16@0:8) height
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (@16@0:8) .cxx_construct
+- (@24@0:8@16) setupWithQueue:
+- (v16@0:8) _resetTemporalState
+- (i24@0:8q16) _reshapeToResolutionPreset:
+- (i24@0:8i16i20) _reshapeToWidth:andHeight:
+- (v16@0:8) _tune
+- (v16@0:8) addNoiseLayer
+- (v24@0:8^v16) aggregateWisdom:
+- (f16@0:8) benchmark
+- (i88@0:8@16@24@32{?={?=QQQ}{?=QQQ}}40) encodeToCommandBuffer:sourceTexture:destinationTexture:cropRect:
+- (i136@0:8@16@24@32{?={?=QQQ}{?=QQQ}}40{?={?=QQQ}{?=QQQ}}88) encodeToCommandBuffer:sourceTexture:destinationTexture:cropRect:destinationRect:
+- (i16@0:8) flip_y
+- ({?=^vi}16@0:8) getEspressoNetwork
+- (@24@0:8@16) getInternalDataForKey:
+- (i32@0:8@16q24) load:resolutionPreset:
+- (@16@0:8) newOutputTexture
+- (v48@0:8@16@24@32@40) postProcess:cameraSourceTexture:inputTexture:destinationTexture:
+- (v16@0:8) resetTemporalState
+- (i24@0:8q16) reshapeToResolutionPreset:
+- (i28@0:8q16f24) reshapeToResolutionPreset:aspectRatio:
+- (i24@0:8i16i20) reshapeToWidth:andHeight:
+- ({pair<int, int>=ii}24@0:8q16) resolutionForPreset:
+- (i16@0:8) rotation_degrees
+- (v20@0:8i16) setFlip_y:
+- (v20@0:8i16) setRotation_degrees:
+- (v40@0:8@16@24@32) simpleLinearResize:sourceTexture:destinationTexture:
+- (@16@0:8) styleName
+- (i32@0:8@16@24) submitToQueueWithSourceTexture:destinationTexture:
+- (i80@0:8@16@24{?={?=QQQ}{?=QQQ}}32) submitToQueueWithSourceTexture:destinationTexture:cropRect:
+- (v16@0:8) tune
+- (v28@0:8@16f24) tweak:value:
+- (i16@0:8) wasReshaped
+// Class methods (8)
++ (i16@0:8) featureVersion
++ (@16@0:8) getStylesKeys
++ (v32@0:8@16@24) gpuSync:tex:
++ (B24@0:8@16) loadStylesConfigAtDefaultsKey:
++ (B24@0:8@16) loadStylesConfigAtPath:
++ (v32@0:8@16@24) setDefaultOption:toValue:
++ (v24@0:8@16) tuneNetworks:
++ (v24@0:8@16) tuneNetworksWGWindowSize:
+// Properties (2)
+@property rotation_degrees; // Ti,N,V_rotation_degrees
+@property flip_y; // Ti,N,V_flip_y
+@end
+
+@interface EspressoDataFrameStorageExecutor : NSObject
+// Instance methods (3)
+- (v56@0:8@16{?=^vi}24@?40@?48) executeDataFrameStorage:withNetwork:block:blockPrepareForIndex:
+- (v48@0:8@16{?=^vi}24@?40) executeDataFrameStorage:withNetwork:block:
+- (v72@0:8@16{?=^vi}24{?=^vi}40@?56@?64) executeDataFrameStorage:withNetwork:referenceNetwork:block:blockPrepareForIndex:
+@end
+
+@interface EspressoDataFrameExecutor : NSObject
+// Instance methods (16)
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (@16@0:8) .cxx_construct
+- (i40@0:8@16{?=^vi}24) bindOutputsFromFrame:toNetwork:
+- (i48@0:8@16@24{?=^vi}32) bindInput:fromImageAttachment:toNetwork:
+- (i48@0:8@16@24{?=^vi}32) bindInput:fromTensorAttachment:toNetwork:
+- (i40@0:8@16{?=^vi}24) bindInputsFromFrame:toNetwork:
+- (i44@0:8@16{?=^vi}24i40) bindOutputsFromFrame:toNetwork:executionStatus:
+- (i56@0:8@16{?=^vi}24{?=^vi}40) bindOutputsFromFrame:toNetwork:referenceNetwork:
+- (v16@0:8) freeTemporaryResources
+- (@16@0:8) outputMatchingBuffers
+- (v24@0:8@16) setOutputMatchingBuffers:
+- (v20@0:8i16) setUse_cvpixelbuffer:
+- (B16@0:8) useCVPixelBuffers
+- (B20@0:8B16) useCVPixelBuffersForOutputs:
+- (i16@0:8) use_cvpixelbuffer
+// Properties (2)
+@property outputMatchingBuffers; // T@"NSArray",&,V_outputMatchingBuffers
+@property use_cvpixelbuffer; // Ti,N,V_use_cvpixelbuffer
+@end
+
+@interface EspressoDataFrameStorageExecutorMatchingBufferSet : NSObject
+// Instance methods (13)
+- (v24@0:8Q16) setIndex:
+- (Q16@0:8) index
+- (@16@0:8) name
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setName:
+- ({?=^v^v[4Q][4Q]QQQQQQQQQQi}16@0:8) computed_buffer
+- (v24@0:8^{__CVBuffer=}16) setComputed_pb:
+- (^{__CVBuffer=}16@0:8) computed_pb
+- ({?=^v^v[4Q][4Q]QQQQQQQQQQi}16@0:8) groundtruth_buffer
+- ({?=^v^v[4Q][4Q]QQQQQQQQQQi}16@0:8) reference_buffer
+- (v184@0:8{?=^v^v[4Q][4Q]QQQQQQQQQQi}16) setComputed_buffer:
+- (v184@0:8{?=^v^v[4Q][4Q]QQQQQQQQQQi}16) setGroundtruth_buffer:
+- (v184@0:8{?=^v^v[4Q][4Q]QQQQQQQQQQi}16) setReference_buffer:
+// Properties (6)
+@property index; // TQ,V_index
+@property name; // T@"NSString",&,V_name
+@property reference_buffer; // T{?=^v^v[4Q][4Q]QQQQQQQQQQi},V_reference_buffer
+@property computed_buffer; // T{?=^v^v[4Q][4Q]QQQQQQQQQQi},V_computed_buffer
+@property computed_pb; // T^{__CVBuffer=},V_computed_pb
+@property groundtruth_buffer; // T{?=^v^v[4Q][4Q]QQQQQQQQQQi},V_groundtruth_buffer
+@end
+
+@interface EspressoDataFrameStorage : NSObject
+// Instance methods (9)
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setMappedFiles:
+- (@16@0:8) baseFilename
+- (@24@0:8Q16) dataFrameAtIndex:
+- (@16@0:8) dataFrames
+- (@16@0:8) mappedFiles
+- (Q16@0:8) numberOfDataFrames
+- (v24@0:8@16) setBaseFilename:
+- (v24@0:8@16) setDataFrames:
+// Class methods (1)
++ (@32@0:8@16^@24) dataFrameStorageFromPath:error:
+// Properties (3)
+@property dataFrames; // T@"NSMutableArray",&,V_dataFrames
+@property mappedFiles; // T@"NSMutableDictionary",&,V_mappedFiles
+@property baseFilename; // T@"NSString",&,V_baseFilename
+@end
+
+@interface EspressoDataFrame : NSObject
+// Instance methods (18)
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) getFunctionName
+- (@16@0:8) function_name
+- (@24@0:8@16) getGroundTruthAttachment:
+- (@24@0:8@16) getInputAttachment:
+- (@24@0:8@16) getOutputAttachment:
+- (@16@0:8) groundTruthAttachmentNames
+- (@16@0:8) groundTruthAttachments
+- (@16@0:8) inputAttachmentNames
+- (@16@0:8) inputAttachments
+- (v32@0:8@16@24) loadFromDict:frameStorage:
+- (@16@0:8) outputAttachmentNames
+- (@16@0:8) outputAttachments
+- (v24@0:8@16) setFunction_name:
+- (v24@0:8@16) setGroundTruthAttachments:
+- (v24@0:8@16) setInputAttachments:
+- (v24@0:8@16) setOutputAttachments:
+// Properties (7)
+@property inputAttachments; // T@"NSMutableDictionary",&,V_inputAttachments
+@property outputAttachments; // T@"NSMutableDictionary",&,V_outputAttachments
+@property groundTruthAttachments; // T@"NSMutableDictionary",&,V_groundTruthAttachments
+@property function_name; // T@"NSString",&,V_function_name
+@property inputAttachmentNames; // T@"NSArray",R
+@property outputAttachmentNames; // T@"NSArray",R
+@property groundTruthAttachmentNames; // T@"NSArray",R
+@end
+
+@interface EspressoDataFrameAttachment : NSObject
+// Instance methods (12)
+- (v24@0:8Q16) setOffset:
+- (v20@0:8B16) setDisabled:
+- (@16@0:8) filePath
+- (B16@0:8) disabled
+- (Q16@0:8) offset
+- (v24@0:8Q16) setSize:
+- (Q16@0:8) size
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) setFilePath:
+- (^v16@0:8) rawPointer
+- (v32@0:8@16@24) loadFromDict:frameStorage:
+- (v24@0:8^v16) setRawPointer:
+// Class methods (1)
++ (@32@0:8@16@24) fromDict:frameStorage:
+// Properties (5)
+@property filePath; // T@"NSString",&,V_filePath
+@property rawPointer; // T^v,V_rawPointer
+@property offset; // TQ,V_offset
+@property size; // TQ,V_size
+@property disabled; // TB,V_disabled
+@end
+
+@interface EspressoDataFrameTensorAttachment : EspressoDataFrameAttachment
+// Instance methods (2)
+- ({?=^v^v[4Q][4Q]QQQQQQQQQQi}16@0:8) copyAsEspressoBuffer
+- (v32@0:8@16@24) loadFromDict:frameStorage:
+// Class methods (1)
++ ({?=^v^v[4Q][4Q]QQQQQQQQQQi}24@0:8^{__CVBuffer=}16) copyFromCVPixelBuffer:
+@end
+
+@interface EspressoDataFrameImageAttachment : EspressoDataFrameAttachment
+// Instance methods (4)
+- ({vImage_Buffer=^vQQQ}16@0:8) copyAsImageGrayscaleOrBGRA
+- (v32@0:8@16@24) loadFromDict:frameStorage:
+- (i16@0:8) nChannels
+- (v20@0:8i16) setNChannels:
+// Class methods (1)
++ (^{__CVBuffer=}52@0:8{vImage_Buffer=^vQQQ}16I48) createCVPixelBufferFromvImage:withPixelFormat:
+// Properties (1)
+@property nChannels; // Ti,V_nChannels
+@end
+
+@interface EspressoDataFrameMappedFile : NSObject
+// Instance methods (7)
+- (@24@0:8@16) initWithPath:
+- (v24@0:8@16) setPath:
+- (@16@0:8) path
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (*16@0:8) basePtr
+- (v24@0:8*16) setBasePtr:
+// Properties (2)
+@property path; // T@"NSString",&,V_path
+@property basePtr; // T*,V_basePtr
+@end
+
+@interface EspressoCustomPass : NSObject
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_complete_fixpoint_optimization : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_style_transfer_parameterize_transplant : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_style_transfer_two_nets : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_style_transfer_two_nets_onlyanepart : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_gather_to_slice : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_blizzard_final_1x1_convolutions : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_general_slice_to_slice : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_broadcastable_transposes : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_gru_activation : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_reshape_to_flatten : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_reshape_around_rank2_softmax : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_reshape_around_rank3_inner_product : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_reshape_chain : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_remove_identity_transposes : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_transpose_reshape_to_flatten_squeeze : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_batch_matmul_to_inner_product : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_gather_to_lookup : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_strength_reduction_loadc_eltwise__eltwisec : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_debug_mode : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fold_constants : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_transform_static_quantize_kernel : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_pad : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_affine_scale : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_conv_batchnorm : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_rpn_tracker_merge_convs : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fastspeech : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_multi_head_program_gen : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_squeeze_expanddims_1d_ops : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_seqw_wseq_transposes : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_nhwc_nchw_transposes : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_transform_quantize_kernel : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_find_shared_weights : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_transpose_inner_product_weights : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_remove_squeeze : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_concat_fuse_fix : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fix_input_underflow : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_optimize_coreml_conv1d_lrelu : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_merge_pytorch_layernorm : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_merge_channel_norm : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_l2_normalize_5d_to_instancenorm : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_gelu_with_erf : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_fast_gelu_1 : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_merge_tf_layernorm : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_merge_tf_normalization : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_multi_head_prune_undeclared : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_make_fully_conv : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_lstm_atomizer : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_quantize_gathers : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_fuse_add_and_relu : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_wavernn_ane : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_squeeze_devop : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface EspressoPass_compress_segments : EspressoCustomPass
+// Instance methods (1)
+- (B24@0:8^v16) runOnNetwork:
+@end
+
+@interface _ANESharedWaitEvent : NSObject
+// Instance methods (8)
+- (Q16@0:8) eventType
+- (@16@0:8) sharedEvent
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v24@0:8Q16) setValue:
+- (Q16@0:8) value
+- (@40@0:8Q16@24Q32) initWithValue:sharedEvent:eventType:
+// Class methods (3)
++ (@16@0:8) new
++ (@32@0:8Q16@24) waitEventWithValue:sharedEvent:
++ (@40@0:8Q16@24Q32) waitEventWithValue:sharedEvent:eventType:
+// Properties (3)
+@property sharedEvent; // T@"IOSurfaceSharedEvent",R,N,V_sharedEvent
+@property value; // TQ,N,V_value
+@property eventType; // TQ,R,N,V_eventType
+@end
+
+@interface _ANEInMemoryModelDescriptor : NSObject
+// Instance methods (14)
+- (@16@0:8) weights
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (B24@0:8@16) isEqual:
+- (Q16@0:8) hash
+- (@16@0:8) hexStringIdentifier
+- (@16@0:8) networkTextHash
+- (@44@0:8@16@24@32B40) initWithNetworkText:weights:optionsPlist:isMILModel:
+- (B24@0:8@16) isEqualToInMemoryModelDescriptor:
+- (B16@0:8) isMILModel
+- (@16@0:8) networkText
+- (@16@0:8) optionsPlist
+- (@16@0:8) optionsPlistHash
+- (@16@0:8) weightsHash
+// Class methods (3)
++ (@16@0:8) new
++ (@40@0:8@16@24@32) modelWithNetworkDescription:weights:optionsPlist:
++ (@40@0:8@16@24@32) modelWithMILText:weights:optionsPlist:
+// Properties (7)
+@property networkTextHash; // T@"NSString",R,C,N,V_networkTextHash
+@property weightsHash; // T@"NSString",R,C,N,V_weightsHash
+@property optionsPlistHash; // T@"NSString",R,N,V_optionsPlistHash
+@property networkText; // T@"NSData",R,C,N,V_networkText
+@property weights; // T@"NSDictionary",R,N,V_weights
+@property optionsPlist; // T@"NSData",R,N,V_optionsPlist
+@property isMILModel; // TB,R,N,V_isMILModel
+@end
+
+@interface _ANECloneHelper : NSObject
+// Class methods (2)
++ (@36@0:8@16B24@28) cloneIfWritable:isEncryptedModel:cloneDirectory:
++ (B28@0:8@16B24) shouldSkipCloneFor:isEncryptedModel:
+@end
+
+@interface _ANEErrors : NSObject
+// Class methods (34)
++ (@32@0:8q16@24) createErrorWithCode:description:
++ (@32@0:8@16q24) programLoadErrorForMethod:code:
++ (@24@0:8@16) badArgumentForMethod:
++ (@24@0:8@16) baseModelIdentifierNotFoundForNewInstanceMethod:
++ (@24@0:8@16) dataNotFoundForMethod:
++ (@24@0:8@16) entitlementErrorForMethod:
++ (@24@0:8@16) fileAccessErrorForMethod:
++ (@24@0:8@16) fileNotFoundErrorForMethod:
++ (@24@0:8@16) guestToHostInterfaceTooOld:
++ (@24@0:8@16) hostTooOld:
++ (@24@0:8@16) invalidModelErrorForMethod:
++ (@24@0:8@16) invalidModelInstanceErrorForMethod:
++ (@24@0:8@16) invalidModelKeyErrorForMethod:
++ (@24@0:8@16) missingCodeSigningErrorForMethod:
++ (@24@0:8@16) modelIdentifierNotFoundForMethod:
++ (@24@0:8@16) modelNewInstanceCacheIdentifierNotNilMethod:
++ (@24@0:8@16) notSupportedErrorForMethod:
++ (@24@0:8@16) priorityErrorForMethod:
++ (@24@0:8@16) programChainingPrepareErrorForMethod:
++ (@24@0:8@16) programCreationErrorForMethod:
++ (@32@0:8@16q24) programIOSurfacesMapErrorForMethod:code:
++ (@32@0:8@16q24) programIOSurfacesUnmapErrorForMethod:code:
++ (@24@0:8@16) programInferenceOtherErrorForMethod:
++ (@24@0:8@16) programInferenceOverflowErrorForMethod:
++ (@24@0:8@16) programInferenceProgramNotFoundForMethod:
++ (@24@0:8@16) programLoadErrorForMethod:
++ (@24@0:8@16) programLoadNewInstanceErrorForMethod:
++ (@32@0:8@16q24) programLoadNewInstanceErrorForMethod:code:
++ (@24@0:8@16) systemModelPurgeNotAllowedForMethod:
++ (@24@0:8@16) timeoutErrorForMethod:
++ (@24@0:8@16) virtualizationDataError:
++ (@24@0:8@16) virtualizationHostError:
++ (@32@0:8@16@24) virtualizationHostError:error:
++ (@28@0:8@16i24) virtualizationKernelError:kernelErrorCode:
+@end
+
+@interface _ANEClient : NSObject
+// Instance methods (46)
+- (@16@0:8) conn
+- (B24@0:8@16) compiledModelExistsFor:
+- (B52@0:8@16@24@32I40^@44) loadModelNewInstance:options:modelInstParams:qos:error:
+- (@16@0:8) connections
+- (B44@0:8@16@24I32^@36) unloadModel:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) evaluateWithModel:options:request:qos:error:
+- (B44@0:8@16@24B32^@36) mapIOSurfacesWithModel:request:cacheInference:error:
+- (B44@0:8@16@24I32^@36) compileModel:options:qos:error:
+- (@16@0:8) init
+- (B16@0:8) beginRealTimeTask
+- (B16@0:8) endRealTimeTask
+- (B44@0:8@16@24I32^@36) loadModel:options:qos:error:
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) purgeCompiledModelMatchingHash:
+- (B24@0:8@16) echo:
+- (v16@0:8) dealloc
+- (B24@0:8@16) compiledModelExistsMatchingHash:
+- (v24@0:8@16) purgeCompiledModel:
+- (B56@0:8@16@24@32@40^@48) sessionHintWithModel:hint:options:report:error:
+- (B48@0:8@16@24@32^@40) evaluateRealTimeWithModel:options:request:error:
+- (B44@0:8@16@24I32^@36) loadRealTimeModel:options:qos:error:
+- (B44@0:8@16@24I32^@36) unloadRealTimeModel:options:qos:error:
+- (v32@0:8@16@24) unmapIOSurfacesWithModel:request:
+- (@16@0:8) connectionsUsedForLoadingModels
+- (B16@0:8) isVirtualClient
+- (B16@0:8) allowRestrictedAccess
+- (B52@0:8@16@24@32I40^@44) buffersReadyWithModel:inputBuffers:options:qos:error:
+- (@32@0:8@16@24) connectionForLoadingModel:options:
+- (@24@0:8@16) connectionUsedForLoadingModel:
+- (B52@0:8@16@24@32I40^@44) doBuffersReadyWithModel:inputBuffers:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) doEnqueueSetsWithModel:outputSet:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) doEvaluateDirectWithModel:options:request:qos:error:
+- (B44@0:8@16@24I32^@36) doLoadModel:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) doLoadModelNewInstance:options:modelInstParams:qos:error:
+- (B52@0:8@16@24@32I40^@44) doPrepareChainingWithModel:options:chainingReq:qos:error:
+- (B44@0:8@16@24I32^@36) doUnloadModel:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) enqueueSetsWithModel:outputSet:options:qos:error:
+- (@16@0:8) fastConn
+- (@16@0:8) fastConnWithoutLock
+- (@20@0:8B16) initWithRestrictedAccessAllowed:
+- (B16@0:8) isAnetoolRootDaemonConnection
+- (B16@0:8) isRootDaemon
+- (B52@0:8@16@24@32I40^@44) prepareChainingWithModel:options:chainingReq:qos:error:
+- (@16@0:8) priorityQ
+- (v36@0:8@16I24Q28) reportEvaluateFailure:failureReason:qIdx:
+- (@16@0:8) virtualClient
+// Class methods (4)
++ (@16@0:8) new
++ (v16@0:8) initialize
++ (@16@0:8) sharedConnection
++ (@16@0:8) sharedPrivateConnection
+// Properties (8)
+@property conn; // T@"_ANEDaemonConnection",R,N,V_conn
+@property allowRestrictedAccess; // TB,R,N,V_allowRestrictedAccess
+@property fastConn; // T@"_ANEDaemonConnection",R,N
+@property priorityQ; // T@"NSArray",R,N,V_priorityQ
+@property virtualClient; // T@"_ANEVirtualClient",R,N,V_virtualClient
+@property connectionsUsedForLoadingModels; // T@"NSMutableDictionary",R,N,V_connectionsUsedForLoadingModels
+@property connections; // T@"NSMutableDictionary",R,N,V_connections
+@property isRootDaemon; // TB,R,N,V_isRootDaemon
+@end
+
+@interface _ANEDeviceController : NSObject
+// Instance methods (11)
+- (v24@0:8^{ANEDeviceStruct=^v^v^vCiQ}16) setDevice:
+- (^{ANEDeviceStruct=^v^v^vCiQ}16@0:8) device
+- (v16@0:8) start
+- (v16@0:8) stop
+- (@16@0:8) init
+- (Q16@0:8) programHandle
+- (@20@0:8B16) initWithANEPrivilegedVM:
+- (@28@0:8Q16B24) initWithProgramHandle:priviledged:
+- (B16@0:8) isPrivileged
+- (v24@0:8q16) setUsecount:
+- (q16@0:8) usecount
+// Class methods (5)
++ (@16@0:8) new
++ (v16@0:8) initialize
++ (@20@0:8B16) controllerWithPrivilegedVM:
++ (@24@0:8Q16) controllerWithProgramHandle:
++ (@16@0:8) sharedPrivilegedConnection
+// Properties (4)
+@property usecount; // Tq,N,V_usecount
+@property isPrivileged; // TB,R,N,V_isPrivileged
+@property device; // T^{ANEDeviceStruct=^v^v^vCiQ},N,V_device
+@property programHandle; // TQ,R,N,V_programHandle
+@end
+
+@interface _ANEBuffer : NSObject
+// Instance methods (9)
+- (@16@0:8) description
+- (q16@0:8) source
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) ioSurfaceObject
+- (@40@0:8@16@24q32) initWithIOSurfaceObject:symbolIndex:source:
+- (@16@0:8) symbolIndex
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@40@0:8@16@24q32) bufferWithIOSurfaceObject:symbolIndex:source:
+// Properties (3)
+@property ioSurfaceObject; // T@"_ANEIOSurfaceObject",R,N,V_ioSurfaceObject
+@property symbolIndex; // T@"NSNumber",R,N,V_symbolIndex
+@property source; // Tq,R,N,V_source
+// Protocols (1)
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEIOSurfaceObject : NSObject
+// Instance methods (9)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v16@0:8) dealloc
+- (^{__IOSurface=}16@0:8) ioSurface
+- (@16@0:8) startOffset
+- (v24@0:8@16) encodeWithCoder:
+- (@36@0:8^{__IOSurface=}16@24B32) initWithIOSurface:startOffset:shouldRetain:
+// Class methods (7)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@24@0:8^{__IOSurface=}16) objectWithIOSurface:
++ (^{__IOSurface=}28@0:8i16i20i24) createIOSurfaceWithWidth:pixel_size:height:
++ (^{__IOSurface=}32@0:8i16i20i24i28) createIOSurfaceWithWidth:pixel_size:height:bytesPerElement:
++ (@32@0:8^{__IOSurface=}16@24) objectWithIOSurface:startOffset:
++ (@32@0:8^{__IOSurface=}16@24) objectWithIOSurfaceNoRetain:startOffset:
+// Properties (2)
+@property ioSurface; // T^{__IOSurface=},R,N,V_ioSurface
+@property startOffset; // T@"NSNumber",R,N,V_startOffset
+// Protocols (1)
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANESandboxingHelper : NSObject
+// Class methods (8)
++ (v16@0:8) initialize
++ (B32@0:8@16q24) releaseSandboxExtension:handle:
++ (B40@0:8@16@24^@32) canAccessPathAt:methodName:error:
++ (q40@0:8@16@24^@32) consumeSandboxExtension:forModel:error:
++ (q40@0:8@16@24^@32) consumeSandboxExtension:forPath:error:
++ (@32@0:8@16^@24) issueSandboxExtensionForModel:error:
++ (@32@0:8@16^@24) issueSandboxExtensionForPath:error:
++ (@24@0:8@16) sandboxExtensionPathForModelURL:
+@end
+
+@interface _ANEInputBuffersReady : NSObject
+// Instance methods (8)
+- (B16@0:8) validate
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (I16@0:8) procedureIndex
+- (Q16@0:8) executionDelay
+- (@44@0:8I16@20@28Q36) initInputsProcedureIndex:inputBufferInfoIndex:inputFreeValue:executionDelay:
+- (@16@0:8) inputBufferInfoIndex
+- (@16@0:8) inputFreeValue
+// Class methods (2)
++ (@16@0:8) new
++ (@44@0:8I16@20@28Q36) inputBuffersWithProcedureIndex:inputBufferInfoIndex:inputFreeValue:executionDelay:
+// Properties (4)
+@property procedureIndex; // TI,R,N,V_procedureIndex
+@property inputBufferInfoIndex; // T@"NSArray",R,N,V_inputBufferInfoIndex
+@property inputFreeValue; // T@"NSArray",R,N,V_inputFreeValue
+@property executionDelay; // TQ,R,N,V_executionDelay
+@end
+
+@interface _ANEVirtualClient : NSObject
+// Instance methods (66)
+- (B16@0:8) hasANE
+- (^{__CFDictionary=}32@0:8Q16^{__CFDictionary=}24) validateNetworkCreateMLIR:validation_params:
+- (B24@0:8@16) compiledModelExistsFor:
+- (B60@0:8@16@24@32I40@44^@52) doEvaluateWithModel:options:request:qos:completionEvent:error:
+- (^{__CFDictionary=}64@0:8Q16@24@32@40@48@56) validateNetworkCreate:uuid:function:directoryPath:scratchPadPath:milTextData:
+- (Q16@0:8) outputDictIOSurfaceSize
+- (B52@0:8@16@24@32I40^@44) loadModelNewInstance:options:modelInstParams:qos:error:
+- (B44@0:8@16@24I32^@36) unloadModel:options:qos:error:
+- (B52@0:8@16@24@32I40^@44) evaluateWithModel:options:request:qos:error:
+- (v40@0:8@16@24^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}32) copyModelOptionFiles:options:vmData:
+- (^{__IOSurface=}40@0:8*16Q24^I32) copyToIOSurface:size:ioSID:
+- (v48@0:8@16@24^{__CFDictionary=}32^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}40) copyModelMetaData:options:dictionary:vmData:
+- (v32@0:8@16^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}24) copyOptions:vmData:
+- (B44@0:8@16@24B32^@36) doMapIOSurfacesWithModel:request:cacheInference:error:
+- (B44@0:8@16@24B32^@36) mapIOSurfacesWithModel:request:cacheInference:error:
+- (I16@0:8) negotiatedDataInterfaceVersion
+- (@24@0:8@16) readWeightFilename:
+- (@16@0:8) hostBuildVersionStr
+- (B60@0:8@16@24@32I40@44^@52) doEvaluateWithModelLegacy:options:request:qos:completionEvent:error:
+- (B44@0:8@16@24I32^@36) compileModel:options:qos:error:
+- (B52@0:8@16I24@28@36@44) transferFileToHostWithPath:withChunkSize:withUUID:withModelInputPath:overWriteFileNameWith:
+- (I16@0:8) connect
+- (Q16@0:8) getValidateNetworkVersion
+- (@16@0:8) init
+- (^{__IOSurface=}40@0:8@16^Q24^I32) copyDictionaryToIOSurface:copiedDataSize:createdIOSID:
+- (v24@0:8^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}16) releaseIOSurfaces:
+- (B16@0:8) beginRealTimeTask
+- (B16@0:8) endRealTimeTask
+- (^{__IOSurface=}40@0:8@16Q24^I32) copyToIOSurface:length:ioSID:
+- (@24@0:8@16) parallelDecompressedData:
+- (B44@0:8@16@24I32^@36) loadModel:options:qos:error:
+- (@24@0:8^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}16) updatePerformanceStats:
+- (@24@0:8@16) doJsonParsingMatchWeightName:
+- (v32@0:8i16I20^{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}24) checkKernReturnValue:selector:outParams:
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) purgeCompiledModelMatchingHash:
+- (v48@0:8@16@24^{__CFDictionary=}32^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}40) copyModelOptionFiles:options:dictionary:vmData:
+- (B24@0:8@16) echo:
+- (I16@0:8) numANEs
+- ({BuildVersionInfo=IIQ[32C]CQQ[15Q]}16@0:8) exchangeBuildVersionInfo
+- (^{__CFDictionary=}36@0:8I16^{__CFDictionary=}20^@28) callIOUserClientWithDictionary:inDictionary:error:
+- (B36@0:8I16^{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}20^{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}28) callIOUserClient:inParams:outParams:
+- (Q16@0:8) negotiatedCapabilityMask
+- (B16@0:8) isInternalBuild
+- (v24@0:8^{__CFDictionary=}16) printDictionary:
+- (B48@0:8@16^{__CFArray=}24@32@40) copyFilesInDirectoryToIOSurfaces:ioSurfaceRefs:ioSurfaceSizes:fileNames:
+- (B16@0:8) validateEnvironmentForPrecompiledBinarySupport
+- (q16@0:8) aneBoardtype
+- (v16@0:8) dealloc
+- (B24@0:8@16) compiledModelExistsMatchingHash:
+- (@16@0:8) initWithSingletonAccess
+- (B52@0:8@16@24@32I40^@44) loadModelNewInstanceLegacy:options:modelInstParams:qos:error:
+- (v32@0:8^{__CFDictionary=}16^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}24) copyErrorValue:vmData:
+- (I16@0:8) numANECores
+- (B32@0:8^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}16^@24) updateError:error:
+- (v24@0:8^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}16) copyErrorValue:
+- (B40@0:8@16^{__CFDictionary=}24^{__CFArray=}32) copyAllModelFiles:dictionary:ioSurfaceRefs:
+- (v40@0:8@16@24^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}32) copyModel:options:vmData:
+- (v24@0:8@16) purgeCompiledModel:
+- (B56@0:8@16@24@32@40^@48) sessionHintWithModel:hint:options:report:error:
+- (@16@0:8) aneArchitectureTypeStr
+- (v16@0:8) sendGuestBuildVersion
+- ({DeviceExtendedInfo={DeviceInfo=IqqB}BII[32c]}16@0:8) getDeviceInfo
+- (@24@0:8^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}16) getModelAttribute:
+- (@16@0:8) queue
+- (v40@0:8@16^{__CFDictionary=}24^{VMData=^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}^{__IOSurface}[32^{__IOSurface}][32^{__IOSurface}]{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}^{__IOSurface}^{__IOSurface}}32) copyOptions:dictionary:vmData:
+// Class methods (22)
++ (@16@0:8) new
++ (@40@0:8^{__IOSurface=}16#24Q32) getObjectFromIOSurface:classType:length:
++ (v24@0:8^{__CFArray=}16) freeModelFileIOSurfaces:
++ (v24@0:8^{__IOSurface=}16) printIOSurfaceDataInBytes:
++ (B24@0:8^{__CFDictionary=}16) setCodeSigningIdentity:
++ (B48@0:8^{__IOSurface=}16Q24q32^@40) updateError:errorLength:errorCode:error:
++ (@56@0:8^{__IOSurface=}16Q24^{__IOSurface=}32Q40Q48) updatePerformanceStats:performanceStatsLength:perfStatsRawIOSurfaceRef:performanceStatsRawLength:hwExecutionTime:
++ (@32@0:8^{__CFDictionary=}16^{__CFString=}24) dictionaryGetNSStringForKey:key:
++ (@16@0:8) getCodeSigningIdentity
++ (q32@0:8^{__CFDictionary=}16^{__CFString=}24) dictionaryGetInt64ForKey:key:
++ (v32@0:8^{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}16^{__CFDictionary=}24) copyDictionaryDataToStruct:dictionary:
++ (@32@0:8^{__IOSurface=}16Q24) getDictionaryWithJSONEncodingFromIOSurface:withArchivedDataSize:
++ (B48@0:8@16@24^B32Q40) shouldUsePrecompiledPath:options:shouldUseChunking:chunkingThreshold:
++ (Q32@0:8^{__CFDictionary=}16^{__CFString=}24) dictionaryGetUInt64ForKey:key:
++ (B40@0:8^{__IOSurface=}16Q24^@32) updateError:errorLength:error:
++ (^{__CFDictionary=}32@0:8^{__IOSurface=}16Q24) getCFDictionaryFromIOSurface:dataLength:
++ (v24@0:8^{VirtANEModel=IqIIIIQQQQ[32I][32Q][32I][32Q]QQQcCIQIIIQIIQIQ[64I][64I][64I][64I]IQQ[64I][64I]IIIIIIQqIIQIQIQIQIQIQIQ}16) printStruct:
++ (^{__IOSurface=}32@0:8Q16^I24) createIOSurface:ioSID:
++ (c32@0:8^{__CFDictionary=}16^{__CFString=}24) dictionaryGetInt8ForKey:key:
++ (@16@0:8) sharedConnection
++ (^{__IOSurface=}32@0:8@16^Q24) copyLLIRBundleToIOSurface:writtenDataSize:
++ (I32@0:8^{__CFDictionary=}16^{__CFString=}24) dictionaryGetUInt32ForKey:key:
+// Properties (2)
+@property connect; // TI,R,N,V_connect
+@property queue; // T@"NSObject<OS_dispatch_queue>",R,N,V_queue
+@end
+
+@interface _ANEPerformanceStats : NSObject
+// Instance methods (12)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (Q16@0:8) hwExecutionTime
+- (@16@0:8) perfCounterData
+- (v24@0:8Q16) emitPerfcounterSignpostsWithModelStringID:
+- (@40@0:8Q16@24@32) initWithHardwareExecution:perfCounterData:ANEStatsRawData:
+- (@32@0:8@16Q24) initWithReconstructedData:hardwareExecutionNS:
+- (@32@0:8^^v16^I24) initWithRequestPerformanceBuffer:statsBufferSize:
+- (@16@0:8) pStatsRawData
+- (@16@0:8) performanceCounters
+- (@20@0:8i16) stringForPerfCounter:
+// Class methods (5)
++ (@16@0:8) new
++ (I20@0:8I16) driverMaskForANEFMask:
++ (@24@0:8Q16) statsWithHardwareExecutionNS:
++ (@40@0:8@16Q24@32) statsWithReconstructed:hardwareExecutionNS:aneStatsRawData:
++ (@32@0:8^^v16^I24) statsWithRequestPerformanceBuffer:statsBufferSize:
+// Properties (3)
+@property perfCounterData; // T@"NSData",R,N,V_perfCounterData
+@property hwExecutionTime; // TQ,R,N,V_hwExecutionTime
+@property pStatsRawData; // T@"NSData",R,N,V_pStatsRawData
+@end
+
+@interface _ANESharedSignalEvent : NSObject
+// Instance methods (14)
+- (q16@0:8) eventType
+- (@16@0:8) sharedEvent
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v24@0:8Q16) setValue:
+- (v24@0:8@16) encodeWithCoder:
+- (Q16@0:8) value
+- (Q16@0:8) agentMask
+- (@52@0:8Q16I24q28@36Q44) initWithValue:symbolIndex:eventType:sharedEvent:agentMask:
+- (v24@0:8Q16) setAgentMask:
+- (I16@0:8) symbolIndex
+- (@16@0:8) waitEvent
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@44@0:8Q16I24q28@36) signalEventWithValue:symbolIndex:eventType:sharedEvent:
+// Properties (5)
+@property sharedEvent; // T@"IOSurfaceSharedEvent",R,N,V_sharedEvent
+@property value; // TQ,N,V_value
+@property symbolIndex; // TI,R,N,V_symbolIndex
+@property agentMask; // TQ,N,V_agentMask
+@property eventType; // Tq,R,N,V_eventType
+// Protocols (1)
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANESharedEvents : NSObject
+// Instance methods (8)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@32@0:8@16@24) initWithSignalEvents:waitEvents:
+- (v24@0:8@16) setSignalEvents:
+- (v24@0:8@16) setWaitEvents:
+- (@16@0:8) signalEvents
+- (@16@0:8) waitEvents
+// Class methods (2)
++ (@16@0:8) new
++ (@32@0:8@16@24) sharedEventsWithSignalEvents:waitEvents:
+// Properties (2)
+@property signalEvents; // T@"NSArray",&,N,V_signalEvents
+@property waitEvents; // T@"NSArray",&,N,V_waitEvents
+@end
+
+@interface _ANEDaemonConnection : NSObject
+// Instance methods (19)
+- (@16@0:8) daemonConnection
+- (B16@0:8) restricted
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (v32@0:8@16@?24) echo:withReply:
+- (v24@0:8@?16) beginRealTimeTaskWithReply:
+- (v52@0:8@16@24@32I40@?44) compileModel:sandboxExtension:options:qos:withReply:
+- (v32@0:8@16@?24) compiledModelExistsFor:withReply:
+- (v32@0:8@16@?24) compiledModelExistsMatchingHash:withReply:
+- (v24@0:8@?16) endRealTimeTaskWithReply:
+- (@28@0:8@16B24) initWithMachServiceName:restricted:
+- (v52@0:8@16@24@32I40@?44) loadModel:sandboxExtension:options:qos:withReply:
+- (v52@0:8@16@24@32I40@?44) loadModelNewInstance:options:modelInstParams:qos:withReply:
+- (v52@0:8@16@24@32I40@?44) prepareChainingWithModel:options:chainingReq:qos:withReply:
+- (v32@0:8@16@?24) purgeCompiledModel:withReply:
+- (v32@0:8@16@?24) purgeCompiledModelMatchingHash:withReply:
+- (v32@0:8@16@24) reportTelemetryToPPS:playload:
+- (v44@0:8@16@24I32@?36) unloadModel:options:qos:withReply:
+// Class methods (3)
++ (@16@0:8) daemonConnection
++ (@16@0:8) daemonConnectionRestricted
++ (@16@0:8) userDaemonConnection
+// Properties (2)
+@property daemonConnection; // T@"NSXPCConnection",R,N,V_daemonConnection
+@property restricted; // TB,R,N,V_restricted
+// Protocols (1)
+// <protocol> _ANEDaemonProtocol
+@end
+
+@interface _ANEInMemoryModel : NSObject
+// Instance methods (41)
+- (@16@0:8) modelURL
+- (v24@0:8@16) setModelURL:
+- (v24@0:8@16) setDescriptor:
+- (v24@0:8@16) setModel:
+- (@16@0:8) descriptor
+- (@16@0:8) init
+- (Q16@0:8) state
+- (@16@0:8) model
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (@16@0:8) program
+- (@16@0:8) sharedConnection
+- (v24@0:8Q16) setState:
+- (c16@0:8) queueDepth
+- (v20@0:8c16) setQueueDepth:
+- (v24@0:8@16) setProgram:
+- (@16@0:8) modelAttributes
+- (B44@0:8I16@20@28^@36) evaluateWithQoS:options:request:error:
+- (B36@0:8I16@20^@28) loadWithQoS:options:error:
+- (B28@0:8I16^@20) unloadWithQoS:error:
+- (@16@0:8) hexStringIdentifier
+- (Q16@0:8) intermediateBufferHandle
+- (Q16@0:8) programHandle
+- (v16@0:8) purgeCompiledModel
+- (B36@0:8I16@20^@28) compileWithQoS:options:error:
+- (B16@0:8) compiledModelExists
+- (@16@0:8) compilerOptionsFileName
+- (@28@0:8@16B24) compilerOptionsWithOptions:isCompiledModelCached:
+- (@24@0:8@16) initWithDesctiptor:
+- (B16@0:8) isMILModel
+- (@16@0:8) localModelPath
+- (B36@0:8@16B24^@28) mapIOSurfacesWithRequest:cacheInference:error:
+- (I16@0:8) perfStatsMask
+- (@16@0:8) saveModelFiles
+- (v24@0:8@16) setCompilerOptionsFileName:
+- (v24@0:8Q16) setIntermediateBufferHandle:
+- (v24@0:8@16) setModelAttributes:
+- (v20@0:8I16) setPerfStatsMask:
+- (v24@0:8Q16) setProgramHandle:
+- (Q16@0:8) string_id
+- (v24@0:8@16) unmapIOSurfacesWithRequest:
+// Class methods (3)
++ (@16@0:8) new
++ (v16@0:8) initialize
++ (@24@0:8@16) inMemoryModelWithDescriptor:
+// Properties (15)
+@property sharedConnection; // T@"_ANEClient",R,N,V_sharedConnection
+@property modelAttributes; // T@"NSDictionary",&,N,V_modelAttributes
+@property modelURL; // T@"NSURL",&,N,V_modelURL
+@property isMILModel; // TB,R,N,V_isMILModel
+@property compilerOptionsFileName; // T@"NSString",C,N,V_compilerOptionsFileName
+@property model; // T@"_ANEModel",&,N,V_model
+@property string_id; // TQ,R,N,V_string_id
+@property programHandle; // TQ,N,V_programHandle
+@property queueDepth; // Tc,N,V_queueDepth
+@property intermediateBufferHandle; // TQ,N,V_intermediateBufferHandle
+@property program; // T@"_ANEProgramForEvaluation",&,N,V_program
+@property perfStatsMask; // TI,N,V_perfStatsMask
+@property state; // TQ,N,V_state
+@property descriptor; // T@"_ANEInMemoryModelDescriptor",&,N,V_descriptor
+@property hexStringIdentifier; // T@"NSString",R,C,N,V_hexStringIdentifier
+@end
+
+@interface _ANEProgramIOSurfacesMapper : NSObject
+// Instance methods (11)
+- (@16@0:8) controller
+- (B44@0:8@16@24B32^@36) mapIOSurfacesWithModel:request:cacheInference:error:
+- (@24@0:8@16) initWithController:
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (Q16@0:8) programHandle
+- (@16@0:8) deviceController
+- (v32@0:8^{ANEMemoryMappingParamsStruct=[128{ANEBufferStruct=^{__IOSurface}IiiI}]QIIQ}16@24) prepareANEMemoryMappingParams:request:
+- (B40@0:8@16@24^@32) unmapIOSurfacesWithModel:request:error:
+- (B32@0:8@16@24) validateRequest:model:
+// Class methods (4)
++ (@16@0:8) new
++ (v16@0:8) initialize
++ (@24@0:8@16) mapperWithController:
++ (@24@0:8Q16) mapperWithProgramHandle:
+// Properties (3)
+@property controller; // T@"_ANEDeviceController",R,N,V_controller
+@property programHandle; // TQ,R,N,V_programHandle
+@property deviceController; // T@"_ANEDeviceController",R,N,V_deviceController
+@end
+
+@interface _ANEStrings : NSObject
+// Class methods (86)
++ (@16@0:8) machServiceName
++ (@16@0:8) errorDomainGeneric
++ (@16@0:8) modelBinaryName
++ (@16@0:8) pps_internalDir
++ (@16@0:8) adapterWeightsAccessEntitlement
++ (@16@0:8) adapterWeightsAccessEntitlementBypassBootArg
++ (@16@0:8) aggressivePowerSavingEntitlement
++ (@16@0:8) binExtension
++ (@16@0:8) buildSpecificModelDataVaultDirectory
++ (@16@0:8) buildSpecificUserModelDataVaultDirectory
++ (@16@0:8) cloneDirectory
++ (@16@0:8) compilerServiceAccessEntitlement
++ (@16@0:8) coreAnalyticsANEUsageDefaultReportedClient
++ (@16@0:8) coreAnalyticsANEUsageKeyGroup
++ (@16@0:8) dataVaultStorageClass
++ (@16@0:8) defaultANECIRFileName
++ (@16@0:8) defaultANECIROptionsFileName
++ (@16@0:8) defaultCompilerOptionsFilename
++ (@16@0:8) defaultLLIRBundleName
++ (@16@0:8) defaultMILFileName
++ (@16@0:8) defaultMLIRFileName
++ (@16@0:8) defaultWeightFileName
++ (@16@0:8) errorDomainCompiler
++ (@16@0:8) errorDomainEspresso
++ (@16@0:8) errorDomainVirtIO
++ (@16@0:8) hwxExtension
++ (@16@0:8) inMemoryModelCacheName
++ (@16@0:8) internalLibraryPath
++ (@16@0:8) launchIOKitEvent
++ (@16@0:8) launchUserIOKitEvent
++ (@16@0:8) llirBundleExtension
++ (@16@0:8) machServiceNamePrivate
++ (@16@0:8) memoryUnwireAccessEntitlement
++ (@16@0:8) modelAssetsCacheName
++ (@16@0:8) modelCacheRetainName
++ (@16@0:8) modelDataVaultDirectory
++ (@16@0:8) modelPurgeInAllPartitionsEntitlement
++ (@16@0:8) modelSourceStoreName
++ (@16@0:8) noSandboxExtension
++ (@16@0:8) ppsCategoryForANE
++ (@16@0:8) ppsSubsystemForANE
++ (@16@0:8) pps_applicationDir
++ (@16@0:8) pps_catalogDir
++ (@16@0:8) pps_defaultSystemPathDir
++ (@16@0:8) pps_defaultUserPathPrefix
++ (@16@0:8) pps_frameworkDir
++ (@16@0:8) pps_privateFrameworkDir
++ (@16@0:8) pps_tmpDir
++ (@16@0:8) pps_varDir
++ (@16@0:8) processModelShareAccessEntitlement
++ (@16@0:8) restrictedAccessEntitlement
++ (@16@0:8) secondaryANECompilerServiceAccessEntitlement
++ (@16@0:8) storageMaintainerAccessEntitlement
++ (@16@0:8) systemLibraryPath
++ (@16@0:8) systemModelsCacheDirectory
++ (@16@0:8) tempDirectory
++ (@16@0:8) testing_ThreeSixtyModelName
++ (@16@0:8) testing_cacheDirectory
++ (@24@0:8@16) testing_cacheDirectoryWithSuffix:
++ (@32@0:8@16@24) testing_cacheDirectoryWithSuffix:buildVersion:
++ (@24@0:8@16) testing_cloneDirectory:
++ (@16@0:8) testing_dataVaultStorageClass
++ (@16@0:8) testing_defaultMLIRModelName
++ (@16@0:8) testing_encryptedModelNames
++ (@16@0:8) testing_external_modelPath
++ (@16@0:8) testing_external_precompiledModelPath
++ (@16@0:8) testing_inputDirectory
++ (@16@0:8) testing_modelDirectory
++ (@24@0:8@16) testing_modelDirectory:
++ (@16@0:8) testing_modelNames
++ (@24@0:8@16) testing_tempDirectory:
++ (@16@0:8) testing_userCacheDirectory
++ (@24@0:8@16) testing_userCacheDirectoryWithSuffix:
++ (@32@0:8@16@24) testing_userCacheDirectoryWithSuffix:buildVersion:
++ (@24@0:8@16) testing_userCloneDirectory:
++ (@24@0:8@16) testing_userTempDirectory:
++ (@16@0:8) testing_zeroModelName
++ (B32@0:8@16^@24) trimmedModelPath:trimmedPath:
++ (@16@0:8) userCloneDirectory
++ (@16@0:8) userMachServiceName
++ (@16@0:8) userModelDataVaultDirectory
++ (@16@0:8) userTempDirectory
++ (@16@0:8) vm_allowPrecompiledBinaryBootArg
++ (@16@0:8) vm_debugDumpBootArg
++ (@16@0:8) vm_forceValidationOnGuestBootArg
++ (@16@0:8) vm_tmpBaseDirectory
+@end
+
+@interface _ANEIOSurfaceOutputSets : NSObject
+// Instance methods (9)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v16@0:8) dealloc
+- (v24@0:8@16) encodeWithCoder:
+- (@32@0:8^{__IOSurface=}16@24) initWithstatsSurRef:outputBuffer:
+- (@16@0:8) outputBuffer
+- (^{__IOSurface=}16@0:8) statsSurRef
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@32@0:8^{__IOSurface=}16@24) objectWithstatsSurRef:outputBuffer:
+// Properties (2)
+@property statsSurRef; // T^{__IOSurface=},R,N,V_statsSurRef
+@property outputBuffer; // T@"NSArray",R,N,V_outputBuffer
+// Protocols (1)
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEQoSMapper : NSObject
+// Class methods (12)
++ (I16@0:8) aneUserInteractiveTaskQoS
++ (I16@0:8) aneBackgroundTaskQoS
++ (I16@0:8) aneDefaultTaskQoS
++ (I16@0:8) aneRealTimeTaskQoS
++ (I16@0:8) aneUserInitiatedTaskQoS
++ (I16@0:8) aneUtilityTaskQoS
++ (@24@0:8@16) dispatchQueueArrayByMappingPrioritiesWithTag:
++ (i20@0:8I16) programPriorityForQoS:
++ (I20@0:8i16) qosForProgramPriority:
++ (Q20@0:8I16) queueIndexForQoS:
++ (i16@0:8) realTimeProgramPriority
++ (Q16@0:8) realTimeQueueIndex
+@end
+
+@interface _ANELog : NSObject
+// Class methods (7)
++ (@16@0:8) daemon
++ (@16@0:8) compiler
++ (@16@0:8) tool
++ (@16@0:8) framework
++ (@16@0:8) tests
++ (@16@0:8) common
++ (@16@0:8) maintenance
+@end
+
+@interface _ANEChainingRequest : NSObject
+// Instance methods (15)
+- (B16@0:8) validate
+- (@16@0:8) description
+- (@16@0:8) memoryPoolId
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) procedureIndex
+- (@16@0:8) fwEnqueueDelay
+- (@88@0:8@16@24@32@40@48@56@64@72@80) initWithInputs:outputs:lbInputSymbolId:lbOutputSymbolId:procedureIndex:signalEvents:transactionHandle:fwEnqueueDelay:memoryPoolId:
+- (@16@0:8) inputBuffer
+- (@16@0:8) loopbackInputSymbolIndex
+- (@16@0:8) loopbackOutputSymbolIndex
+- (@16@0:8) outputSets
+- (@16@0:8) signalEvents
+- (@16@0:8) transactionHandle
+// Class methods (2)
++ (B16@0:8) supportsSecureCoding
++ (@88@0:8@16@24@32@40@48@56@64@72@80) chainingRequestWithInputs:outputSets:lbInputSymbolId:lbOutputSymbolId:procedureIndex:signalEvents:transactionHandle:fwEnqueueDelay:memoryPoolId:
+// Properties (9)
+@property inputBuffer; // T@"NSArray",R,N,V_inputBuffer
+@property outputSets; // T@"NSArray",R,N,V_outputSets
+@property loopbackInputSymbolIndex; // T@"NSArray",R,N,V_loopbackInputSymbolIndex
+@property loopbackOutputSymbolIndex; // T@"NSArray",R,N,V_loopbackOutputSymbolIndex
+@property signalEvents; // T@"NSArray",R,N,V_signalEvents
+@property transactionHandle; // T@"NSNumber",R,N,V_transactionHandle
+@property procedureIndex; // T@"NSNumber",R,N,V_procedureIndex
+@property fwEnqueueDelay; // T@"NSNumber",R,N,V_fwEnqueueDelay
+@property memoryPoolId; // T@"NSNumber",R,N,V_memoryPoolId
+// Protocols (1)
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANERequest : NSObject
+// Instance methods (21)
+- (v24@0:8@?16) setCompletionHandler:
+- (B16@0:8) validate
+- (@16@0:8) description
+- (v16@0:8) .cxx_destruct
+- (@?16@0:8) completionHandler
+- (@16@0:8) weightsBuffer
+- (@16@0:8) procedureIndex
+- (@16@0:8) perfStats
+- (@16@0:8) perfStatsArray
+- (v24@0:8@16) setSharedEvents:
+- (@16@0:8) sharedEvents
+- (@16@0:8) inputIndexArray
+- (Q16@0:8) ioSurfacesCount
+- (@88@0:8@16@24@32@40@48@56@64@72@80) initWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:transactionHandle:
+- (@24@0:8^v16) initWithVirtualModel:
+- (@16@0:8) inputArray
+- (@16@0:8) outputArray
+- (@16@0:8) outputIndexArray
+- (v24@0:8@16) setPerfStats:
+- (v24@0:8@16) setTransactionHandle:
+- (@16@0:8) transactionHandle
+// Class methods (6)
++ (@56@0:8@16@24@32@40@48) requestWithInputs:inputIndices:outputs:outputIndices:procedureIndex:
++ (@64@0:8@16@24@32@40@48@56) requestWithInputs:inputIndices:outputs:outputIndices:perfStats:procedureIndex:
++ (@72@0:8@16@24@32@40@48@56@64) requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:
++ (@80@0:8@16@24@32@40@48@56@64@72) requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:
++ (@88@0:8@16@24@32@40@48@56@64@72@80) requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:transactionHandle:
++ (@64@0:8@16@24@32@40@48@56) requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:procedureIndex:
+// Properties (11)
+@property perfStats; // T@"_ANEPerformanceStats",&,N,V_perfStats
+@property transactionHandle; // T@"NSNumber",C,N,V_transactionHandle
+@property inputArray; // T@"NSArray",R,N,V_inputArray
+@property inputIndexArray; // T@"NSArray",R,N,V_inputIndexArray
+@property outputArray; // T@"NSArray",R,N,V_outputArray
+@property outputIndexArray; // T@"NSArray",R,N,V_outputIndexArray
+@property weightsBuffer; // T@"_ANEIOSurfaceObject",R,N,V_weightsBuffer
+@property sharedEvents; // T@"_ANESharedEvents",&,N,V_sharedEvents
+@property procedureIndex; // T@"NSNumber",R,C,N,V_procedureIndex
+@property perfStatsArray; // T@"NSArray",R,N,V_perfStatsArray
+@property completionHandler; // T@?,C,V_completionHandler
+@end
+
+@interface _ANEHashEncoding : NSObject
+// Class methods (7)
++ (@24@0:8@16) hexStringForData:
++ (@32@0:8*16Q24) convertToHexString:length:
++ (v32@0:8@16*24) copySHA256For:toBuffer:
++ (I28@0:8@16I24) hashForString:seed:
++ (@32@0:8*16Q24) hexStringForBytes:length:
++ (@24@0:8@16) hexStringForDataArray:
++ (@24@0:8@16) hexStringForString:
+@end
+
+@interface _ANEModel : NSObject
+// Instance methods (52)
+- (@16@0:8) modelURL
+- (@16@0:8) UUID
+- (@16@0:8) key
+- (@16@0:8) description
+- (@16@0:8) init
+- (Q16@0:8) state
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (v16@0:8) dealloc
+- (@16@0:8) program
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (B24@0:8@16) isEqual:
+- (Q16@0:8) hash
+- (@16@0:8) shallowCopy
+- (@16@0:8) sourceURL
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) mapper
+- (v24@0:8Q16) setState:
+- (@16@0:8) getUUID
+- (c16@0:8) queueDepth
+- (v20@0:8c16) setQueueDepth:
+- (v24@0:8@16) setProgram:
+- ({os_unfair_lock_s=I}16@0:8) l
+- (@16@0:8) modelAttributes
+- (v20@0:8{os_unfair_lock_s=I}16) setL:
+- (@16@0:8) getCacheURLIdentifier
+- (Q16@0:8) intermediateBufferHandle
+- (Q16@0:8) programHandle
+- (B24@0:8@16) isEqualToModel:
+- (@20@0:8I16) procedureInfoForProcedureIndex:
+- (@16@0:8) cacheURLIdentifier
+- (q16@0:8) identifierSource
+- (@60@0:8@16@24q32@40@48B56) initWithModelAtURL:key:identifierSource:cacheURLIdentifier:modelAttributes:standardizeURL:
+- (@88@0:8@16@24@32@40q48@56@64B72Q76B84) initWithModelAtURL:sourceURL:UUID:key:identifierSource:cacheURLIdentifier:modelAttributes:standardizeURL:string_id:generateNewStringId:
+- (@96@0:8@16@24@32@40q48@56@64B72Q76B84@88) initWithModelAtURL:sourceURL:UUID:key:identifierSource:cacheURLIdentifier:modelAttributes:standardizeURL:string_id:generateNewStringId:mpsConstants:
+- (@24@0:8@16) initWithModelIdentifier:
+- (@20@0:8I16) inputSymbolIndicesForProcedureIndex:
+- (@16@0:8) mpsConstants
+- (@20@0:8I16) outputSymbolIndicesForProcedureIndex:
+- (I16@0:8) perfStatsMask
+- (v16@0:8) resetOnUnload
+- (v24@0:8@16) setCacheURLIdentifier:
+- (v24@0:8Q16) setIntermediateBufferHandle:
+- (v24@0:8@16) setMapper:
+- (v24@0:8@16) setModelAttributes:
+- (v20@0:8I16) setPerfStatsMask:
+- (v24@0:8Q16) setProgramHandle:
+- (v24@0:8Q16) setString_id:
+- (Q16@0:8) string_id
+- (@28@0:8I16@20) symbolIndicesForProcedureIndex:indexArrayKey:
+- (v32@0:8@16Q24) updateModelAttributes:state:
+- (v52@0:8@16Q24Q32Q40c48) updateModelAttributes:state:programHandle:intermediateBufferHandle:queueDepth:
+// Class methods (12)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@32@0:8@16@24) modelAtURL:key:
++ (@48@0:8@16@24@32@40) modelAtURLWithSourceURL:sourceURL:key:cacheURLIdentifier:
++ (@24@0:8@16) modelWithCacheURLIdentifier:
++ (@40@0:8@16@24@32) modelAtURL:key:modelAttributes:
++ (@24@0:8@16) correctFileURLFormat:
++ (@40@0:8@16@24@32) modelAtURL:key:mpsConstants:
++ (@40@0:8@16@24@32) modelAtURLWithCacheURLIdentifier:key:cacheURLIdentifier:
++ (@56@0:8@16@24@32q40@48) modelAtURLWithSourceURL:sourceURL:key:identifierSource:cacheURLIdentifier:
++ (@64@0:8@16@24@32q40@48@56) modelAtURLWithSourceURL:sourceURL:key:identifierSource:cacheURLIdentifier:UUID:
++ (@32@0:8@16@24) modelWithCacheURLIdentifier:UUID:
+// Properties (17)
+@property modelAttributes; // T@"NSDictionary",&,N,V_modelAttributes
+@property programHandle; // TQ,N,V_programHandle
+@property queueDepth; // Tc,N,V_queueDepth
+@property intermediateBufferHandle; // TQ,N,V_intermediateBufferHandle
+@property l; // T{os_unfair_lock_s=I},N,V_l
+@property program; // T@"_ANEProgramForEvaluation",&,N,V_program
+@property perfStatsMask; // TI,N,V_perfStatsMask
+@property state; // TQ,N,V_state
+@property mapper; // T@"_ANEProgramIOSurfacesMapper",&,N,V_mapper
+@property string_id; // TQ,N,V_string_id
+@property cacheURLIdentifier; // T@"NSString",C,N,V_cacheURLIdentifier
+@property sourceURL; // T@"NSURL",R,N,V_sourceURL
+@property modelURL; // T@"NSURL",R,N,V_modelURL
+@property key; // T@"NSString",R,C,N,V_key
+@property UUID; // T@"NSUUID",R,N,V_UUID
+@property identifierSource; // Tq,R,N,V_identifierSource
+@property mpsConstants; // T@"NSDictionary",R,N,V_mpsConstants
+// Protocols (2)
+// <protocol> NSCopying
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEOutputSetEnqueue : NSObject
+// Instance methods (7)
+- (@16@0:8) init
+- (I16@0:8) procedureIndex
+- (@40@0:8I16I20Q24B32B36) initOutputSetWithProcedureIndex:setIndex:signalValue:signalNotRequired:isOpenLoop:
+- (B16@0:8) isOpenLoop
+- (I16@0:8) setIndex
+- (B16@0:8) signalNotRequired
+- (Q16@0:8) signalValue
+// Class methods (2)
++ (@16@0:8) new
++ (@40@0:8I16I20Q24B32B36) outputSetWithProcedureIndex:setIndex:signalValue:signalNotRequired:isOpenLoop:
+// Properties (5)
+@property procedureIndex; // TI,R,N,V_procedureIndex
+@property setIndex; // TI,R,N,V_setIndex
+@property signalValue; // TQ,R,N,V_signalValue
+@property signalNotRequired; // TB,R,N,V_signalNotRequired
+@property isOpenLoop; // TB,R,N,V_isOpenLoop
+@end
+
+@interface _ANEPerformanceStatsIOSurface : NSObject
+// Instance methods (6)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) stats
+- (@32@0:8@16q24) initWithIOSurface:statType:
+- (q16@0:8) statType
+// Class methods (2)
++ (@16@0:8) new
++ (@32@0:8@16q24) objectWithIOSurface:statType:
+// Properties (2)
+@property statType; // Tq,R,N,V_statType
+@property stats; // T@"_ANEIOSurfaceObject",R,N,V_stats
+@end
+
+@interface _ANEModelInstanceParameters : NSObject
+// Instance methods (9)
+- (@16@0:8) description
+- (@16@0:8) instanceName
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (v24@0:8@16) encodeWithCoder:
+- (@32@0:8@16@24) initWithProcedureData:procedureArray:
+- (@16@0:8) procedureArray
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@32@0:8@16@24) withProcedureData:procedureArray:
+// Properties (2)
+@property instanceName; // T@"NSString",R,C,N,V_instanceName
+@property procedureArray; // T@"NSArray",R,N,V_procedureArray
+// Protocols (2)
+// <protocol> NSCopying
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEWeight : NSObject
+// Instance methods (15)
+- (v24@0:8@16) setSandboxExtension:
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (@16@0:8) sandboxExtension
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) SHACode
+- (@32@0:8@16@24) initWithWeightSymbolAndURL:weightURL:
+- (@48@0:8@16@24@32@40) initWithWeightSymbolAndURLSHA:weightURL:SHACode:sandboxExtension:
+- (v24@0:8@16) setWeightURL:
+- (v24@0:8@16) updateWeightURL:
+- (@16@0:8) weightSymbol
+- (@16@0:8) weightURL
+// Class methods (4)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@32@0:8@16@24) weightWithSymbolAndURL:weightURL:
++ (@40@0:8@16@24@32) weightWithSymbolAndURLSHA:weightURL:SHACode:
+// Properties (4)
+@property weightURL; // T@"NSURL",C,N,V_weightURL
+@property weightSymbol; // T@"NSString",R,C,N,V_weightSymbol
+@property SHACode; // T@"NSData",R,C,N,V_SHACode
+@property sandboxExtension; // T@"NSString",C,N,V_sandboxExtension
+// Protocols (2)
+// <protocol> NSCopying
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEProcedureData : NSObject
+// Instance methods (9)
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^{_NSZone=}16) copyWithZone:
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) procedureSymbol
+- (@32@0:8@16@24) initWithProcedure:weightArray:
+- (@16@0:8) weightArray
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@32@0:8@16@24) procedureDataWithSymbol:weightArray:
+// Properties (2)
+@property procedureSymbol; // T@"NSString",R,C,N,V_procedureSymbol
+@property weightArray; // T@"NSArray",R,N,V_weightArray
+// Protocols (2)
+// <protocol> NSCopying
+// <protocol> NSSecureCoding
+@end
+
+@interface _ANEProgramForEvaluation : NSObject
+// Instance methods (19)
+- (@16@0:8) controller
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (v16@0:8) dealloc
+- (c16@0:8) queueDepth
+- (Q16@0:8) intermediateBufferHandle
+- (Q16@0:8) programHandle
+- (q16@0:8) currentAsyncRequestsInFlight
+- (@36@0:8@16Q24c32) initWithController:intermediateBufferHandle:queueDepth:
+- (B48@0:8@16@24@32^@40) processInputBuffers:model:options:error:
+- (B48@0:8@16@24@32^@40) processOutputSet:model:options:error:
+- (B76@0:8@16@24I32Q36Q44@52^I60^@68) processRequest:model:qos:qIndex:modelStringID:options:returnValue:error:
+- (B48@0:8@16@24@32^@40) processSessionHint:options:report:error:
+- (@40@0:8^{ANENotificationMessageStruct=ii^v[4^v][4I]}16@24@32) programInferenceOtherErrorForMessage:model:methodName:
+- (@16@0:8) requestsInFlight
+- (v24@0:8q16) setCurrentAsyncRequestsInFlight:
+- (v24@0:8Q16) setIntermediateBufferHandle:
+- (v24@0:8Q16) setProgramHandle:
+// Class methods (3)
++ (@16@0:8) new
++ (@36@0:8@16Q24c32) programWithController:intermediateBufferHandle:queueDepth:
++ (@36@0:8Q16Q24c32) programWithHandle:intermediateBufferHandle:queueDepth:
+// Properties (6)
+@property controller; // T@"_ANEDeviceController",R,N,V_controller
+@property programHandle; // TQ,N,V_programHandle
+@property intermediateBufferHandle; // TQ,N,V_intermediateBufferHandle
+@property queueDepth; // Tc,R,N,V_queueDepth
+@property requestsInFlight; // T@"NSObject<OS_dispatch_semaphore>",R,N,V_requestsInFlight
+@property currentAsyncRequestsInFlight; // Tq,V_currentAsyncRequestsInFlight
+@end
+
+@interface _ANEDataReporter : NSObject
+// Class methods (5)
++ (v32@0:8q16@24) addValue:forScalarKey:
++ (@24@0:8@16) analyticsKey:
++ (@32@0:8@16@24) reportClient:modelName:
++ (v24@0:8I16I20) reportErrorMsg:status:
++ (v32@0:8@16@24) reportTelemetryToPPS:playload:
+@end
+
+@interface _ANEDeviceInfo : NSObject
+// Class methods (17)
++ (@16@0:8) bootArgs
++ (B16@0:8) hasANE
++ (@16@0:8) buildVersion
++ (@16@0:8) productName
++ (@16@0:8) aneArchitectureType
++ (@16@0:8) aneSubType
++ (B16@0:8) isExcessivePowerDrainWhenIdle
++ (@16@0:8) aneSubTypeProductVariant
++ (@16@0:8) aneSubTypeVariant
++ (B16@0:8) precompiledModelChecksDisabled
++ (B16@0:8) isVirtualMachine
++ (I16@0:8) numANEs
++ (B16@0:8) isInternalBuild
++ (B24@0:8@16) isBoolBootArgSetTrue:
++ (I16@0:8) numANECores
++ (B24@0:8@16) isBootArgPresent:
++ (q16@0:8) aneBoardType
+@end
+
+@interface _ANEModelToken : NSObject
+// Instance methods (8)
+- (@16@0:8) modelIdentifier
+- (i16@0:8) processIdentifier
+- (@16@0:8) description
+- (v16@0:8) .cxx_destruct
+- (@16@0:8) csIdentity
+- (@60@0:8{?=[8I]}16@48i56) initWithAuditToken:modelIdentifier:processIdentifier:
+- (@44@0:8@16@24@32i40) initWithCsIdentity:teamIdentity:modelIdentifier:processIdentifier:
+- (@16@0:8) teamIdentity
+// Class methods (5)
++ (@52@0:8{?=[8I]}16i48) codeSigningIDFor:processIdentifier:
++ (@52@0:8{?=[8I]}16i48) processNameFor:identifier:
++ (@52@0:8{?=[8I]}16i48) teamIDFor:processIdentifier:
++ (@60@0:8{?=[8I]}16@48i56) tokenWithAuditToken:modelIdentifier:processIdentifier:
++ (@44@0:8@16@24@32i40) tokenWithCsIdentity:teamIdentity:modelIdentifier:processIdentifier:
+// Properties (4)
+@property modelIdentifier; // T@"NSString",R,N,V_modelIdentifier
+@property csIdentity; // T@"NSString",R,N,V_csIdentity
+@property teamIdentity; // T@"NSString",R,N,V_teamIdentity
+@property processIdentifier; // Ti,R,N,V_processIdentifier
+@end
+
+@interface ANEServicesLog : NSObject
+// Class methods (4)
++ (@16@0:8) verbose
++ (@16@0:8) test
++ (@16@0:8) services
++ (@16@0:8) handle
+@end
+
+@interface MILocationUserDefined : NSObject
+// Instance methods (15)
+- (@16@0:8) plistDictionary
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^v16) copyWithZone:
+- (B24@0:8@16) isEqual:
+- (q16@0:8) hash
+- (v24@0:8@16) encodeWithCoder:
+- (@16@0:8) appBundleURL
+- (@32@0:8@16^@24) initWithAppBundleURL:error:
+- (B24@0:8@16) isEqualWithLocationUserDefined:
+- (@16@0:8) _appBundleURL
+- (@32@0:8@16^@24) initFromPlistDictionary:error:
+- (@24@0:8@16) initWithAppBundleURLInternal:
+// Class methods (2)
++ (B16@0:8) supportsSecureCoding
++ (@16@0:8) plistTypeName
+// Properties (5)
+@property plistDictionary; // T@"NSDictionary",N,R
+@property _appBundleURL; // T@"NSURL",N,R,V_appBundleURL
+@property appBundleURL; // T@"NSURL",N,R
+@property hash; // Tq,N,R
+@property description; // T@"NSString",N,R
+// Protocols (4)
+// <protocol> MILocationProtocol
+// <protocol> NSSecureCoding
+// <protocol> NSCoding
+// <protocol> NSCopying
+@end
+
+@interface MILocation : NSObject
+// Instance methods (2)
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+// Class methods (6)
++ (@40@0:8@16^B24^@32) URLForLocation:isAppBundle:error:
++ (@32@0:8@16^@24) locationFromPlistDictionary:error:
++ (@24@0:8@16) plistDictionaryFromLocation:
++ (B40@0:8@16@24^@32) validateURL:forLocation:error:
++ (B40@0:8@16@24^@32) validateWithURLonMac:forLocation:error:
++ (@32@0:8@16^@24) volumeUUIDForLocation:error:
+@end
+
+@interface MILocationUserDefinedDirectory : NSObject
+// Instance methods (15)
+- (@16@0:8) plistDictionary
+- (@16@0:8) description
+- (@16@0:8) init
+- (v16@0:8) .cxx_destruct
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^v16) copyWithZone:
+- (B24@0:8@16) isEqual:
+- (q16@0:8) hash
+- (v24@0:8@16) encodeWithCoder:
+- (@32@0:8@16^@24) initWithTargetDirectoryURL:error:
+- (@16@0:8) _targetDirectoryURL
+- (@32@0:8@16^@24) initFromPlistDictionary:error:
+- (@24@0:8@16) initWithTargetDirectoryURLInternal:
+- (B24@0:8@16) isEqualWithLocationUserDefinedDirectory:
+- (@16@0:8) targetDirectoryURL
+// Class methods (2)
++ (B16@0:8) supportsSecureCoding
++ (@16@0:8) plistTypeName
+// Properties (5)
+@property plistDictionary; // T@"NSDictionary",N,R
+@property _targetDirectoryURL; // T@"NSURL",N,R,V_targetDirectoryURL
+@property targetDirectoryURL; // T@"NSURL",N,R
+@property hash; // Tq,N,R
+@property description; // T@"NSString",N,R
+// Protocols (4)
+// <protocol> MILocationProtocol
+// <protocol> NSSecureCoding
+// <protocol> NSCoding
+// <protocol> NSCopying
+@end
+
+@interface MILocationSystemDefinedBase : NSObject
+// Instance methods (7)
+- (@16@0:8) initInternal
+- (@16@0:8) init
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^v16) copyWithZone:
+- (B24@0:8@16) isEqual:
+- (v24@0:8@16) encodeWithCoder:
+- (B24@0:8@16) isEqualToLocationSystemDefinedBase:
+// Class methods (1)
++ (B16@0:8) supportsSecureCoding
+// Protocols (4)
+// <protocol> MILocationProtocol
+// <protocol> NSSecureCoding
+// <protocol> NSCoding
+// <protocol> NSCopying
+@end
+
+@interface MILocationSystemDefinedCommon : MILocationSystemDefinedBase
+// Instance methods (11)
+- (@16@0:8) plistDictionary
+- (@16@0:8) initInternal
+- (@16@0:8) description
+- (@16@0:8) init
+- (@24@0:8@16) initWithCoder:
+- (@24@0:8^v16) copyWithZone:
+- (B24@0:8@16) isEqual:
+- (q16@0:8) hash
+- (v24@0:8@16) encodeWithCoder:
+- (@32@0:8@16^@24) initFromPlistDictionary:error:
+- (B24@0:8@16) isEqualWithLocationSystemDefinedCommon:
+// Class methods (3)
++ (@16@0:8) new
++ (B16@0:8) supportsSecureCoding
++ (@16@0:8) plistTypeName
+// Properties (3)
+@property plistDictionary; // T@"NSDictionary",N,R
+@property hash; // Tq,N,R
+@property description; // T@"NSString",N,R
+@end
+
+@interface MILaunchServicesDatabaseGatherer : NSObject
+// Instance methods (22)
+- (@16@0:8) personaUniqueString
+- (@?16@0:8) enumerator
+- (v16@0:8) .cxx_destruct
+- (v24@0:8@16) errorOccurred:
+- (@16@0:8) userApps
+- (B32@0:8@16^@24) _markDriverKitExtensionsExecutableInBundle:withError:
+- (B40@0:8@16@24^@32) _scanAppExtensionsInBundle:inBundleContainer:withError:
+- (B56@0:8@16@24@32@40^@48) _scanBundle:inContainer:addingToBundleSet:enumeratingEntry:withError:
+- (@24@0:8@16) _setForEntry:
+- (@16@0:8) appExtensions
+- (@16@0:8) coreServices
+- (@16@0:8) frameworks
+- (Q16@0:8) gatherOptions
+- (@32@0:8Q16@?24) initWithOptions:enumerator:
+- (@40@0:8Q16@24@?32) initWithOptions:personaUniqueString:enumerator:
+- (@16@0:8) internalApps
+- (B24@0:8^@16) performGatherWithError:
+- (B32@0:8@16^@24) scanAppExtensionsInFrameworkBundle:withError:
+- (B48@0:8@16@24@32^@40) scanExecutableBundle:inContainer:forPersona:withError:
+- (B16@0:8) shouldUpdateAppExtensionDataContainersWithParentID
+- (@16@0:8) systemAppPlaceholders
+- (@16@0:8) systemApps
+// Class methods (3)
++ (@48@0:8@16@24@32^@40) entryForBundle:inContainer:forPersona:withError:
++ (B60@0:8@16@24B32B36B40^@44@?52) enumerateAppExtensionsInBundle:forPersona:updatingAppExtensionParentID:ensureAppExtensionsAreExecutable:installProfiles:error:enumerator:
++ (@48@0:8@16@24@32^@40) fetchInfoForBundle:forPersona:inContainer:withError:
+// Properties (11)
+@property coreServices; // T@"NSMutableSet",R,N,V_coreServices
+@property systemApps; // T@"NSMutableSet",R,N,V_systemApps
+@property userApps; // T@"NSMutableSet",R,N,V_userApps
+@property internalApps; // T@"NSMutableSet",R,N,V_internalApps
+@property appExtensions; // T@"NSMutableSet",R,N,V_appExtensions
+@property frameworks; // T@"NSMutableSet",R,N,V_frameworks
+@property systemAppPlaceholders; // T@"NSMutableSet",R,N,V_systemAppPlaceholders
+@property enumerator; // T@?,R,N,V_enumerator
+@property gatherOptions; // TQ,R,N,V_gatherOptions
+@property shouldUpdateAppExtensionDataContainersWithParentID; // TB,R,N,V_shouldUpdateAppExtensionDataContainersWithParentID
+@property personaUniqueString; // T@"NSString",R,N,V_personaUniqueString
+// Protocols (1)
+// <protocol> MIFilesystemScannerDelegate
+@end

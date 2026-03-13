@@ -1,0 +1,487 @@
+
+============================================================
+Framework: ANECompiler
+Total symbols: 137
+============================================================
+
+  [Compiler] (13 symbols)
+    _ANECAffineTransformLayerDescInitialize
+    _ANECCompile
+    _ANECCompileJIT
+    _ANECCompileOffline
+    _ANECCompileOnline
+    _ANECCreateCompilerInputCFString
+    _ANECCreateCompilerInputDictionary
+    _ANECCreateCompilerInputsCFString
+    _ANECCreateCompilerOptionDictionary
+    _ANECCreateCompilerOptionsCFString
+    _ANECGetCompilerFileFormat
+    _ANECRegisterTunnelingMILOpsets
+    _ANECValidateAffineTransformLayer
+
+  [Device/Hardware] (7 symbols)
+    _ANECCreateCompilerInputCFString
+    _ANECCreateCompilerInputDictionary
+    _ANECCreateCompilerInputsCFString
+    _ANECCreateDeviceProperty
+    _ANECGetDeviceProperty
+    _ANECInputViewLayerDescInitialize
+    _ANECValidateInputViewLayer
+
+  [Memory/Data] (3 symbols)
+    _ANECGetAnalyticsBufferSize
+    _ANECRingBufferWriterLayerDescInitialize
+    _ANECValidateRingBufferWriterLayer
+
+  [Model] (105 symbols)
+    _ANECAffineTransformLayerDescInitialize
+    _ANECBatchToSpaceLayerDescInitialize
+    _ANECChannelToSpaceLayerDescInitialize
+    _ANECConcatLayerDescInitialize
+    _ANECConvLayerDescInitialize
+    _ANECCreateModelDictionary
+    _ANECCropResizeLayerDescInitialize
+    _ANECCrossCorrelationLayerDescInitialize
+    _ANECDropoutLayerDescInitialize
+    _ANECDynamicGOCLayerDescInitialize
+    _ANECDynamicSliceLayerDescInitialize
+    _ANECFlattenLayerDescInitialize
+    _ANECGOCLayerDescInitialize
+    _ANECGatherLayerDescInitialize
+    _ANECGetMutableOperationInfo
+    _ANECGetMutableOperationInfoSize
+    _ANECGetMutableWeight
+    _ANECGetMutableWeightInfo
+    _ANECGetValidateNetworkSupportedVersion
+    _ANECInputViewLayerDescInitialize
+    ... and 85 more
+
+  [Other] (18 symbols)
+    _ANECDimensionMapInitialize
+    _ANECDimensionMappingInitialize
+    _ANECExpansionFactorInitialize
+    _ANECGetMPSDialectSupportedVersion
+    _ANECGetMPSSPIDialectSupportedVersion
+    _ANECGetMutableProcedureInfoSize
+    _ANECKernelDilationRateInitialize
+    _ANECKernelSizeInitialize
+    _ANECPaddingInitialize
+    _ANECPreferredInterleaveFactors
+    _ANECStepInitialize
+    _ANECUnitValidatorCreate
+    _ANECUnitValidatorCreateWithParams
+    _ANECUnitValidatorDelete
+    _ANECValidate
+    _ANECValidateMPSModule
+    _ANECValidateMPSModuleCreate
+    _ANECValidateMutableProcedureInfo
+
+============================================================
+Framework: ANECompilerService
+Total symbols: 79
+============================================================
+
+  [Communication/XPC] (6 symbols)
+    0000000100016bc0 S _ANECompilerServiceVersionString
+    0000000100016c00 S _ANECompilerServiceVersionNumber
+    0000000100025700 S _OBJC_METACLASS_$_ServiceDelegate
+    0000000100025728 S _OBJC_CLASS_$_ServiceDelegate
+    0000000100025750 S _OBJC_METACLASS_$__ANECompilerService
+    0000000100025778 S _OBJC_CLASS_$__ANECompilerService
+
+  [Compiler] (19 symbols)
+    0000000100016bc0 S _ANECompilerServiceVersionString
+    0000000100016c00 S _ANECompilerServiceVersionNumber
+    0000000100025390 S _OBJC_METACLASS_$__ANECVAIRCompiler
+    00000001000253b8 S _OBJC_CLASS_$__ANECVAIRCompiler
+    0000000100025430 S _OBJC_METACLASS_$__ANEMILCompiler
+    0000000100025458 S _OBJC_CLASS_$__ANEMILCompiler
+    0000000100025610 S _OBJC_METACLASS_$__ANEMLIRCompiler
+    0000000100025638 S _OBJC_CLASS_$__ANEMLIRCompiler
+    0000000100025660 S _OBJC_CLASS_$__ANECompiler
+    0000000100025688 S _OBJC_METACLASS_$__ANECompiler
+    00000001000256b0 S _OBJC_METACLASS_$__ANECoreMLModelCompiler
+    00000001000256d8 S _OBJC_CLASS_$__ANECoreMLModelCompiler
+    0000000100025750 S _OBJC_METACLASS_$__ANECompilerService
+    0000000100025778 S _OBJC_CLASS_$__ANECompilerService
+    00000001000257b8 D _kANEFModelPreCompiledValue
+    00000001000257c0 D _kANEFModelMILValue
+    00000001000257c8 D _kANEFModelMLIRValue
+    00000001000257e0 D _kANEFCompilerOptionsFilenameKey
+    00000001000258f0 D _kANEFCompilationInitiatedByE5MLKey
+
+  [Device/Hardware] (3 symbols)
+    0000000100025868 D _kANEFModelInputSymbolIndexArrayKey
+    0000000100025878 D _kANEFModelInputSymbolsArrayKey
+    0000000100025898 D _kANEFModelInput16KAlignmentArrayKey
+
+  [Memory/Data] (15 symbols)
+    0000000100025340 S _OBJC_CLASS_$__ANEModelCacheManager
+    0000000100025368 S _OBJC_METACLASS_$__ANEModelCacheManager
+    0000000100025520 S _OBJC_CLASS_$__ANEInMemoryModelCacheManager
+    0000000100025548 S _OBJC_METACLASS_$__ANEInMemoryModelCacheManager
+    0000000100025810 D _kANEFConstantSurfaceIDKey
+    0000000100025818 D _kANEFConstantSurfaceAlignmentKey
+    0000000100025820 D _kANEFIntermediateBufferHandleKey
+    0000000100025830 D _kANEFMemoryPoolIDKey
+    0000000100025840 D _kANEFAOTCacheUrlIdentifierKey
+    0000000100025848 D _kANEFKeepModelMemoryWiredKey
+    0000000100025888 D _kANEFModelProcedureNameToIDMapKey
+    00000001000258b0 D _kANEFDisableIOFencesUseSharedEventsKey
+    00000001000258d8 D _kANEFModelHasCacheURLIdentifierKey
+    00000001000258e0 D _kANEFModelCacheIdentifierUsingSourceURLKey
+    00000001000259d0 D _kANEDModelCacheDetailsKey
+
+  [Model] (39 symbols)
+    0000000100025340 S _OBJC_CLASS_$__ANEModelCacheManager
+    0000000100025368 S _OBJC_METACLASS_$__ANEModelCacheManager
+    0000000100025520 S _OBJC_CLASS_$__ANEInMemoryModelCacheManager
+    0000000100025548 S _OBJC_METACLASS_$__ANEInMemoryModelCacheManager
+    00000001000256b0 S _OBJC_METACLASS_$__ANECoreMLModelCompiler
+    00000001000256d8 S _OBJC_CLASS_$__ANECoreMLModelCompiler
+    00000001000257a0 D _kANEFModelTypeKey
+    00000001000257a8 D _kANEFModelCoreMLValue
+    00000001000257b0 D _kANEFModelANECIRValue
+    00000001000257b8 D _kANEFModelPreCompiledValue
+    00000001000257c0 D _kANEFModelMILValue
+    00000001000257c8 D _kANEFModelMLIRValue
+    00000001000257d0 D _kANEFModelLLIRBundleValue
+    00000001000257e8 D _kANEFModelLoadPerformanceStatsKey
+    0000000100025828 D _kANEFModelIsEncryptedKey
+    0000000100025830 D _kANEFMemoryPoolIDKey
+    0000000100025838 D _kANEFModelIdentityStrKey
+    0000000100025848 D _kANEFKeepModelMemoryWiredKey
+    0000000100025850 D _kANEFModelDescriptionKey
+    0000000100025858 D _kANEFModelProceduresArrayKey
+    ... and 19 more
+
+  [Other] (18 symbols)
+    0000000100010ed0 T _main
+    00000001000253e0 S _OBJC_CLASS_$__ANEStorageHelper
+    0000000100025408 S _OBJC_METACLASS_$__ANEStorageHelper
+    0000000100025480 S _OBJC_METACLASS_$__ANESandboxingHelper
+    00000001000254a8 S _OBJC_CLASS_$__ANESandboxingHelper
+    00000001000254d0 S _OBJC_METACLASS_$__ANEEspressoIRTranslator
+    00000001000254f8 S _OBJC_CLASS_$__ANEEspressoIRTranslator
+    0000000100025570 S _OBJC_CLASS_$__ANETask
+    0000000100025598 S _OBJC_METACLASS_$__ANETask
+    00000001000255c0 S _OBJC_METACLASS_$__ANETaskManager
+    00000001000255e8 S _OBJC_CLASS_$__ANETaskManager
+    00000001000257d8 D _kANEFNetPlistFilenameKey
+    00000001000257f0 D _kANEFEnablePowerSavingKey
+    00000001000257f8 D _kANEFEnableLateLatchKey
+    0000000100025800 D _kANEFEspressoFileResourcesKey
+    0000000100025808 D _kANEFSkipPreparePhaseKey
+    00000001000258a8 D _kANEFPerformanceStatsMaskKey
+    00000001000258b8 D _kANEFEnableFWToFWSignal
+
+  [Runtime/Execution] (1 symbols)
+    0000000100000000 T __mh_execute_header
+
+============================================================
+Framework: ANEServices
+Total symbols: 46
+============================================================
+
+  [Communication/XPC] (23 symbols)
+    ANEServicesLog
+    _ANEServicesCheckPrivilegedVMAccess
+    _ANEServicesDeviceClose
+    _ANEServicesDeviceOpen
+    _ANEServicesDeviceUpdateParameters
+    _ANEServicesHandleDeviceOpen
+    _ANEServicesInitializePlatformServices
+    _ANEServicesLocateAndOpenHintedDevice
+    _ANEServicesProgramCancelAllRequests
+    _ANEServicesProgramChainingPrepare
+    _ANEServicesProgramChainingSetActiveProcedure
+    _ANEServicesProgramCompleteAllRequests
+    _ANEServicesProgramCreate
+    _ANEServicesProgramCreateNewInstance
+    _ANEServicesProgramDestroy
+    _ANEServicesProgramInputsReady
+    _ANEServicesProgramMemoryMapRequest
+    _ANEServicesProgramMemoryUnmapRequest
+    _ANEServicesProgramOutputSetEnqueue
+    _ANEServicesProgramPrepare
+    ... and 3 more
+
+  [Compiler] (1 symbols)
+    _ZinComputeProgramCompareCompilerVersion
+
+  [Device/Hardware] (6 symbols)
+    _ANEServicesDeviceClose
+    _ANEServicesDeviceOpen
+    _ANEServicesDeviceUpdateParameters
+    _ANEServicesHandleDeviceOpen
+    _ANEServicesLocateAndOpenHintedDevice
+    _ANEServicesProgramInputsReady
+
+  [Memory/Data] (2 symbols)
+    _ANEServicesProgramMemoryMapRequest
+    _ANEServicesProgramMemoryUnmapRequest
+
+  [Model] (3 symbols)
+    _ZinComputeProgramCollectOperationScheduleInfo
+    _ZinComputeProgramGetOperationByThreadID
+    _ZinComputeProgramProcedureGetAneOperations
+
+  [Other] (19 symbols)
+    _ZinComputeProgramAlign
+    _ZinComputeProgramCompareLinkerVersion
+    _ZinComputeProgramDestroyInitInfo
+    _ZinComputeProgramFindFvmlib
+    _ZinComputeProgramFindFvmlibSpan
+    _ZinComputeProgramFindSectionByIndex
+    _ZinComputeProgramFindSectionByIndexSpan
+    _ZinComputeProgramGetANEThreadFlavor
+    _ZinComputeProgramGetANEThreadFlavorCount
+    _ZinComputeProgramGetInitSection
+    _ZinComputeProgramGetMutableKernelSectionForProcedure
+    _ZinComputeProgramGetProcedureANEThreadFlavorCount
+    _ZinComputeProgramGetProcedureNameFromGPUThread
+    _ZinComputeProgramGetProcedureNameFromThread
+    _ZinComputeProgramGetProcedureTDCount
+    _ZinComputeProgramIsMutableKernelSection
+    _ZinComputeProgramMakeInitInfo
+    _ZinIsOutsideBounds
+    _ZinIsStringOutsideBounds
+
+  [Runtime/Execution] (8 symbols)
+    _ANEServicesProgramCancelAllRequests
+    _ANEServicesProgramCompleteAllRequests
+    _ANEServicesProgramMemoryMapRequest
+    _ANEServicesProgramMemoryUnmapRequest
+    _ANEServicesProgramOutputSetEnqueue
+    _ANEServicesProgramProcessRequestDirect
+    _ANEServicesSessionHintRequest
+    _ZinComputeProgramCollectOperationScheduleInfo
+
+============================================================
+Framework: ANEStorageMaintainer
+Total symbols: 12
+============================================================
+
+  [Communication/XPC] (2 symbols)
+    0000000100010690 S _OBJC_METACLASS_$_ServiceDelegate
+    00000001000106b8 S _OBJC_CLASS_$_ServiceDelegate
+
+  [Memory/Data] (1 symbols)
+    00000001000108a8 D _kANEDModelCacheDetailsKey
+
+  [Model] (2 symbols)
+    00000001000108a0 D _kANEDModelDirectorySizeKey
+    00000001000108a8 D _kANEDModelCacheDetailsKey
+
+  [Other] (7 symbols)
+    00000001000010a8 T _main
+    0000000100006b98 S _ANEStorageMaintainerVersionString
+    0000000100006bd8 S _ANEStorageMaintainerVersionNumber
+    00000001000106e0 S _OBJC_CLASS_$__ANEStorageHelper
+    0000000100010708 S _OBJC_METACLASS_$__ANEStorageHelper
+    0000000100010730 S _OBJC_METACLASS_$__ANEStorageMaintainer
+    0000000100010758 S _OBJC_CLASS_$__ANEStorageMaintainer
+
+  [Runtime/Execution] (1 symbols)
+    0000000100000000 T __mh_execute_header
+
+============================================================
+Framework: AppleNeuralEngine
+Total symbols: 42
+============================================================
+
+  [Communication/XPC] (3 symbols)
+    _ANEClient
+    _ANEDaemonConnection
+    _ANEVirtualClient
+
+  [Compiler] (2 symbols)
+    _ANEValidateMILNetworkOnHost
+    _ANEValidateMLIRNetworkOnHost
+
+  [Device/Hardware] (3 symbols)
+    _ANEDeviceController
+    _ANEDeviceInfo
+    _ANEInputBuffersReady
+
+  [Memory/Data] (11 symbols)
+    _ANEBuffer
+    _ANEIOSurfaceObject
+    _ANEIOSurfaceOutputSets
+    _ANEInMemoryModel
+    _ANEInMemoryModelDescriptor
+    _ANEInputBuffersReady
+    _ANEPerformanceStatsIOSurface
+    _ANEProgramIOSurfacesMapper
+    _ANESharedEvents
+    _ANESharedSignalEvent
+    _ANESharedWaitEvent
+
+  [Model] (12 symbols)
+    _ANEGetValidateNetworkSupportedVersion
+    _ANEInMemoryModel
+    _ANEInMemoryModelDescriptor
+    _ANEModel
+    _ANEModelInstanceParameters
+    _ANEModelToken
+    _ANEValidateMILNetworkOnHost
+    _ANEValidateMLIRNetworkOnHost
+    _ANEValidateNetworkCreate
+    _ANEValidateNetworkCreateGenerateFailedGlobalIdentifier
+    _ANEValidateNetworkCreateVMHost
+    _ANEWeight
+
+  [Other] (12 symbols)
+    _ANECloneHelper
+    _ANEDataReporter
+    _ANEErrors
+    _ANEHashEncoding
+    _ANELog
+    _ANEPerformanceStats
+    _ANEProcedureData
+    _ANEQoSMapper
+    _ANESandboxingHelper
+    _ANEStrings
+    _AppleNeuralEngineVersionNumber
+    _AppleNeuralEngineVersionString
+
+  [Runtime/Execution] (4 symbols)
+    _ANEChainingRequest
+    _ANEOutputSetEnqueue
+    _ANEProgramForEvaluation
+    _ANERequest
+
+============================================================
+Framework: CoreMLOdie
+Total symbols: 0
+============================================================
+
+============================================================
+Framework: Espresso
+Total symbols: 170
+============================================================
+
+  [Compiler] (13 symbols)
+    ETOptimizerDef
+    ETOptimizerDefSGD
+    ETOptimizerDefinition
+    EspressoProfilingANEcompilerAnalytics
+    _ANECompilerAnalytics
+    _EspressoWrap__MILES__consts_as_inputs
+    _EspressoWrap__MILES__extract_consts
+    _EspressoWrap__MILES__grad
+    _EspressoWrap__Net__auto_optimize
+    _EspressoWrap__Net__get_transform_params
+    _EspressoWrap__Net__has_transform_params
+    _EspressoWrap__Net__set_transform_params
+    _EspressoWrap__Net__transform_for_training
+
+  [Device/Hardware] (2 symbols)
+    _EspressoWrap__MILES__consts_as_inputs
+    _EspressoWrap__Net__rewire_layer_input
+
+  [Memory/Data] (7 symbols)
+    EspressoDataFrameStorageExecutorMatchingBufferSet
+    EspressoFaceLandmarkDetector
+    _EspressoWrap__MemoryMap__delete
+    _EspressoWrap__MemoryMap__dims
+    _EspressoWrap__MemoryMap__new
+    _EspressoWrap__MemoryMap__pointer
+    _EspressoWrap__MemoryMap__raw_pointer
+
+  [Model] (50 symbols)
+    ETDataTensor
+    ETLayerInitializationParameters
+    ETModelDef
+    ETModelDefLeNet
+    ETModelDefMLP
+    ETModelDefinition
+    ETModelWithExtractor
+    EspressoBrickTensor
+    EspressoBrickTensorCPU
+    EspressoBrickTensorMetal
+    EspressoBrickTensorShape
+    EspressoDataFrameTensorAttachment
+    EspressoFDOverfeatNetwork
+    EspressoNetwork
+    EspressoProfilingLayerInfo
+    EspressoProfilingLayerRuntime
+    EspressoProfilingLayerSupportInfo
+    EspressoProfilingNetworkANEInfo
+    EspressoProfilingNetworkInfo
+    _ANEAnalyticsLayer
+    ... and 30 more
+
+  [Other] (98 symbols)
+    ETDataPoint
+    ETDataPointDictionary
+    ETDataSourceBlobF4
+    ETDataSourceFromFolderData
+    ETImageDescriptorExtractor
+    ETImageFolderDataProvider
+    ETImagePreprocessParams
+    ETImagePreprocessor
+    ETLossConfig
+    ETLossDefinition
+    ETTask
+    ETTaskClassifier
+    ETTaskDefinition
+    ETTaskState
+    ETVariable
+    ETVariablesDefinition
+    EspressoBrickRegistry
+    EspressoContext
+    EspressoCustomPass
+    EspressoDCNEspressoOverfeatDetector
+    ... and 78 more
+
+  [Runtime/Execution] (3 symbols)
+    EspressoDataFrameExecutor
+    EspressoDataFrameStorageExecutor
+    EspressoDataFrameStorageExecutorMatchingBufferSet
+
+============================================================
+Framework: MilAneflow
+Total symbols: 2
+============================================================
+
+  [Compiler] (2 symbols)
+    _MilAneflowVersionNumber
+    _MilAneflowVersionString
+
+============================================================
+Framework: NeuralNetworks
+Total symbols: 22
+============================================================
+
+  [Compiler] (15 symbols)
+    SNNMILBlobValue
+    SNNMILContext
+    SNNMILDataValue
+    SNNMILFunction
+    SNNMILFunctionBuilder
+    SNNMILListValue
+    SNNMILNamedArgument
+    SNNMILNamedValue
+    SNNMILOperation
+    SNNMILOperationEnumerator
+    SNNMILProgram
+    SNNMILProgramBuilder
+    SNNMILSourceLocation
+    SNNMILValue
+    SNNMILValueDescriptor
+
+  [Model] (4 symbols)
+    SNNMILOperation
+    SNNMILOperationEnumerator
+    _NeuralNetworksVersionNumber
+    _NeuralNetworksVersionString
+
+  [Other] (4 symbols)
+    SNNComputePrecision
+    SNNComputeUnit
+    SNNError
+    SNNLogging
+
+  [Runtime/Execution] (1 symbols)
+    SNNEspressoV1ExecutionContext

@@ -1,0 +1,104 @@
+@(#)PROGRAM:ANECompilerService  PROJECT:AppleNeuralEngine-1
+kANEFModelType
+kANEFModelCoreML
+kANEFModelANECIR
+kANEFModelPreCompiled
+kANEFModelMIL
+kANEFModelMLIR
+kANEFModelLLIRBundle
+kANEFNetPlistFilenameKey
+kANEFCompilerOptionsFilenameKey
+kANEFModelLoadPerformanceStats
+kANEFEnablePowerSavingKey
+kANEFEnableLateLatchKey
+kANEFEspressoFileResourcesKey
+kANEFSkipPreparePhaseKey
+kANEFconstantSurfaceID
+kANEFIntermediateBufferHandleKey
+kANEFModelIsEncryptedKey
+kANEFMemoryPoolIDKey
+kANEFModelIdentityStrKey
+kANEFAOTCacheUrlIdentifierKey
+kANEFKeepModelMemoryWiredKey
+ANEFModelDescription
+ANEFModelProcedures
+ANEFModelProcedureID
+ANEFModelInputSymbolIndexArray
+ANEFModelOutputSymbolIndexArray
+kANEFModelInputSymbolsArrayKey
+kANEFModelOutputSymbolsArrayKey
+kANEFModelProcedureNameToIDMapKey
+kANEFModelProcedureNameToStatsSizeMapKey
+ANEFModelInput16KAlignmentArray
+ANEFModelOutput16KAlignmentArray
+kANEFPerformanceStatsMask
+kANEFDisableIOFencesUseSharedEventsKey
+kANEFEnableFWToFWSignal
+com.apple.appleneuralengine._ANEModel.AllSegments
+kANEModelKeyEspressoTranslationOptions
+kANEFModelHasCacheURLIdentifierKey
+kANEFModelCacheIdentifierUsingSourceURLKey
+kANEFRetainModelsWithoutSourceURLKey
+kANEFCompilationInitiatedByE5MLKey
+kANEFBaseModelIdentifierKey
+kANEFModelInstanceParameters
+com.apple.aned.modelCacheAsyncIO
+com.apple.private.ANEStorageMaintainer
+_ANECVAIRCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+com.apple.aned.storageAsyncIO
+kANEAccessSeconds
+_ANEMILCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+_ANEEspressoIRTranslator : error %s
+com.apple._ANETasks.defaultQueue
+_ANEMLIRCompiler: for %@ FAILED: lAttr=%@ : lErr=%@
+_ANECompiler : ANECCompile() FAILED
+InputNetworks
+h13g
+ANECCompile(%@) FAILED: err=%@
+ModelFailsToCompileANECIR
+_ANECoreMLModelCompiler : error %@
+com.apple.aned
+com.apple.aneuserd
+com.apple.aned.read-only
+com.apple.aneuserd.read-only
+com.apple.ANECompilerService
+aneSubType
+aneSubTypeProductVariant
+aneSubTypeVariant
+ane_addWriteModeForPath:
+ane_addWriteModeIfMissing:originalMode:
+defaultANECIRFileName
+_ANED_PURGE_COMPILED_MODEL
+pathCsIdentity %@ is not matching csIdentity input%@ for model: %@
+%@ inputModelPath=%@ sourceModelPath=%@
+_ANED_MODEL_READ_ADVISE
+_ANED_WEIGHT_READ_ADVISE
+_ANED_MODELCACHE_GC
+%@: START : compileModelJIT compilerRequest.aotModelBinaryPath=%s : inputModelPath(JIT)=%s modelFilename(JIT)=%s
+_ANEF_JIT_ANEC_COMPILE
+%@: inputModelPath=%@ : optionsFilePath=%@ : compilerOptions=%@
+Calling ANE compiler
+Calling ANECCompileOnline... modelFilename=%@ compilerInput:%@ compilerOptions:%@
+Calling ANE compiler done ret(%d)
+%@: %@ : FAILED : [_ANEEspressoIRTranslator -translateModelAt:%@ key=%@ outputPath:%@]
+%@, : [_ANEEspressoIRTranslator -translateModelAt:%@ key=%@ outputPath:%@] FAILED: %@
+%s: Unexpected UID: (%d) talking to ANECompilerService
+_ANEC_MODEL_COMPILE
+%@: ANECIRModel : bundleId=%@ model.modelURL=%@ model.sourceURL=%@ modelURL=%@ key=%@ output=%@
+_ANEStorageMaintainerProtocol
+_ANEModelCacheManager
+_ANEMaintenanceProtocol
+_ANECVAIRCompiler
+_ANEStorageHelper
+_ANEMILCompiler
+_ANESandboxingHelper
+_ANEEspressoIRTranslator
+_ANEInMemoryModelCacheManager
+_ANETask
+_ANETaskManager
+_ANEMLIRCompiler
+_ANECompiler
+_ANECoreMLModelCompiler
+_ANECompilerServiceProtocol
+_ANECompilerService
+v88@0:8@"_ANEModel"16@"NSString"24@"NSString"32@"NSDictionary"40@"NSString"48@"NSString"56@"NSURL"64@"NSString"72@?<v@?B@"NSDictionary"@"NSError">80

@@ -1,0 +1,53 @@
+2026-03-14 03:50:00.346 ane_direct_call[60350:54189485] === Stage3 Exp2: Direct ANE Private API ===
+2026-03-14 03:50:00.346 ane_direct_call[60350:54189485] [1] Loading AppleNeuralEngine.framework...
+2026-03-14 03:50:00.346 ane_direct_call[60350:54189485]   dlopen: 0.11 ms
+2026-03-14 03:50:00.346 ane_direct_call[60350:54189485] [2] Resolving private ANE classes...
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485]   All 4 classes resolved OK
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485] [3] Building weight data...
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485]   Weight blob: 8320 bytes (64+64+8192 data)
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485] [4] Building MIL text...
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485]   MIL text  : 1511 bytes
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485] [5] Creating model descriptor...
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485]   descriptor: <_ANEInMemoryModelDescriptor: 0x1048e6e10>  (0.08 ms)
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485] [6] Creating in-memory model...
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485]   model: <_ANEInMemoryModel: 0x1048e8db0>  (0.51 ms)
+2026-03-14 03:50:00.347 ane_direct_call[60350:54189485] [6.5] Writing model files to hex-id temp directory...
+2026-03-14 03:50:00.349 ane_direct_call[60350:54189485]   hexId     : 6478E5BBB96920D6EFFE5A63E213DC6FFB8FABA45DE8570E19B1288886403CA2_D2D275C117BB93995AA4D2C5089DE8D256E39848FCB3F4B5ADCC250C223BEEDB_E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+2026-03-14 03:50:00.349 ane_direct_call[60350:54189485]   Model dir : /var/folders/hw/9m3g7fvn4_l3rp2y473km9sm0000gn/T/6478E5BBB96920D6EFFE5A63E213DC6FFB8FABA45DE8570E19B1288886403CA2_D2D275C117BB93995AA4D2C5089DE8D256E39848FCB3F4B5ADCC250C223BEEDB_E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+2026-03-14 03:50:00.349 ane_direct_call[60350:54189485]   Weight bin: 8320 bytes
+2026-03-14 03:50:00.349 ane_direct_call[60350:54189485] [7] Compiling model (QoS=21)...
+2026-03-14 03:50:00.645 ane_direct_call[60350:54189485]   compile OK  (295.57 ms)
+2026-03-14 03:50:00.645 ane_direct_call[60350:54189485] [8] Loading model onto ANE...
+2026-03-14 03:50:00.688 ane_direct_call[60350:54189485]   load OK  (42.94 ms)
+2026-03-14 03:50:00.688 ane_direct_call[60350:54189485] [9] Creating IOSurfaces...
+2026-03-14 03:50:00.691 ane_direct_call[60350:54189485]   input  IOSurface: 4096 bytes, filled with float 1.0f
+2026-03-14 03:50:00.691 ane_direct_call[60350:54189485]   output IOSurface: 4096 bytes, zeroed
+2026-03-14 03:50:00.691 ane_direct_call[60350:54189485] [10] Wrapping IOSurfaces in _ANEIOSurfaceObject...
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   inputANEIO : _ANEIOSurfaceObject: { ioSurface=0x1048f2e60 ; startOffset=0 }
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   outputANEIO: _ANEIOSurfaceObject: { ioSurface=0x1048f2830 ; startOffset=0 }
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485] [11] Building ANE request...
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   request: _ANERequest: { inputArray=(
+    "_ANEIOSurfaceObject: { ioSurface=0x1048f2e60 ; startOffset=0 }"
+) ; inputIndexArray=(
+    0
+) ; outputArray=(
+    "_ANEIOSurfaceObject: { ioSurface=0x1048f2830 ; startOffset=0 }"
+) ; outputIndexArray=(
+    0
+) ; weightsBuffer=(null) ; procedureIndex=0 ; perfStatsArray=(null) ; sharedEvents=(null) ; transactionHandle=(null)}
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485] [12] Evaluating on ANE...
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   evaluate: 0.76 ms  ok=YES  err=none
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485] [13] Verifying output...
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   output[0..7]: -429.0000 -429.0000 -429.0000 -429.0000 -429.0000 -429.0000 -429.0000 -429.0000 
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   non-zero elements : 1024 / 1024
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485]   correct (1.0f)    : 1008 / 1024
+2026-03-14 03:50:00.692 ane_direct_call[60350:54189485] [14] Unloading model...
+2026-03-14 03:50:00.693 ane_direct_call[60350:54189485] [15] Cleaning up...
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485] === SUMMARY ===
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   dlopen          : 0.11 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   descriptor      : 0.08 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   model create    : 0.51 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   compile         : 295.57 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   load            : 42.94 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   evaluate        : 0.76 ms
+2026-03-14 03:50:00.694 ane_direct_call[60350:54189485]   RESULT: PARTIAL — evaluate returned YES, 1024/1024 outputs non-zero, 1008/1024 outputs correct (1.0f)

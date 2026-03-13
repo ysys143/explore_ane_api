@@ -1,0 +1,10 @@
+Loading: /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/AppleNeuralEngine
+  OK
+Loading: /System/Library/PrivateFrameworks/ANECompiler.framework/ANECompiler
+  OK
+Loading: /System/Library/PrivateFrameworks/ANEServices.framework/ANEServices
+  OK
+Loading: /System/Library/PrivateFrameworks/Espresso.framework/Espresso
+  OK
+
+Dumped 136 ANE-related classes out of 9793 total
