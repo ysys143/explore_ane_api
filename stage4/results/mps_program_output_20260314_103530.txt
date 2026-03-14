@@ -1,0 +1,12 @@
+PyTorch version: 2.7.1
+MPS available: True
+MPS built: True
+
+Device: mps
+==================================================
+[op] matmul 1024x1024 fp16 ... done  (output shape: torch.Size([1024, 1024]))
+[op] conv2d 1x64x32x32 fp16 ... done  (output shape: torch.Size([1, 64, 32, 32]))
+[op] softmax 1024x1024 fp16 ... done  (output shape: torch.Size([1024, 1024]))
+[op] layer_norm 32x128x512 fp32 ... done  (output shape: torch.Size([32, 128, 512]))
+==================================================
+All MPS ops completed successfully.

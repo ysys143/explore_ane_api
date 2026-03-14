@@ -1,0 +1,46 @@
+# Stage 4 - MPS ANE Probe Summary
+# Generated: 2026-03-14 10:38:28
+# Method: ctypes dlsym probe (SIP-compatible alternative to lldb)
+
+## Framework Loading (dlopen)
+
+  [LOADED] /System/Library/PrivateFrameworks/ANEServices.framework/ANEServices
+  [LOADED] /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/AppleNeuralEngine
+  [LOADED] /System/Library/PrivateFrameworks/ANECompiler.framework/ANECompiler
+
+  [LOADED] /System/Library/Frameworks/Metal.framework/Metal
+  [LOADED] /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/MetalPerformanceShadersGraph
+
+## ANE Symbol Resolution (dlsym via RTLD_DEFAULT)
+
+  ANEServices handle: 0x373c8f5c8
+  [RESOLVED at 0x1b60c69bc] ANEServicesDeviceOpen
+  [RESOLVED at 0x1b60c0750] ANEServicesDeviceClose
+  [RESOLVED at 0x1b60c3e8c] ANEServicesProgramCreate
+  [RESOLVED at 0x1b60c09fc] ANEServicesProgramPrepare
+  [RESOLVED at 0x1b60c2ae4] ANEServicesProgramProcessRequestDirect
+  [RESOLVED at 0x1b60c60d4] ANEServicesLocateAndOpenHintedDevice
+
+## Control: Metal Symbol Resolution
+
+  [RESOLVED at 0x1a495726c] MTLCreateSystemDefaultDevice
+
+============================================================
+## Verdict
+
+H1 POSSIBLE: 6 ANE symbols resolved in MPS process.
+ANE entry points are addressable. However, symbol resolution
+does NOT prove they are called. The frameworks may be loaded
+as transitive dependencies without active use.
+
+## Interpretation
+
+Framework loading (dlopen) != active use:
+  - ANE frameworks in vmmap/dlopen: transitive dependency chain
+    MPSGraph -> MLCompute -> AppleNeuralEngine (loaded but not called)
+  - ANE symbols in dlsym: resolvable in shared cache but not invoked
+  - Only Stage 3's CoreML path actually CALLS these entry points
+
+PyTorch MPS execution path:
+  Python -> ATen MPS backend -> MPSGraph -> Metal -> GPU
+  (no CoreML, no MLComputeUnits, no ANE dispatch)

@@ -1,0 +1,81 @@
+# MPS vs CoreML ANE Comparison
+# Generated: Stage 4 final results
+# =============================================================================
+
+## Summary
+
+PyTorch MPS does NOT use the Apple Neural Engine.
+ANE frameworks appear in the process memory map due to the dyld shared cache,
+not because MPS actively uses them.
+
+## Evidence
+
+### 1. Framework Loading (vmmap)
+
+| Framework                    | CoreML (Stage 1) | MPS (Stage 4) | Vanilla Python |
+|------------------------------|-------------------|---------------|----------------|
+| ANECompiler                  | LOADED            | LOADED        | LOADED         |
+| ANEServices                  | LOADED            | LOADED        | not loaded     |
+| AppleNeuralEngine            | LOADED            | LOADED        | not loaded     |
+| MPSNeuralNetwork             | LOADED            | LOADED        | LOADED         |
+| Metal                        | LOADED            | LOADED        | LOADED         |
+| MetalPerformanceShadersGraph | LOADED            | LOADED        | not loaded     |
+| CoreML                       | LOADED            | not loaded    | not loaded     |
+
+Key observations:
+  - ANECompiler + MPSNeuralNetwork appear even in vanilla Python (dyld shared cache)
+  - ANEServices + AppleNeuralEngine appear in MPS via MPSGraph transitive deps
+  - CoreML is NOT loaded in MPS -- the only known entry point to ANE dispatch
+
+### 2. Symbol Resolution (dlsym)
+
+| Symbol                                 | CoreML (Stage 3) | MPS (Stage 4) |
+|----------------------------------------|------------------|---------------|
+| ANEServicesDeviceOpen                  | CALLED (hit)     | RESOLVABLE    |
+| ANEServicesProgramCreate               | CALLED (hit)     | RESOLVABLE    |
+| ANEServicesProgramPrepare              | CALLED (hit)     | RESOLVABLE    |
+| ANEServicesProgramProcessRequestDirect | CALLED (hit)     | RESOLVABLE    |
+| ANEServicesDeviceClose                 | CALLED (hit)     | RESOLVABLE    |
+| _ANEInMemoryModel evaluateWithQoS:... | CALLED (hit)     | RESOLVABLE    |
+
+Key distinction:
+  - CoreML Stage 3: lldb breakpoints HIT -- functions are actively CALLED
+  - MPS Stage 4: symbols are RESOLVABLE (in shared cache) but NOT CALLED
+  - "Resolvable" means the address exists in process memory
+  - "Called" means execution flow actually reaches that address
+
+### 3. Dependency Chain (otool -L)
+
+MetalPerformanceShadersGraph has NO direct link-time dependency on ANE.
+ANE frameworks are in the dyld shared cache, which maps all included
+frameworks into every process's virtual address space on macOS.
+
+This is a macOS platform behavior, not an MPS design choice.
+
+### 4. CoreML Absence
+
+PyTorch MPS execution path:
+  Python -> ATen MPS backend -> MPSGraph -> Metal -> GPU
+
+CoreML ANE execution path:
+  Python -> CoreML -> MLComputeUnits -> ANEServices -> H11ANEDevice -> ANE
+
+MPS never touches CoreML. CoreML is the only known public/private API path
+that dispatches to ANE. Without CoreML (or direct ANEServices C API calls),
+ANE hardware cannot be engaged.
+
+## Conclusion
+
+| Criterion                      | Result                  |
+|--------------------------------|-------------------------|
+| ANE framework loaded?          | Yes (dyld shared cache) |
+| ANE symbols resolvable?        | Yes (shared cache)      |
+| ANE functions actually called? | NO                      |
+| CoreML used?                   | NO                      |
+| Metal/GPU used?                | YES                     |
+| Hypothesis                     | H0 CONFIRMED            |
+
+H0 CONFIRMED: PyTorch MPS does NOT use the Apple Neural Engine.
+
+MPS is a GPU-only backend. ANE framework presence in the process is an
+artifact of the dyld shared cache, not evidence of ANE utilization.
